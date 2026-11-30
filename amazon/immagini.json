@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-11-29T18:42Z",
+ "aggiornato": "2026-11-30T03:27Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -55,9 +55,9 @@
    "h": 500,
    "titolo": "Adidas - Racchetta padel - Cross It Light - 2026 | Rotondo | 24K Carbonio | Bilanciato | Controllo | Torneo",
    "scheda": "adidas-cross-it-light-2026",
-   "prezzo": "179,00 €",
-   "euro": 179.0,
-   "sconto": 5,
+   "prezzo": "145,50 €",
+   "euro": 145.5,
+   "sconto": 23,
    "prima": "188,90 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -79,8 +79,8 @@
    "h": 500,
    "titolo": "Adidas – Racchetta padel – Cross It Team Light - 2026 | Rotondo | Fibra di vetro | Bilanciata al manico | Controllo | Avanzato",
    "scheda": "adidas-cross-it-team-light-2026",
-   "prezzo": "138,41 €",
-   "euro": 138.41
+   "prezzo": "139,81 €",
+   "euro": 139.81
   },
   "B0HKW8VHXX": {
    "img": "https://m.media-amazon.com/images/I/41R2Je1eIsL._SL500_.jpg",
@@ -188,8 +188,11 @@
    "h": 500,
    "titolo": "adidas Metalbone Ctrl 2026 - Racchetta da paddle, 500 g, colore: Bianco | Rotondo | 16K Carbonio | Bilanciata al manico | Controllo | Torneo",
    "scheda": "adidas-metalbone-ctrl-2026",
-   "prezzo": "269,00 €",
-   "euro": 269.0
+   "prezzo": "219,90 €",
+   "euro": 219.9,
+   "sconto": 6,
+   "prima": "232,90 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0FZWWK2ZJ": {
    "img": "https://m.media-amazon.com/images/I/414u3N8HRZL._SL500_.jpg",
@@ -197,8 +200,11 @@
    "h": 500,
    "titolo": "adidas Metalbone HRD+ 2026 - Racchetta da paddle, colore: nero | Diamante | 16K Carbonio | Bilanciata in testa | Potenza | Torneo",
    "scheda": "adidas-metalbone-hrd-plus-2026",
-   "prezzo": "195,11 €",
-   "euro": 195.11
+   "prezzo": "170,89 €",
+   "euro": 170.89,
+   "sconto": 16,
+   "prima": "204,10 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0H2WL5C39": {
    "img": "https://m.media-amazon.com/images/I/41opoPGPdXL._SL500_.jpg",
@@ -297,8 +303,8 @@
    "h": 500,
    "titolo": "Adidas Rx Series 2026 | Rotondo | Fibra di vetro | Bilanciato | Controllo | Avanzato",
    "scheda": "adidas-rx-series-2026",
-   "prezzo": "111,67 €",
-   "euro": 111.67
+   "prezzo": "112,27 €",
+   "euro": 112.27
   },
   "B0FZX6Q474": {
    "img": "https://m.media-amazon.com/images/I/4147-EtcgXL._SL500_.jpg",
@@ -331,9 +337,9 @@
    "h": 500,
    "titolo": "Babolat Counter Origin 2025",
    "scheda": "babolat-counter-origin-2025",
-   "prezzo": "85,49 €",
-   "euro": 85.49,
-   "sconto": 14,
+   "prezzo": "86,69 €",
+   "euro": 86.69,
+   "sconto": 12,
    "prima": "98,95 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -349,7 +355,12 @@
    "w": 500,
    "h": 500,
    "titolo": "Babolat Stima Vita 2025",
-   "scheda": "babolat-stima-vita-2025"
+   "scheda": "babolat-stima-vita-2025",
+   "prezzo": "66,50 €",
+   "euro": 66.5,
+   "sconto": 26,
+   "prima": "89,95 €",
+   "tipo_prima": "LIST_PRICE"
   },
   "B0GHWQFTLG": {
    "img": "https://m.media-amazon.com/images/I/41TtC++PigL._SL500_.jpg",
@@ -373,8 +384,11 @@
    "h": 500,
    "titolo": "Babolat Veron Juan Lebron 3.0 - Racchetta da paddle (arancione/nero)",
    "scheda": "babolat-veron-juan-lebron-3-0-2026",
-   "prezzo": "127,80 €",
-   "euro": 127.8
+   "prezzo": "123,00 €",
+   "euro": 123.0,
+   "sconto": 5,
+   "prima": "128,90 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0G4XY2Q2R": {
    "img": "https://m.media-amazon.com/images/I/41MExWnyPlL._SL500_.jpg",
@@ -698,8 +712,11 @@
    "h": 500,
    "titolo": "Bullpadel Vertex 05",
    "scheda": "bullpadel-vertex-05-2026",
-   "prezzo": "182,70 €",
-   "euro": 182.7
+   "prezzo": "169,00 €",
+   "euro": 169.0,
+   "sconto": 8,
+   "prima": "182,90 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0HJ345GDL": {
    "img": "https://m.media-amazon.com/images/I/41shVfXYL7L._SL500_.jpg",
@@ -1050,8 +1067,8 @@
    "h": 500,
    "titolo": "Head Radical Pro Racchetta da Padel (226036)",
    "scheda": "head-radical-pro-2026",
-   "prezzo": "137,95 €",
-   "euro": 137.95,
+   "prezzo": "139,00 €",
+   "euro": 139.0,
    "sconto": 21,
    "prima": "175,59 €",
    "tipo_prima": "WAS_PRICE"
@@ -1759,8 +1776,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Kyra 2027",
    "scheda": "starvie-kyra-2027",
-   "prezzo": "90,77 €",
-   "euro": 90.77
+   "prezzo": "123,89 €",
+   "euro": 123.89
   },
   "B0HJHJR4S6": {
    "img": "https://m.media-amazon.com/images/I/41E2J8qw18L._SL500_.jpg",
@@ -1867,8 +1884,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Triton T-One 2027 Tamara Icardo",
    "scheda": "starvie-triton-t-one-2027",
-   "prezzo": "276,90 €",
-   "euro": 276.9
+   "prezzo": "282,90 €",
+   "euro": 282.9
   },
   "B0GZ5K4R5B": {
    "img": "https://m.media-amazon.com/images/I/41WNhxUdblL._SL500_.jpg",
@@ -2041,8 +2058,11 @@
    "h": 500,
    "titolo": "Wilson Racchetta da Padel Optix V2 Lite, Per Principianti, Con Faccia in Fibra di Vetro Leggera, Bianco",
    "scheda": "wilson-optix-v2-lite-2026",
-   "prezzo": "76,20 €",
-   "euro": 76.2
+   "prezzo": "55,60 €",
+   "euro": 55.6,
+   "sconto": 14,
+   "prima": "65,00 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0G8RJSRFK": {
    "img": "https://m.media-amazon.com/images/I/41v+2Ie-BuL._SL500_.jpg",
@@ -2213,8 +2233,8 @@
    "h": 500,
    "titolo": "HEAD Pale unisex per adulti Radical Elite 2024 Pickleball Paddle, arancione, taglia unica",
    "scheda": "pickleball/head-radical-elite-2024",
-   "prezzo": "57,77 €",
-   "euro": 57.77
+   "prezzo": "57,79 €",
+   "euro": 57.79
   },
   "B0BSS87MK3": {
    "img": "https://m.media-amazon.com/images/I/41x2rH7ViwL._SL500_.jpg",
@@ -2249,8 +2269,8 @@
    "h": 500,
    "titolo": "Selkirk Sport SLK Dauntless Pickleball Paddles | Widebody Lagoon | Il nucleo PureFoam e il sistema di tuning MOI offrono prestazioni su tutti i campi e potenza affidabile",
    "scheda": "pickleball/slk-dauntless-widebody",
-   "prezzo": "146,39 €",
-   "euro": 146.39
+   "prezzo": "146,33 €",
+   "euro": 146.33
   },
   "B0FCQRHFRK": {
    "img": "https://m.media-amazon.com/images/I/31h7iQ7G9AL._SL500_.jpg",
@@ -2580,8 +2600,11 @@
    "h": 500,
    "titolo": "HEAD Coello Tour Padel Taschen L | Scomparto separato per le scarpe",
    "scheda": "regali",
-   "prezzo": "71,49 €",
-   "euro": 71.49
+   "prezzo": "47,00 €",
+   "euro": 47.0,
+   "sconto": 8,
+   "prima": "50,95 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0FSDRR152": {
    "img": "https://m.media-amazon.com/images/I/31Ho914XvDL._SL500_.jpg",
@@ -2601,8 +2624,8 @@
    "h": 500,
    "titolo": "Head Zaino da Tennis Base Backpack, Nero/Arancio, 17L",
    "scheda": "regali",
-   "prezzo": "32,69 €",
-   "euro": 32.69
+   "prezzo": "32,60 €",
+   "euro": 32.6
   },
   "B0D894FN7P": {
    "img": "https://m.media-amazon.com/images/I/41o06rJ0j7L._SL500_.jpg",
@@ -2764,8 +2787,8 @@
    "h": 500,
    "titolo": "Head Club Original - Maglietta da Uomo con Cappuccio, Marina Militare, L | facile da pulire | asciugatura rapida | regolatore di umidità | Elastico | 57% Poliestere | 38% Cotone | 5% Elastan",
    "scheda": "regali",
-   "prezzo": "49,33 €",
-   "euro": 49.33
+   "prezzo": "37,97 €",
+   "euro": 37.97
   },
   "B0107S4QDQ": {
    "img": "https://m.media-amazon.com/images/I/31LLf34ioVL._SL500_.jpg",
@@ -2804,9 +2827,9 @@
    "h": 500,
    "titolo": "HEAD Club Basic Skirts, Donna, Nero, M | regolatore di umidità | facile da pulire | asciugatura rapida | Colletto largo | Girovita con elastico",
    "scheda": "regali",
-   "prezzo": "25,99 €",
-   "euro": 25.99,
-   "sconto": 42,
+   "prezzo": "24,99 €",
+   "euro": 24.99,
+   "sconto": 44,
    "prima": "45,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -2915,8 +2938,8 @@
    "h": 500,
    "titolo": "DUNLOP RACCHETTA DA PADEL FX JUNIOR – Forma ibrida, telaio in grafite, bilanciamento medio, nucleo EVA morbida – Per junior",
    "scheda": "regali",
-   "prezzo": "50,99 €",
-   "euro": 50.99
+   "prezzo": "50,49 €",
+   "euro": 50.49
   },
   "B0FZX2F2JS": {
    "img": "https://m.media-amazon.com/images/I/41KtEYi6+qL._SL500_.jpg",
@@ -2969,8 +2992,8 @@
    "h": 500,
    "titolo": "Wilson Ball Pick Up Cestino Raccogli Palline, Nero, 75 Palline | In materiali sportivi ad alta resistenza, accessori da campo per allenamento, protezione della racchetta e zavorratura",
    "scheda": "regali",
-   "prezzo": "50,05 €",
-   "euro": 50.05
+   "prezzo": "49,05 €",
+   "euro": 49.05
   },
   "B0GS3G4WBD": {
    "img": "https://m.media-amazon.com/images/I/31CmZwUodnL._SL500_.jpg",
@@ -2986,7 +3009,9 @@
    "w": 303,
    "h": 500,
    "titolo": "HEAD Active - Asciugamano Microfibra con Elastico, Asciugamano Palestra, Sport, Fitness Morbido e Leggero a Rapida Asciugatura - Asciugamani Bagno Assorbente Salvaspazio da Viaggio 40x60, Uniform Blue",
-   "scheda": "regali"
+   "scheda": "regali",
+   "prezzo": "3,90 €",
+   "euro": 3.9
   },
   "B0FF78ZGYF": {
    "img": "https://m.media-amazon.com/images/I/317zuaiU7CL._SL500_.jpg",
