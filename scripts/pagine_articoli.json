@@ -1,5 +1,50 @@
 [
 {
+"path": "/it/articoli/collezione-bullpadel-2027/",
+"alt": {
+"it": "/it/articoli/collezione-bullpadel-2027/",
+"en": "/en/articles/bullpadel-2027-collection/",
+"es": "/es/articulos/coleccion-bullpadel-2027/",
+"fr": "/fr/articles/collection-bullpadel-2027/"
+}
+},
+{
+"path": "/it/articoli/collezione-siux-2027/",
+"alt": {
+"it": "/it/articoli/collezione-siux-2027/",
+"en": "/en/articles/siux-2027-collection/",
+"es": "/es/articulos/coleccion-siux-2027/",
+"fr": "/fr/articles/collection-siux-2027/"
+}
+},
+{
+"path": "/it/articoli/collezione-nox-2027/",
+"alt": {
+"it": "/it/articoli/collezione-nox-2027/",
+"en": "/en/articles/nox-2027-collection/",
+"es": "/es/articulos/coleccion-nox-2027/",
+"fr": "/fr/articles/collection-nox-2027/"
+}
+},
+{
+"path": "/it/articoli/padel-o-pickleball-quale-scegliere/",
+"alt": {
+"it": "/it/articoli/padel-o-pickleball-quale-scegliere/",
+"en": "/en/articles/padel-or-pickleball-which-to-choose/",
+"es": "/es/articulos/padel-o-pickleball-cual-elegir/",
+"fr": "/fr/articles/padel-ou-pickleball-lequel-choisir/"
+}
+},
+{
+"path": "/it/articoli/racchette-giocatori-pickleball/",
+"alt": {
+"it": "/it/articoli/racchette-giocatori-pickleball/",
+"en": "/en/articles/pickleball-pro-players-paddles/",
+"es": "/es/articulos/palas-jugadores-pickleball/",
+"fr": "/fr/articles/raquettes-joueurs-pickleball/"
+}
+},
+{
 "path": "/it/articoli/tendenze-racchette-padel-2027/",
 "alt": {
 "it": "/it/articoli/tendenze-racchette-padel-2027/",
@@ -420,6 +465,51 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/bullpadel-2027-collection/",
+"alt": {
+"it": "/it/articoli/collezione-bullpadel-2027/",
+"en": "/en/articles/bullpadel-2027-collection/",
+"es": "/es/articulos/coleccion-bullpadel-2027/",
+"fr": "/fr/articles/collection-bullpadel-2027/"
+}
+},
+{
+"path": "/en/articles/siux-2027-collection/",
+"alt": {
+"it": "/it/articoli/collezione-siux-2027/",
+"en": "/en/articles/siux-2027-collection/",
+"es": "/es/articulos/coleccion-siux-2027/",
+"fr": "/fr/articles/collection-siux-2027/"
+}
+},
+{
+"path": "/en/articles/nox-2027-collection/",
+"alt": {
+"it": "/it/articoli/collezione-nox-2027/",
+"en": "/en/articles/nox-2027-collection/",
+"es": "/es/articulos/coleccion-nox-2027/",
+"fr": "/fr/articles/collection-nox-2027/"
+}
+},
+{
+"path": "/en/articles/padel-or-pickleball-which-to-choose/",
+"alt": {
+"it": "/it/articoli/padel-o-pickleball-quale-scegliere/",
+"en": "/en/articles/padel-or-pickleball-which-to-choose/",
+"es": "/es/articulos/padel-o-pickleball-cual-elegir/",
+"fr": "/fr/articles/padel-ou-pickleball-lequel-choisir/"
+}
+},
+{
+"path": "/en/articles/pickleball-pro-players-paddles/",
+"alt": {
+"it": "/it/articoli/racchette-giocatori-pickleball/",
+"en": "/en/articles/pickleball-pro-players-paddles/",
+"es": "/es/articulos/palas-jugadores-pickleball/",
+"fr": "/fr/articles/raquettes-joueurs-pickleball/"
 }
 },
 {
@@ -846,6 +936,51 @@
 }
 },
 {
+"path": "/es/articulos/coleccion-bullpadel-2027/",
+"alt": {
+"it": "/it/articoli/collezione-bullpadel-2027/",
+"en": "/en/articles/bullpadel-2027-collection/",
+"es": "/es/articulos/coleccion-bullpadel-2027/",
+"fr": "/fr/articles/collection-bullpadel-2027/"
+}
+},
+{
+"path": "/es/articulos/coleccion-siux-2027/",
+"alt": {
+"it": "/it/articoli/collezione-siux-2027/",
+"en": "/en/articles/siux-2027-collection/",
+"es": "/es/articulos/coleccion-siux-2027/",
+"fr": "/fr/articles/collection-siux-2027/"
+}
+},
+{
+"path": "/es/articulos/coleccion-nox-2027/",
+"alt": {
+"it": "/it/articoli/collezione-nox-2027/",
+"en": "/en/articles/nox-2027-collection/",
+"es": "/es/articulos/coleccion-nox-2027/",
+"fr": "/fr/articles/collection-nox-2027/"
+}
+},
+{
+"path": "/es/articulos/padel-o-pickleball-cual-elegir/",
+"alt": {
+"it": "/it/articoli/padel-o-pickleball-quale-scegliere/",
+"en": "/en/articles/padel-or-pickleball-which-to-choose/",
+"es": "/es/articulos/padel-o-pickleball-cual-elegir/",
+"fr": "/fr/articles/padel-ou-pickleball-lequel-choisir/"
+}
+},
+{
+"path": "/es/articulos/palas-jugadores-pickleball/",
+"alt": {
+"it": "/it/articoli/racchette-giocatori-pickleball/",
+"en": "/en/articles/pickleball-pro-players-paddles/",
+"es": "/es/articulos/palas-jugadores-pickleball/",
+"fr": "/fr/articles/raquettes-joueurs-pickleball/"
+}
+},
+{
 "path": "/es/articulos/tendencias-palas-padel-2027/",
 "alt": {
 "it": "/it/articoli/tendenze-racchette-padel-2027/",
@@ -1266,6 +1401,51 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/collection-bullpadel-2027/",
+"alt": {
+"it": "/it/articoli/collezione-bullpadel-2027/",
+"en": "/en/articles/bullpadel-2027-collection/",
+"es": "/es/articulos/coleccion-bullpadel-2027/",
+"fr": "/fr/articles/collection-bullpadel-2027/"
+}
+},
+{
+"path": "/fr/articles/collection-siux-2027/",
+"alt": {
+"it": "/it/articoli/collezione-siux-2027/",
+"en": "/en/articles/siux-2027-collection/",
+"es": "/es/articulos/coleccion-siux-2027/",
+"fr": "/fr/articles/collection-siux-2027/"
+}
+},
+{
+"path": "/fr/articles/collection-nox-2027/",
+"alt": {
+"it": "/it/articoli/collezione-nox-2027/",
+"en": "/en/articles/nox-2027-collection/",
+"es": "/es/articulos/coleccion-nox-2027/",
+"fr": "/fr/articles/collection-nox-2027/"
+}
+},
+{
+"path": "/fr/articles/padel-ou-pickleball-lequel-choisir/",
+"alt": {
+"it": "/it/articoli/padel-o-pickleball-quale-scegliere/",
+"en": "/en/articles/padel-or-pickleball-which-to-choose/",
+"es": "/es/articulos/padel-o-pickleball-cual-elegir/",
+"fr": "/fr/articles/padel-ou-pickleball-lequel-choisir/"
+}
+},
+{
+"path": "/fr/articles/raquettes-joueurs-pickleball/",
+"alt": {
+"it": "/it/articoli/racchette-giocatori-pickleball/",
+"en": "/en/articles/pickleball-pro-players-paddles/",
+"es": "/es/articulos/palas-jugadores-pickleball/",
+"fr": "/fr/articles/raquettes-joueurs-pickleball/"
 }
 },
 {
