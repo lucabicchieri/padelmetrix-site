@@ -3306,6 +3306,18 @@ def art_pickleball_principianti_w(db):
     return art_pickleball_principianti(db, fonte, faq, scrivi_articolo, _tab4)
 
 
+from art_collezioni import art_collezione, slug_coll  # noqa: E402
+from art_pickleball_scelta import PG_SLUG, PS_SLUG, art_padel_o_pickleball, art_racchette_pro_pickleball  # noqa: E402
+for _m in ("bullpadel", "siux", "nox"):
+    DATE_ART[slug_coll(_m)] = "2026-12-01"
+DATE_ART[PS_SLUG] = "2026-12-01"
+DATE_ART[PG_SLUG] = "2026-12-01"
+
+
+def art_collezioni_w(db):
+    return [art_collezione(db, m, fonte, faq, scrivi_articolo, _tab4) for m in ("bullpadel", "siux", "nox")]
+
+
 def art_giovani_w(db):
     return art_giovani(db, fonte, faq, scrivi_articolo, _tab4)
 
@@ -3474,7 +3486,7 @@ def main():
     elenco = {}
     for l in LINGUE:
         set_lang(l)
-        arts = [art_numeri_2027_w(db), art_pickleball_principianti_w(db), art_pickleball_padel_w(db), giocatore(db, GIOCATORI[-1]), art_superfici(db), art_giovani_w(db), art_vetri(db), art_metalbone_vertex(db), art_zidane(db), art_bela(db), art_metalbone(db), *regali(db), art_tolito(db), art_quad(db), art_durata(db), art_carbonio(db), art_peso(db), art_over50(db), art_scarpe(db), fitp_sorpasso(db), padel_regole(db), pickleball_regole(db), migliori_2026(db), confronti_2027(db), novita_2027(db), *(giocatore(db, G) for G in reversed(GIOCATORI[:-1])), galan(db), diablo(db)]  # più recenti in alto
+        arts = [*art_collezioni_w(db), art_padel_o_pickleball(db, fonte, faq, scrivi_articolo, _tab4), art_racchette_pro_pickleball(db, fonte, faq, scrivi_articolo, _tab4), art_numeri_2027_w(db), art_pickleball_principianti_w(db), art_pickleball_padel_w(db), giocatore(db, GIOCATORI[-1]), art_superfici(db), art_giovani_w(db), art_vetri(db), art_metalbone_vertex(db), art_zidane(db), art_bela(db), art_metalbone(db), *regali(db), art_tolito(db), art_quad(db), art_durata(db), art_carbonio(db), art_peso(db), art_over50(db), art_scarpe(db), fitp_sorpasso(db), padel_regole(db), pickleball_regole(db), migliori_2026(db), confronti_2027(db), novita_2027(db), *(giocatore(db, G) for G in reversed(GIOCATORI[:-1])), galan(db), diablo(db)]  # più recenti in alto
         indice(arts)
         for slug, titolo, desc in arts:
             x = elenco.setdefault(slug, {"slug": slug, "cat": categoria(slug), "data": DATE_ART.get(slug, OGGI_ISO), "racchette": RACCHETTE_ARTICOLO.get(slug, []), "titolo": {}, "desc": {}, "url": {}})
