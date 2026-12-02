@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-02T07:59Z",
+ "aggiornato": "2026-12-02T09:42Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -16,8 +16,8 @@
    "h": 500,
    "titolo": "Adidas Arrow Hit Ctrl 2026 | Rotondo | Ibrido – Carbonio / Fibra di vetro | Bilanciato | Controllo | Torneo",
    "scheda": "adidas-arrow-hit-ctrl-2026",
-   "prezzo": "170,50 €",
-   "euro": 170.5,
+   "prezzo": "169,50 €",
+   "euro": 169.5,
    "sconto": 10,
    "prima": "189,00 €",
    "tipo_prima": "WAS_PRICE"
@@ -55,9 +55,9 @@
    "h": 500,
    "titolo": "Adidas - Racchetta padel - Cross It Light - 2026 | Rotondo | 24K Carbonio | Bilanciato | Controllo | Torneo",
    "scheda": "adidas-cross-it-light-2026",
-   "prezzo": "176,31 €",
-   "euro": 176.31,
-   "sconto": 7,
+   "prezzo": "174,48 €",
+   "euro": 174.48,
+   "sconto": 8,
    "prima": "188,90 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -352,7 +352,12 @@
    "w": 500,
    "h": 500,
    "titolo": "Babolat Stima Vita 2025",
-   "scheda": "babolat-stima-vita-2025"
+   "scheda": "babolat-stima-vita-2025",
+   "prezzo": "66,50 €",
+   "euro": 66.5,
+   "sconto": 26,
+   "prima": "89,95 €",
+   "tipo_prima": "LIST_PRICE"
   },
   "B0GHWQFTLG": {
    "img": "https://m.media-amazon.com/images/I/41TtC++PigL._SL500_.jpg",
@@ -995,8 +1000,11 @@
    "h": 500,
    "titolo": "HEAD Extreme One 2025 Racchette da padel 374g Unisex blu scuro",
    "scheda": "head-extreme-one-2025",
-   "prezzo": "148,95 €",
-   "euro": 148.95
+   "prezzo": "138,00 €",
+   "euro": 138.0,
+   "sconto": 8,
+   "prima": "149,50 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0H82BHJ41": {
    "img": "https://m.media-amazon.com/images/I/41hZTJIUJCL._SL500_.jpg",
@@ -1013,6 +1021,31 @@
    "h": 500,
    "titolo": "HEAD Graphene 360 Gamma PRO 2022",
    "scheda": "head-graphene-360-plus-gamma-pro-2022"
+  },
+  "B0HGRSYDGD": {
+   "img": "https://m.media-amazon.com/images/I/4134Dvz5ylL._SL500_.jpg",
+   "w": 375,
+   "h": 500,
+   "titolo": "HEAD Racchetta Padel Gravity Motion 2027",
+   "scheda": "head-gravity-motion-2027",
+   "prezzo": "230,67 €",
+   "euro": 230.67
+  },
+  "B0HSV66MHF": {
+   "img": "https://m.media-amazon.com/images/I/41pv--nOjDL._SL500_.jpg",
+   "w": 375,
+   "h": 500,
+   "titolo": "HEAD Gravity Pro 2027 - Racchetta da paddle | Giocatori avanzati",
+   "scheda": "head-gravity-pro-2027"
+  },
+  "B0HGRSYVTZ": {
+   "img": "https://m.media-amazon.com/images/I/41+jVlEcA4L._SL500_.jpg",
+   "w": 375,
+   "h": 500,
+   "titolo": "HEAD Racchetta Padel Gravity Team 2027",
+   "scheda": "head-gravity-team-2027",
+   "prezzo": "164,15 €",
+   "euro": 164.15
   },
   "B0FRZCXCRR": {
    "img": "https://m.media-amazon.com/images/I/41bUg4IDp4L._SL500_.jpg",
@@ -1054,6 +1087,15 @@
    "titolo": "HEAD Racchetta a padel Speed Motion 2025 - Perfetto equilibrio tra potenza e controllo, facilmente manovrabile, Teardrop",
    "scheda": "head-speed-motion-2025"
   },
+  "B0HGRRMBFJ": {
+   "img": "https://m.media-amazon.com/images/I/41piDvU6SiL._SL500_.jpg",
+   "w": 375,
+   "h": 500,
+   "titolo": "HEAD Racchetta da paddle Speed Motion 2027",
+   "scheda": "head-speed-motion-2027",
+   "prezzo": "255,64 €",
+   "euro": 255.64
+  },
   "B0DNTQTRND": {
    "img": "https://m.media-amazon.com/images/I/31RqxJY2+TL._SL500_.jpg",
    "w": 500,
@@ -1074,6 +1116,13 @@
    "sconto": 58,
    "prima": "280,00 €",
    "tipo_prima": "LIST_PRICE"
+  },
+  "B0HSV58CB8": {
+   "img": "https://m.media-amazon.com/images/I/41HOOfQANYL._SL500_.jpg",
+   "w": 375,
+   "h": 500,
+   "titolo": "HEAD Speed Pro 2027 - Racchetta da paddle | Giocatori avanzati e professionisti",
+   "scheda": "head-speed-pro-2027"
   },
   "B0HQNWHVKQ": {
    "img": "https://m.media-amazon.com/images/I/31lChw1PPbL._SL500_.jpg",
@@ -1172,8 +1221,8 @@
    "h": 500,
    "titolo": "Nox At10 Genius 18k Alum by Agustin Tapia 2026",
    "scheda": "nox-at10-genius-18k-alum-2026",
-   "prezzo": "204,00 €",
-   "euro": 204.0
+   "prezzo": "209,00 €",
+   "euro": 209.0
   },
   "B0DHT12YC4": {
    "img": "https://m.media-amazon.com/images/I/41jW1zvYXmL._SL500_.jpg",
@@ -1673,8 +1722,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Black Titan Blue 2027",
    "scheda": "starvie-black-titan-2027",
-   "prezzo": "276,90 €",
-   "euro": 276.9
+   "prezzo": "282,90 €",
+   "euro": 282.9
   },
   "B0FVCTTW17": {
    "img": "https://m.media-amazon.com/images/I/41+gU7OQmmL._SL500_.jpg",
@@ -2184,8 +2233,8 @@
    "h": 500,
    "titolo": "HEAD Pickleball Extreme Tour Lite 2023",
    "scheda": "pickleball/head-extreme-tour-lite-2023",
-   "prezzo": "86,99 €",
-   "euro": 86.99
+   "prezzo": "88,99 €",
+   "euro": 88.99
   },
   "B0BSXTY3RK": {
    "img": "https://m.media-amazon.com/images/I/31bm1ryyFxL._SL500_.jpg",
@@ -2867,8 +2916,8 @@
    "h": 500,
    "titolo": "DUNLOP RACCHETTA DA PADEL FX JUNIOR – Forma ibrida, telaio in grafite, bilanciamento medio, nucleo EVA morbida – Per junior",
    "scheda": "regali",
-   "prezzo": "50,49 €",
-   "euro": 50.49
+   "prezzo": "49,49 €",
+   "euro": 49.49
   },
   "B0FZX2F2JS": {
    "img": "https://m.media-amazon.com/images/I/41KtEYi6+qL._SL500_.jpg",
@@ -2938,9 +2987,7 @@
    "w": 303,
    "h": 500,
    "titolo": "HEAD Active - Asciugamano Microfibra con Elastico, Asciugamano Palestra, Sport, Fitness Morbido e Leggero a Rapida Asciugatura - Asciugamani Bagno Assorbente Salvaspazio da Viaggio 40x60, Uniform Blue",
-   "scheda": "regali",
-   "prezzo": "3,90 €",
-   "euro": 3.9
+   "scheda": "regali"
   },
   "B0FF78ZGYF": {
    "img": "https://m.media-amazon.com/images/I/317zuaiU7CL._SL500_.jpg",
