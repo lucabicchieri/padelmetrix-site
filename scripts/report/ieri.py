@@ -42,6 +42,12 @@ def main():
     except Exception as e:  # noqa: BLE001
         out["errori"].append(f"GA4: {e}")
     try:
+        # Pagina esatta di provenienza dei referral (se il sito d'origine invia solo il dominio, compare solo quello)
+        out["ga_referral"] = ga(s, prop, g, g, ["sessionSource", "pageReferrer", "landingPage"], ["sessions", "engagementRate"], limite=30, ordina="sessions",
+                                filtro={"filter": {"fieldName": "sessionMedium", "stringFilter": {"matchType": "EXACT", "value": "referral"}}})
+    except Exception as e:  # noqa: BLE001
+        out["errori"].append(f"GA4 referral: {e}")
+    try:
         out["gsc_giorni"] = gsc_all(s, g - dt.timedelta(days=27), oggi, ["date"], limite=100)
         out["gsc_query"] = gsc_all(s, g, g, ["query"], limite=40)
         out["gsc_pagine"] = gsc_all(s, g, g, ["page"], limite=30)
