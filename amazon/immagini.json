@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T08:57Z",
+ "aggiornato": "2026-12-04T19:04Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -16,9 +16,9 @@
    "h": 500,
    "titolo": "Adidas Arrow Hit Ctrl 2026 | Rotondo | Ibrido – Carbonio / Fibra di vetro | Bilanciato | Controllo | Torneo",
    "scheda": "adidas-arrow-hit-ctrl-2026",
-   "prezzo": "171,50 €",
-   "euro": 171.5,
-   "sconto": 9,
+   "prezzo": "175,00 €",
+   "euro": 175.0,
+   "sconto": 7,
    "prima": "189,00 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -106,8 +106,11 @@
    "h": 500,
    "titolo": "Adidas Drive Light 2026 | Rotondo | Fibra di vetro | Bilanciata al manico | Controllo | Principianti",
    "scheda": "adidas-drive-light-2026",
-   "prezzo": "67,90 €",
-   "euro": 67.9
+   "prezzo": "58,90 €",
+   "euro": 58.9,
+   "sconto": 14,
+   "prima": "68,75 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0HLQCSZ2Y": {
    "img": "https://m.media-amazon.com/images/I/319kubkB9WL._SL500_.jpg",
@@ -131,9 +134,9 @@
    "h": 500,
    "titolo": "adidas Metalbone 2026 - Racchetta da padel, 502 g, colore: Nero | Diamante | 16K Carbonio | Bilanciato | Potenza | Torneo",
    "scheda": "adidas-metalbone-2026",
-   "prezzo": "169,71 €",
-   "euro": 169.71,
-   "sconto": 15,
+   "prezzo": "171,00 €",
+   "euro": 171.0,
+   "sconto": 14,
    "prima": "199,00 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -180,8 +183,8 @@
    "h": 500,
    "titolo": "Adidas Metalbone Carbon Ctrl 3.4 2025 - Racchetta da padel taglia unica",
    "scheda": "adidas-metalbone-carbon-ctrl-3-4-2025",
-   "prezzo": "132,48 €",
-   "euro": 132.48
+   "prezzo": "132,98 €",
+   "euro": 132.98
   },
   "B0FZWPWLSD": {
    "img": "https://m.media-amazon.com/images/I/41+ao7Iq6bL._SL500_.jpg",
@@ -204,7 +207,7 @@
    "prezzo": "170,50 €",
    "euro": 170.5,
    "sconto": 15,
-   "prima": "199,90 €",
+   "prima": "199,50 €",
    "tipo_prima": "WAS_PRICE"
   },
   "B0H2WL5C39": {
@@ -252,9 +255,9 @@
    "h": 500,
    "titolo": "adidas - Racchetta da padel - Metalbone Team Light - 2026 | Rotondo | Fibra di vetro | Bilanciata al manico | Controllo | Avanzato",
    "scheda": "adidas-metalbone-team-light-2026",
-   "prezzo": "100,09 €",
-   "euro": 100.09,
-   "sconto": 50,
+   "prezzo": "104,95 €",
+   "euro": 104.95,
+   "sconto": 48,
    "prima": "200,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -282,8 +285,8 @@
    "h": 500,
    "titolo": "Adidas Racchetta Da Padel Metalbone Zz Team One Size | Rotondo | Fibra di vetro | Bilanciato | Tutt'attorno | Avanzato",
    "scheda": "adidas-metalbone-zz-team-2026",
-   "prezzo": "131,00 €",
-   "euro": 131.0
+   "prezzo": "130,99 €",
+   "euro": 130.99
   },
   "B0DDXWRXZ5": {
    "img": "https://m.media-amazon.com/images/I/415mipjMt5L._SL500_.jpg",
@@ -300,8 +303,11 @@
    "h": 500,
    "titolo": "Adidas Rx Series 2026 | Rotondo | Fibra di vetro | Bilanciato | Controllo | Avanzato",
    "scheda": "adidas-rx-series-2026",
-   "prezzo": "74,98 €",
-   "euro": 74.98
+   "prezzo": "69,50 €",
+   "euro": 69.5,
+   "sconto": 11,
+   "prima": "77,72 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0FZX6Q474": {
    "img": "https://m.media-amazon.com/images/I/4147-EtcgXL._SL500_.jpg",
@@ -362,8 +368,8 @@
    "h": 500,
    "titolo": "Babolat Technical Veron 3.0 Padel Hit Senior",
    "scheda": "babolat-technical-veron-3-0-2026",
-   "prezzo": "144,95 €",
-   "euro": 144.95
+   "prezzo": "174,00 €",
+   "euro": 174.0
   },
   "B0DTTK6P18": {
    "img": "https://m.media-amazon.com/images/I/41VrFwFNgBL._SL500_.jpg",
@@ -378,8 +384,8 @@
    "h": 500,
    "titolo": "Babolat Veron Juan Lebron 3.0 - Racchetta da paddle (arancione/nero)",
    "scheda": "babolat-veron-juan-lebron-3-0-2026",
-   "prezzo": "129,95 €",
-   "euro": 129.95
+   "prezzo": "130,00 €",
+   "euro": 130.0
   },
   "B0G4XY2Q2R": {
    "img": "https://m.media-amazon.com/images/I/41MExWnyPlL._SL500_.jpg",
@@ -396,11 +402,8 @@
    "h": 500,
    "titolo": "Babolat Viper Soft Juan Lebrón 3.0 – Racchetta da Padel Professionale, Potenza Dinamica e Comfort, Edizione Signature Juan Lebrón 2026",
    "scheda": "babolat-viper-soft-juan-lebron-3-0-2026",
-   "prezzo": "160,00 €",
-   "euro": 160.0,
-   "sconto": 19,
-   "prima": "197,90 €",
-   "tipo_prima": "WAS_PRICE"
+   "prezzo": "159,00 €",
+   "euro": 159.0
   },
   "B0HLGBMV7S": {
    "img": "https://m.media-amazon.com/images/I/41C92T+xEkL._SL500_.jpg",
@@ -408,8 +411,8 @@
    "h": 500,
    "titolo": "Babolat Viper Soft Juan Lebron 3.1 - Racchetta da Padel",
    "scheda": "babolat-viper-soft-juan-lebron-3-1-2027",
-   "prezzo": "292,73 €",
-   "euro": 292.73
+   "prezzo": "289,00 €",
+   "euro": 289.0
   },
   "B0G6LL9HS6": {
    "img": "https://m.media-amazon.com/images/I/41z4rRajhvL._SL500_.jpg",
@@ -426,8 +429,8 @@
    "h": 500,
    "titolo": "Black Crown - Racchetta da Padel Gladius Force - Alucarbonio 18K + Carbonio 3K - Gomma Hard EVA Black - Forma Ibrida - Potenza 60% e Controllo 40% - Giocatori Intermedi e Avanzati - Peso 355-370 g",
    "scheda": "black-crown-gladius-force-2026",
-   "prezzo": "140,00 €",
-   "euro": 140.0
+   "prezzo": "119,00 €",
+   "euro": 119.0
   },
   "B0HCC6Y9J1": {
    "img": "https://m.media-amazon.com/images/I/41UeyaO8XVL._SL500_.jpg",
@@ -453,8 +456,8 @@
    "h": 500,
    "titolo": "Black Crown - Racchetta da Padel Patron Kore - Carbonio 24K - Gomma 3XPLAY EVA - Forma Ibrida - Potenza 60% e Controllo 40% - Giocatori Avanzati - Telaio 100% Carbonio con Aero Carbon - Peso 355-370 g",
    "scheda": "black-crown-patron-kore-2026",
-   "prezzo": "230,00 €",
-   "euro": 230.0
+   "prezzo": "179,00 €",
+   "euro": 179.0
   },
   "B0G6LDCNTX": {
    "img": "https://m.media-amazon.com/images/I/416ryOZvS7L._SL500_.jpg",
@@ -614,12 +617,10 @@
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Ionic Power 26",
-   "scheda": "bullpadel-ionic-power-2026",
-   "prezzo": "132,99 €",
-   "euro": 132.99
+   "scheda": "bullpadel-ionic-power-2026"
   },
   "B0FPT5S2P7": {
-   "img": "https://m.media-amazon.com/images/I/41dx67ZzoTL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41shE5CtMXL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Neuron 02",
@@ -628,7 +629,7 @@
    "euro": 149.0
   },
   "B0FPTLBV5T": {
-   "img": "https://m.media-amazon.com/images/I/41VvcopR8PL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41ExsqokfOL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Neuron 02 Edge",
@@ -676,7 +677,7 @@
    "tipo_prima": "WAS_PRICE"
   },
   "B0FPT66NNF": {
-   "img": "https://m.media-amazon.com/images/I/31gSsKjhbzL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41XOPSVXHIL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Vertex 05",
@@ -697,7 +698,7 @@
    "euro": 259.0
   },
   "B0FQK5LWH2": {
-   "img": "https://m.media-amazon.com/images/I/41B3Sf3cHeL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41VrD29GFgL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Vertex 05 Geo",
@@ -718,7 +719,7 @@
    "euro": 292.5
   },
   "B0FPTL5GH8": {
-   "img": "https://m.media-amazon.com/images/I/418mFNDvMeL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41c3H2vUZDL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Vertex 05 Woman",
@@ -731,12 +732,10 @@
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Xplo 25",
-   "scheda": "bullpadel-xplo-2025",
-   "prezzo": "118,50 €",
-   "euro": 118.5
+   "scheda": "bullpadel-xplo-2025"
   },
   "B0FQK9DGR8": {
-   "img": "https://m.media-amazon.com/images/I/41S15w46UxL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41Vo6kyzIlL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Xplo 26",
@@ -757,7 +756,7 @@
    "euro": 96.5
   },
   "B0FPTKMRSS": {
-   "img": "https://m.media-amazon.com/images/I/418uSvWulfL._SL500_.jpg",
+   "img": "https://m.media-amazon.com/images/I/41V8MH-H2QL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Xplo Comfort 26",
@@ -792,8 +791,8 @@
    "h": 500,
    "titolo": "Racchetta Drop Shot Axion Control 1.0 2025",
    "scheda": "drop-shot-axion-control-1-0-2025",
-   "prezzo": "114,75 €",
-   "euro": 114.75
+   "prezzo": "112,47 €",
+   "euro": 112.47
   },
   "B0F6SZNW7R": {
    "img": "https://m.media-amazon.com/images/I/41eDapOchhL._SL500_.jpg",
@@ -918,8 +917,8 @@
    "h": 500,
    "titolo": "Enebe Mustang Blue 2025",
    "scheda": "enebe-mustang-2025",
-   "prezzo": "109,95 €",
-   "euro": 109.95
+   "prezzo": "102,00 €",
+   "euro": 102.0
   },
   "B0GGKSV2M3": {
    "img": "https://m.media-amazon.com/images/I/41djpXeSBcL._SL500_.jpg",
@@ -963,9 +962,9 @@
    "h": 500,
    "titolo": "HEAD Coello Motion 2026 Racchette da padel 390g Unisex grigio",
    "scheda": "head-coello-motion-2026",
-   "prezzo": "229,00 €",
-   "euro": 229.0,
-   "sconto": 35,
+   "prezzo": "196,00 €",
+   "euro": 196.0,
+   "sconto": 44,
    "prima": "350,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -987,9 +986,9 @@
    "h": 500,
    "titolo": "HEAD Extreme Motion 2026",
    "scheda": "head-extreme-motion-2026",
-   "prezzo": "158,00 €",
-   "euro": 158.0,
-   "sconto": 5,
+   "prezzo": "157,00 €",
+   "euro": 157.0,
+   "sconto": 6,
    "prima": "166,50 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -1220,8 +1219,8 @@
    "h": 500,
    "titolo": "Nox At10 Genius 18k Alum by Agustin Tapia 2026",
    "scheda": "nox-at10-genius-18k-alum-2026",
-   "prezzo": "230,00 €",
-   "euro": 230.0,
+   "prezzo": "229,00 €",
+   "euro": 229.0,
    "sconto": 41,
    "prima": "389,99 €",
    "tipo_prima": "LIST_PRICE"
@@ -1241,8 +1240,8 @@
    "h": 500,
    "titolo": "Nox At10 Genius By Agustín Tapia Junior 2026",
    "scheda": "nox-at10-genius-junior-2026",
-   "prezzo": "77,50 €",
-   "euro": 77.5
+   "prezzo": "90,27 €",
+   "euro": 90.27
   },
   "B0G16FSNG6": {
    "img": "https://m.media-amazon.com/images/I/41tjtnXLm6L._SL500_.jpg",
@@ -1266,11 +1265,8 @@
    "h": 500,
    "titolo": "Nox Ea10 Ventus Hybrid 12k Xtrem By Edu Alonso 2026",
    "scheda": "nox-ea10-ventus-hybrid-12k-xtrem-2026",
-   "prezzo": "135,90 €",
-   "euro": 135.9,
-   "sconto": 15,
-   "prima": "159,90 €",
-   "tipo_prima": "WAS_PRICE"
+   "prezzo": "170,00 €",
+   "euro": 170.0
   },
   "B0HHK69XZF": {
    "img": "https://m.media-amazon.com/images/I/41dkSoRsmaL._SL500_.jpg",
@@ -1341,8 +1337,8 @@
    "h": 500,
    "titolo": "Nox Racchetta Da Padel Pro Cup Soft By Agustin Tapia One Size",
    "scheda": "nox-pro-cup-soft-2027",
-   "prezzo": "207,43 €",
-   "euro": 207.43
+   "prezzo": "205,43 €",
+   "euro": 205.43
   },
   "B0F1V6HQGR": {
    "img": "https://m.media-amazon.com/images/I/41ukw5h+QaL._SL500_.jpg",
@@ -1369,8 +1365,8 @@
    "h": 500,
    "titolo": "NOX X-Aura 2026 Racchetta da Padel",
    "scheda": "nox-x-aura-2026",
-   "prezzo": "102,81 €",
-   "euro": 102.81
+   "prezzo": "93,30 €",
+   "euro": 93.3
   },
   "B0GWMCFWHX": {
    "img": "https://m.media-amazon.com/images/I/41mDONJIiyL._SL500_.jpg",
@@ -1981,8 +1977,8 @@
    "h": 500,
    "titolo": "Wilson Blade Jr V4 Racchetta da Padel Amatoriale, Verde | Racchetta da padel a goccia per principianti e giocatori amatoriali, con potenza, controllo, stabilità e comfort",
    "scheda": "wilson-blade-jr-v4-2026",
-   "prezzo": "74,00 €",
-   "euro": 74.0
+   "prezzo": "80,65 €",
+   "euro": 80.65
   },
   "B0GZJZYM9V": {
    "img": "https://m.media-amazon.com/images/I/31fqgpQFU1L._SL500_.jpg",
@@ -1999,8 +1995,8 @@
    "h": 500,
    "titolo": "Wilson Blade V4 Racchetta da Padel, Verde | Racchetta da padel a goccia per intermedi e avanzati, con potenza esplosiva, controllo preciso e stabilità",
    "scheda": "wilson-blade-v4-2026",
-   "prezzo": "119,70 €",
-   "euro": 119.7,
+   "prezzo": "119,85 €",
+   "euro": 119.85,
    "sconto": 8,
    "prima": "129,90 €",
    "tipo_prima": "WAS_PRICE"
@@ -2042,10 +2038,7 @@
    "titolo": "Wilson Endure V1 Racchette da padel 406g Unisex blu | Ibrido | Carbonio | Bilanciato | Tutt'attorno | Avanzato",
    "scheda": "wilson-endure-v1-2026",
    "prezzo": "126,50 €",
-   "euro": 126.5,
-   "sconto": 10,
-   "prima": "139,80 €",
-   "tipo_prima": "WAS_PRICE"
+   "euro": 126.5
   },
   "B0G8RWTLML": {
    "img": "https://m.media-amazon.com/images/I/31d3rk7Nc9L._SL500_.jpg",
@@ -2053,8 +2046,8 @@
    "h": 500,
    "titolo": "Wilson Optix V2 Lite Racchetta da Padel, Unisex, Bianco | In fibra di vetro con nucleo in schiuma morbida, racchetta da padel rotonda per principianti ad alta tolleranza",
    "scheda": "wilson-optix-v2-lite-2026",
-   "prezzo": "79,63 €",
-   "euro": 79.63
+   "prezzo": "78,35 €",
+   "euro": 78.35
   },
   "B0G8RJSRFK": {
    "img": "https://m.media-amazon.com/images/I/41v+2Ie-BuL._SL500_.jpg",
@@ -2092,8 +2085,8 @@
    "h": 500,
    "titolo": "JOOLA Racchetta da pickleball Collin Johns Scorpeus Pro V 16",
    "scheda": "pickleball/joola-scorpeus-pro-v-16mm",
-   "prezzo": "247,41 €",
-   "euro": 247.41,
+   "prezzo": "247,42 €",
+   "euro": 247.42,
    "sconto": 11,
    "prima": "279,00 €",
    "tipo_prima": "WAS_PRICE"
@@ -2116,8 +2109,8 @@
    "h": 500,
    "titolo": "JOOLA Racchetta da Pickleball Ben Johns Hyperion CFS, Paddle Professionale di Alta Qualità in Carbonio, Certificato USAPA, CFS 16mm, 42 x 19 cm",
    "scheda": "pickleball/joola-hyperion-cfs-16",
-   "prezzo": "168,73 €",
-   "euro": 168.73
+   "prezzo": "168,41 €",
+   "euro": 168.41
   },
   "B0C4M5TWRF": {
    "img": "https://m.media-amazon.com/images/I/31yB8Dom7HL._SL500_.jpg",
@@ -2179,8 +2172,8 @@
    "h": 500,
    "titolo": "HEAD Radical TEAM15 2026 pagaia per pickleball",
    "scheda": "pickleball/head-radical-team15-2026",
-   "prezzo": "96,73 €",
-   "euro": 96.73
+   "prezzo": "99,63 €",
+   "euro": 99.63
   },
   "B0G7K8VFZ7": {
    "img": "https://m.media-amazon.com/images/I/41Cb6V5D23L._SL500_.jpg",
@@ -2292,8 +2285,8 @@
    "h": 500,
    "titolo": "Selkirk Sport SLK Geo Pickleball Paddles | Fibra di carbonio | Widebody | Una racchetta da pickleball perdonante con un enorme punto dolce, costruita per il controllo su tutti i campi. Quadrante in",
    "scheda": "pickleball/slk-geo-widebody",
-   "prezzo": "127,94 €",
-   "euro": 127.94
+   "prezzo": "127,93 €",
+   "euro": 127.93
   },
   "B0786KK4TG": {
    "img": "https://m.media-amazon.com/images/I/31LLgMIgAtL._SL500_.jpg",
@@ -2395,8 +2388,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "11,95 €",
-   "euro": 11.95
+   "prezzo": "12,30 €",
+   "euro": 12.3
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2404,8 +2397,8 @@
    "h": 500,
    "titolo": "HEAD Padel Radical Balls, Esclusiva Amazon, 3 x 3 Lattine di Palline (9 Palline)",
    "scheda": "regali",
-   "prezzo": "15,98 €",
-   "euro": 15.98
+   "prezzo": "15,96 €",
+   "euro": 15.96
   },
   "B0DKJSNYTS": {
    "img": "https://m.media-amazon.com/images/I/51q0aRjXEdL._SL500_.jpg",
@@ -2422,8 +2415,8 @@
    "h": 500,
    "titolo": "Wilson Padel X3 Box (24 tubi da 3 palle)",
    "scheda": "regali",
-   "prezzo": "95,00 €",
-   "euro": 95.0
+   "prezzo": "91,69 €",
+   "euro": 91.69
   },
   "B0C71M5GYN": {
    "img": "https://m.media-amazon.com/images/I/41wR4y0B-wL._SL500_.jpg",
@@ -2637,7 +2630,10 @@
    "titolo": "NOX Zaino Luxury Open Series Nero/Marrone",
    "scheda": "regali",
    "prezzo": "42,00 €",
-   "euro": 42.0
+   "euro": 42.0,
+   "sconto": 14,
+   "prima": "48,99 €",
+   "tipo_prima": "LIST_PRICE"
   },
   "B0HHRPTN9L": {
    "img": "https://m.media-amazon.com/images/I/41MuXR0wPGL._SL500_.jpg",
@@ -2672,9 +2668,7 @@
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Hack Vibram 26v Blu Marino Dc91004000",
-   "scheda": "regali",
-   "prezzo": "117,49 €",
-   "euro": 117.49
+   "scheda": "regali"
   },
   "B0F1X5SWJH": {
    "img": "https://m.media-amazon.com/images/I/219ZwzyXHBL._SL500_.jpg",
@@ -2774,9 +2768,9 @@
    "h": 500,
    "titolo": "Joma 100438.700.xl Bermuda Tennis Sports Bermudes Uomo Drive, Royal, XL",
    "scheda": "regali",
-   "prezzo": "9,49 €",
-   "euro": 9.49,
-   "sconto": 35,
+   "prezzo": "8,99 €",
+   "euro": 8.99,
+   "sconto": 38,
    "prima": "14,50 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -2786,8 +2780,8 @@
    "h": 500,
    "titolo": "Head Club Original - Maglietta da Uomo con Cappuccio, Marina Militare, L | facile da pulire | asciugatura rapida | regolatore di umidità | Elastico | 57% Poliestere | 38% Cotone | 5% Elastan",
    "scheda": "regali",
-   "prezzo": "46,78 €",
-   "euro": 46.78
+   "prezzo": "39,45 €",
+   "euro": 39.45
   },
   "B0107S4QDQ": {
    "img": "https://m.media-amazon.com/images/I/31LLf34ioVL._SL500_.jpg",
@@ -2892,8 +2886,8 @@
    "h": 500,
    "titolo": "HEAD PADEL CREW 1P",
    "scheda": "regali",
-   "prezzo": "9,77 €",
-   "euro": 9.77,
+   "prezzo": "9,76 €",
+   "euro": 9.76,
    "sconto": 19,
    "prima": "11,99 €",
    "tipo_prima": "LIST_PRICE"
@@ -2916,9 +2910,9 @@
    "h": 500,
    "titolo": "Coello Junior 2026",
    "scheda": "regali",
-   "prezzo": "72,91 €",
-   "euro": 72.91,
-   "sconto": 9,
+   "prezzo": "70,31 €",
+   "euro": 70.31,
+   "sconto": 12,
    "prima": "80,21 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -3028,8 +3022,8 @@
    "h": 500,
    "titolo": "BIKKOA Occhiali da paddle GOAT lente protettiva",
    "scheda": "regali",
-   "prezzo": "102,99 €",
-   "euro": 102.99
+   "prezzo": "127,19 €",
+   "euro": 127.19
   },
   "8817179795": {
    "img": "https://m.media-amazon.com/images/I/41-Z4pfC-vL._SL500_.jpg",
