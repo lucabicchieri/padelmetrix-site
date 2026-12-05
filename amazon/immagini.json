@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-05T06:33Z",
+ "aggiornato": "2026-12-05T13:21Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -106,11 +106,8 @@
    "h": 500,
    "titolo": "Adidas Drive Light 2026 | Rotondo | Fibra di vetro | Bilanciata al manico | Controllo | Principianti",
    "scheda": "adidas-drive-light-2026",
-   "prezzo": "58,90 €",
-   "euro": 58.9,
-   "sconto": 14,
-   "prima": "68,75 €",
-   "tipo_prima": "WAS_PRICE"
+   "prezzo": "69,99 €",
+   "euro": 69.99
   },
   "B0HLQCSZ2Y": {
    "img": "https://m.media-amazon.com/images/I/319kubkB9WL._SL500_.jpg",
@@ -165,8 +162,8 @@
    "h": 500,
    "titolo": "adidas Metalbone Carbon 2026 - Racchetta da paddle, 453 g, colore: Nero | Palla da tennis ufficiale US Open con feltro di alta qualità, rimbalzo uniforme della palla e qualità di gioco costante",
    "scheda": "adidas-metalbone-carbon-2026",
-   "prezzo": "163,99 €",
-   "euro": 163.99
+   "prezzo": "161,90 €",
+   "euro": 161.9
   },
   "B0FZX36DDZ": {
    "img": "https://m.media-amazon.com/images/I/41ye9oHfkWL._SL500_.jpg",
@@ -411,8 +408,8 @@
    "h": 500,
    "titolo": "Babolat Viper Soft Juan Lebron 3.1 - Racchetta da Padel",
    "scheda": "babolat-viper-soft-juan-lebron-3-1-2027",
-   "prezzo": "289,00 €",
-   "euro": 289.0
+   "prezzo": "288,00 €",
+   "euro": 288.0
   },
   "B0G6LL9HS6": {
    "img": "https://m.media-amazon.com/images/I/41z4rRajhvL._SL500_.jpg",
@@ -634,8 +631,8 @@
    "h": 500,
    "titolo": "Bullpadel Neuron 02 Edge",
    "scheda": "bullpadel-neuron-02-edge-2026",
-   "prezzo": "188,00 €",
-   "euro": 188.0
+   "prezzo": "161,00 €",
+   "euro": 161.0
   },
   "B0HG1L21LR": {
    "img": "https://m.media-amazon.com/images/I/41sLE4y88jL._SL500_.jpg",
@@ -1265,8 +1262,11 @@
    "h": 500,
    "titolo": "Nox Ea10 Ventus Hybrid 12k Xtrem By Edu Alonso 2026",
    "scheda": "nox-ea10-ventus-hybrid-12k-xtrem-2026",
-   "prezzo": "170,00 €",
-   "euro": 170.0
+   "prezzo": "135,50 €",
+   "euro": 135.5,
+   "sconto": 15,
+   "prima": "159,90 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0HHK69XZF": {
    "img": "https://m.media-amazon.com/images/I/41dkSoRsmaL._SL500_.jpg",
@@ -1707,8 +1707,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Astrum+ Black 2027",
    "scheda": "starvie-astrum-plus-2027",
-   "prezzo": "254,90 €",
-   "euro": 254.9
+   "prezzo": "248,90 €",
+   "euro": 248.9
   },
   "B0FVD3Q8QZ": {
    "img": "https://m.media-amazon.com/images/I/41yWOP-Z5jL._SL500_.jpg",
@@ -1725,8 +1725,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Black Titan Blue 2027",
    "scheda": "starvie-black-titan-2027",
-   "prezzo": "276,90 €",
-   "euro": 276.9
+   "prezzo": "282,90 €",
+   "euro": 282.9
   },
   "B0FVCTTW17": {
    "img": "https://m.media-amazon.com/images/I/41+gU7OQmmL._SL500_.jpg",
@@ -1743,8 +1743,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Drax+ 2027",
    "scheda": "starvie-drax-plus-2027",
-   "prezzo": "201,90 €",
-   "euro": 201.9
+   "prezzo": "195,90 €",
+   "euro": 195.9
   },
   "B0HJHTM2XL": {
    "img": "https://m.media-amazon.com/images/I/31JQToJQbaL._SL500_.jpg",
@@ -1851,8 +1851,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Triton Balance+ 2027",
    "scheda": "starvie-triton-balance-plus-2027",
-   "prezzo": "268,90 €",
-   "euro": 268.9
+   "prezzo": "262,90 €",
+   "euro": 262.9
   },
   "B0FVCX7G88": {
    "img": "https://m.media-amazon.com/images/I/41vbFypEX7L._SL500_.jpg",
@@ -1878,8 +1878,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Triton T-One 2027 Tamara Icardo",
    "scheda": "starvie-triton-t-one-2027",
-   "prezzo": "282,90 €",
-   "euro": 282.9
+   "prezzo": "276,90 €",
+   "euro": 276.9
   },
   "B0GZ5K4R5B": {
    "img": "https://m.media-amazon.com/images/I/41WNhxUdblL._SL500_.jpg",
@@ -1887,8 +1887,8 @@
    "h": 500,
    "titolo": "Racchetta Tecnifibre Curva Speed 2026 16curspe26",
    "scheda": "tecnifibre-curva-speed-2026",
-   "prezzo": "135,00 €",
-   "euro": 135.0
+   "prezzo": "134,90 €",
+   "euro": 134.9
   },
   "B0DHD6RT64": {
    "img": "https://m.media-amazon.com/images/I/31CkUSBBIlL._SL500_.jpg",
@@ -1959,8 +1959,8 @@
    "h": 500,
    "titolo": "Wilson Bela Junior V2 Racchetta da Padel, Bambini, Rosso e Nero | In fibra di carbonio 3K con foratura DuoGrid e texture Spin2, racchetta da padel a goccia per massimo spin e potenza",
    "scheda": "wilson-bela-junior-v2-2023",
-   "prezzo": "93,91 €",
-   "euro": 93.91
+   "prezzo": "120,48 €",
+   "euro": 120.48
   },
   "B0HR9N4CWR": {
    "img": "https://m.media-amazon.com/images/I/51rV-nPhbZL._SL500_.jpg",
@@ -2215,8 +2215,8 @@
    "h": 500,
    "titolo": "HEAD Pale unisex per adulti Radical Elite 2024 Pickleball Paddle, arancione, taglia unica",
    "scheda": "pickleball/head-radical-elite-2024",
-   "prezzo": "61,15 €",
-   "euro": 61.15
+   "prezzo": "61,12 €",
+   "euro": 61.12
   },
   "B0BSS87MK3": {
    "img": "https://m.media-amazon.com/images/I/41x2rH7ViwL._SL500_.jpg",
@@ -2277,7 +2277,9 @@
    "w": 500,
    "h": 500,
    "titolo": "Selkirk SLK Halo Control XL - Pagaia da pickleball in fibra di carbonio con nucleo in polimero Rev-Core Power | Ultimate Spin & Power | Blu",
-   "scheda": "pickleball/slk-halo-control-xl"
+   "scheda": "pickleball/slk-halo-control-xl",
+   "prezzo": "129,41 €",
+   "euro": 129.41
   },
   "B0GLGVDCSN": {
    "img": "https://m.media-amazon.com/images/I/31VRWzNV9lL._SL500_.jpg",
@@ -2388,8 +2390,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "12,62 €",
-   "euro": 12.62
+   "prezzo": "12,87 €",
+   "euro": 12.87
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2569,8 +2571,8 @@
    "h": 500,
    "titolo": "adidas Control Black 2026 Borsa per racchetta da padel Padel Unisex nero",
    "scheda": "regali",
-   "prezzo": "44,99 €",
-   "euro": 44.99
+   "prezzo": "36,50 €",
+   "euro": 36.5
   },
   "B0G15TNJW3": {
    "img": "https://m.media-amazon.com/images/I/31ScaamGeaL._SL500_.jpg",
@@ -2620,8 +2622,8 @@
    "h": 500,
    "titolo": "Head Zaino da Tennis Base Backpack, Nero/Arancio, 17L",
    "scheda": "regali",
-   "prezzo": "30,00 €",
-   "euro": 30.0
+   "prezzo": "33,94 €",
+   "euro": 33.94
   },
   "B0D894FN7P": {
    "img": "https://m.media-amazon.com/images/I/41o06rJ0j7L._SL500_.jpg",
@@ -2886,9 +2888,9 @@
    "h": 500,
    "titolo": "HEAD PADEL CREW 1P",
    "scheda": "regali",
-   "prezzo": "9,76 €",
-   "euro": 9.76,
-   "sconto": 19,
+   "prezzo": "9,79 €",
+   "euro": 9.79,
+   "sconto": 18,
    "prima": "11,99 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -2922,8 +2924,8 @@
    "h": 500,
    "titolo": "DUNLOP RACCHETTA DA PADEL FX JUNIOR – Forma ibrida, telaio in grafite, bilanciamento medio, nucleo EVA morbida – Per junior",
    "scheda": "regali",
-   "prezzo": "50,49 €",
-   "euro": 50.49
+   "prezzo": "49,49 €",
+   "euro": 49.49
   },
   "B0FZX2F2JS": {
    "img": "https://m.media-amazon.com/images/I/41KtEYi6+qL._SL500_.jpg",
@@ -2949,8 +2951,8 @@
    "h": 500,
    "titolo": "Portachiavi Bullpadel Hack 04 26",
    "scheda": "regali",
-   "prezzo": "13,99 €",
-   "euro": 13.99
+   "prezzo": "4,90 €",
+   "euro": 4.9
   },
   "B015PQP26U": {
    "img": "https://m.media-amazon.com/images/I/31DHQdwI-6L._SL500_.jpg",
