@@ -99,12 +99,30 @@
 }
 },
 {
+"path": "/it/racchette/adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-light-2027/",
+"en": "/en/rackets/adidas-arrow-hit-light-2027/",
+"es": "/es/palas/adidas-arrow-hit-light-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/it/racchette/adidas-arrow-hit-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-pro-edt-2026/",
 "en": "/en/rackets/adidas-arrow-hit-pro-edt-2026/",
 "es": "/es/palas/adidas-arrow-hit-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-arrow-hit-pro-edt-2026/"
+}
+},
+{
+"path": "/it/racchette/adidas-arrow-hit-team-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-team-2027/",
+"en": "/en/rackets/adidas-arrow-hit-team-2027/",
+"es": "/es/palas/adidas-arrow-hit-team-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-team-2027/"
 }
 },
 {
@@ -123,6 +141,15 @@
 "en": "/en/rackets/adidas-cross-it-carbon-2026/",
 "es": "/es/palas/adidas-cross-it-carbon-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-carbon-2026/"
+}
+},
+{
+"path": "/it/racchette/adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-carbon-2027/",
+"en": "/en/rackets/adidas-cross-it-carbon-2027/",
+"es": "/es/palas/adidas-cross-it-carbon-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-carbon-2027/"
 }
 },
 {
@@ -168,6 +195,15 @@
 "en": "/en/rackets/adidas-cross-it-light-2026/",
 "es": "/es/palas/adidas-cross-it-light-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/it/racchette/adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-light-2027/",
+"en": "/en/rackets/adidas-cross-it-light-2027/",
+"es": "/es/palas/adidas-cross-it-light-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-light-2027/"
 }
 },
 {
@@ -369,6 +405,15 @@
 }
 },
 {
+"path": "/it/racchette/adidas-metalbone-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-2027/",
+"en": "/en/rackets/adidas-metalbone-2027/",
+"es": "/es/palas/adidas-metalbone-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-2027/"
+}
+},
+{
 "path": "/it/racchette/adidas-metalbone-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-3-4-2025/",
@@ -423,6 +468,15 @@
 }
 },
 {
+"path": "/it/racchette/adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/rackets/adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/palas/adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
 "path": "/it/racchette/adidas-metalbone-carbon-ctrl-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-carbon-ctrl-3-4-2025/",
@@ -459,12 +513,30 @@
 }
 },
 {
+"path": "/it/racchette/adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-hrd-plus-2027/",
+"en": "/en/rackets/adidas-metalbone-hrd-plus-2027/",
+"es": "/es/palas/adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2027/"
+}
+},
+{
 "path": "/it/racchette/adidas-metalbone-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-pro-edt-2026/",
 "en": "/en/rackets/adidas-metalbone-pro-edt-2026/",
 "es": "/es/palas/adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/it/racchette/adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-red-2027/",
+"en": "/en/rackets/adidas-metalbone-red-2027/",
+"es": "/es/palas/adidas-metalbone-red-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-red-2027/"
 }
 },
 {
@@ -1266,6 +1338,15 @@
 "en": "/en/rackets/black-crown-special-max-2026/",
 "es": "/es/palas/black-crown-special-max-2026/",
 "fr": "/fr/raquettes/black-crown-special-max-2026/"
+}
+},
+{
+"path": "/it/racchette/black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/racchette/black-crown-vanquish-2027/",
+"en": "/en/rackets/black-crown-vanquish-2027/",
+"es": "/es/palas/black-crown-vanquish-2027/",
+"fr": "/fr/raquettes/black-crown-vanquish-2027/"
 }
 },
 {
@@ -3015,6 +3096,15 @@
 }
 },
 {
+"path": "/it/racchette/head-gravity-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-gravity-evo-2027/",
+"en": "/en/rackets/head-gravity-evo-2027/",
+"es": "/es/palas/head-gravity-evo-2027/",
+"fr": "/fr/raquettes/head-gravity-evo-2027/"
+}
+},
+{
 "path": "/it/racchette/head-gravity-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-gravity-motion-2027/",
@@ -3120,6 +3210,15 @@
 "en": "/en/rackets/head-speed-evo-2025/",
 "es": "/es/palas/head-speed-evo-2025/",
 "fr": "/fr/raquettes/head-speed-evo-2025/"
+}
+},
+{
+"path": "/it/racchette/head-speed-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-speed-evo-2027/",
+"en": "/en/rackets/head-speed-evo-2027/",
+"es": "/es/palas/head-speed-evo-2027/",
+"fr": "/fr/raquettes/head-speed-evo-2027/"
 }
 },
 {
@@ -7515,6 +7614,15 @@
 }
 },
 {
+"path": "/it/racchette/wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/racchette/wilson-defy-v2-2027/",
+"en": "/en/rackets/wilson-defy-v2-2027/",
+"es": "/es/palas/wilson-defy-v2-2027/",
+"fr": "/fr/raquettes/wilson-defy-v2-2027/"
+}
+},
+{
 "path": "/it/racchette/wilson-endure-ls-v1-2026/",
 "alt": {
 "it": "/it/racchette/wilson-endure-ls-v1-2026/",
@@ -7668,12 +7776,30 @@
 }
 },
 {
+"path": "/en/rackets/adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-light-2027/",
+"en": "/en/rackets/adidas-arrow-hit-light-2027/",
+"es": "/es/palas/adidas-arrow-hit-light-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/en/rackets/adidas-arrow-hit-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-pro-edt-2026/",
 "en": "/en/rackets/adidas-arrow-hit-pro-edt-2026/",
 "es": "/es/palas/adidas-arrow-hit-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-arrow-hit-pro-edt-2026/"
+}
+},
+{
+"path": "/en/rackets/adidas-arrow-hit-team-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-team-2027/",
+"en": "/en/rackets/adidas-arrow-hit-team-2027/",
+"es": "/es/palas/adidas-arrow-hit-team-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-team-2027/"
 }
 },
 {
@@ -7692,6 +7818,15 @@
 "en": "/en/rackets/adidas-cross-it-carbon-2026/",
 "es": "/es/palas/adidas-cross-it-carbon-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-carbon-2026/"
+}
+},
+{
+"path": "/en/rackets/adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-carbon-2027/",
+"en": "/en/rackets/adidas-cross-it-carbon-2027/",
+"es": "/es/palas/adidas-cross-it-carbon-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-carbon-2027/"
 }
 },
 {
@@ -7737,6 +7872,15 @@
 "en": "/en/rackets/adidas-cross-it-light-2026/",
 "es": "/es/palas/adidas-cross-it-light-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/en/rackets/adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-light-2027/",
+"en": "/en/rackets/adidas-cross-it-light-2027/",
+"es": "/es/palas/adidas-cross-it-light-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-light-2027/"
 }
 },
 {
@@ -7938,6 +8082,15 @@
 }
 },
 {
+"path": "/en/rackets/adidas-metalbone-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-2027/",
+"en": "/en/rackets/adidas-metalbone-2027/",
+"es": "/es/palas/adidas-metalbone-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-2027/"
+}
+},
+{
 "path": "/en/rackets/adidas-metalbone-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-3-4-2025/",
@@ -7992,6 +8145,15 @@
 }
 },
 {
+"path": "/en/rackets/adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/rackets/adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/palas/adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
 "path": "/en/rackets/adidas-metalbone-carbon-ctrl-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-carbon-ctrl-3-4-2025/",
@@ -8028,12 +8190,30 @@
 }
 },
 {
+"path": "/en/rackets/adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-hrd-plus-2027/",
+"en": "/en/rackets/adidas-metalbone-hrd-plus-2027/",
+"es": "/es/palas/adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2027/"
+}
+},
+{
 "path": "/en/rackets/adidas-metalbone-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-pro-edt-2026/",
 "en": "/en/rackets/adidas-metalbone-pro-edt-2026/",
 "es": "/es/palas/adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/en/rackets/adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-red-2027/",
+"en": "/en/rackets/adidas-metalbone-red-2027/",
+"es": "/es/palas/adidas-metalbone-red-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-red-2027/"
 }
 },
 {
@@ -8835,6 +9015,15 @@
 "en": "/en/rackets/black-crown-special-max-2026/",
 "es": "/es/palas/black-crown-special-max-2026/",
 "fr": "/fr/raquettes/black-crown-special-max-2026/"
+}
+},
+{
+"path": "/en/rackets/black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/racchette/black-crown-vanquish-2027/",
+"en": "/en/rackets/black-crown-vanquish-2027/",
+"es": "/es/palas/black-crown-vanquish-2027/",
+"fr": "/fr/raquettes/black-crown-vanquish-2027/"
 }
 },
 {
@@ -10584,6 +10773,15 @@
 }
 },
 {
+"path": "/en/rackets/head-gravity-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-gravity-evo-2027/",
+"en": "/en/rackets/head-gravity-evo-2027/",
+"es": "/es/palas/head-gravity-evo-2027/",
+"fr": "/fr/raquettes/head-gravity-evo-2027/"
+}
+},
+{
 "path": "/en/rackets/head-gravity-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-gravity-motion-2027/",
@@ -10689,6 +10887,15 @@
 "en": "/en/rackets/head-speed-evo-2025/",
 "es": "/es/palas/head-speed-evo-2025/",
 "fr": "/fr/raquettes/head-speed-evo-2025/"
+}
+},
+{
+"path": "/en/rackets/head-speed-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-speed-evo-2027/",
+"en": "/en/rackets/head-speed-evo-2027/",
+"es": "/es/palas/head-speed-evo-2027/",
+"fr": "/fr/raquettes/head-speed-evo-2027/"
 }
 },
 {
@@ -15084,6 +15291,15 @@
 }
 },
 {
+"path": "/en/rackets/wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/racchette/wilson-defy-v2-2027/",
+"en": "/en/rackets/wilson-defy-v2-2027/",
+"es": "/es/palas/wilson-defy-v2-2027/",
+"fr": "/fr/raquettes/wilson-defy-v2-2027/"
+}
+},
+{
 "path": "/en/rackets/wilson-endure-ls-v1-2026/",
 "alt": {
 "it": "/it/racchette/wilson-endure-ls-v1-2026/",
@@ -15237,12 +15453,30 @@
 }
 },
 {
+"path": "/es/palas/adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-light-2027/",
+"en": "/en/rackets/adidas-arrow-hit-light-2027/",
+"es": "/es/palas/adidas-arrow-hit-light-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/es/palas/adidas-arrow-hit-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-pro-edt-2026/",
 "en": "/en/rackets/adidas-arrow-hit-pro-edt-2026/",
 "es": "/es/palas/adidas-arrow-hit-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-arrow-hit-pro-edt-2026/"
+}
+},
+{
+"path": "/es/palas/adidas-arrow-hit-team-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-team-2027/",
+"en": "/en/rackets/adidas-arrow-hit-team-2027/",
+"es": "/es/palas/adidas-arrow-hit-team-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-team-2027/"
 }
 },
 {
@@ -15261,6 +15495,15 @@
 "en": "/en/rackets/adidas-cross-it-carbon-2026/",
 "es": "/es/palas/adidas-cross-it-carbon-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-carbon-2026/"
+}
+},
+{
+"path": "/es/palas/adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-carbon-2027/",
+"en": "/en/rackets/adidas-cross-it-carbon-2027/",
+"es": "/es/palas/adidas-cross-it-carbon-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-carbon-2027/"
 }
 },
 {
@@ -15306,6 +15549,15 @@
 "en": "/en/rackets/adidas-cross-it-light-2026/",
 "es": "/es/palas/adidas-cross-it-light-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/es/palas/adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-light-2027/",
+"en": "/en/rackets/adidas-cross-it-light-2027/",
+"es": "/es/palas/adidas-cross-it-light-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-light-2027/"
 }
 },
 {
@@ -15507,6 +15759,15 @@
 }
 },
 {
+"path": "/es/palas/adidas-metalbone-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-2027/",
+"en": "/en/rackets/adidas-metalbone-2027/",
+"es": "/es/palas/adidas-metalbone-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-2027/"
+}
+},
+{
 "path": "/es/palas/adidas-metalbone-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-3-4-2025/",
@@ -15561,6 +15822,15 @@
 }
 },
 {
+"path": "/es/palas/adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/rackets/adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/palas/adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
 "path": "/es/palas/adidas-metalbone-carbon-ctrl-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-carbon-ctrl-3-4-2025/",
@@ -15597,12 +15867,30 @@
 }
 },
 {
+"path": "/es/palas/adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-hrd-plus-2027/",
+"en": "/en/rackets/adidas-metalbone-hrd-plus-2027/",
+"es": "/es/palas/adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2027/"
+}
+},
+{
 "path": "/es/palas/adidas-metalbone-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-pro-edt-2026/",
 "en": "/en/rackets/adidas-metalbone-pro-edt-2026/",
 "es": "/es/palas/adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/es/palas/adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-red-2027/",
+"en": "/en/rackets/adidas-metalbone-red-2027/",
+"es": "/es/palas/adidas-metalbone-red-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-red-2027/"
 }
 },
 {
@@ -16404,6 +16692,15 @@
 "en": "/en/rackets/black-crown-special-max-2026/",
 "es": "/es/palas/black-crown-special-max-2026/",
 "fr": "/fr/raquettes/black-crown-special-max-2026/"
+}
+},
+{
+"path": "/es/palas/black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/racchette/black-crown-vanquish-2027/",
+"en": "/en/rackets/black-crown-vanquish-2027/",
+"es": "/es/palas/black-crown-vanquish-2027/",
+"fr": "/fr/raquettes/black-crown-vanquish-2027/"
 }
 },
 {
@@ -18153,6 +18450,15 @@
 }
 },
 {
+"path": "/es/palas/head-gravity-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-gravity-evo-2027/",
+"en": "/en/rackets/head-gravity-evo-2027/",
+"es": "/es/palas/head-gravity-evo-2027/",
+"fr": "/fr/raquettes/head-gravity-evo-2027/"
+}
+},
+{
 "path": "/es/palas/head-gravity-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-gravity-motion-2027/",
@@ -18258,6 +18564,15 @@
 "en": "/en/rackets/head-speed-evo-2025/",
 "es": "/es/palas/head-speed-evo-2025/",
 "fr": "/fr/raquettes/head-speed-evo-2025/"
+}
+},
+{
+"path": "/es/palas/head-speed-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-speed-evo-2027/",
+"en": "/en/rackets/head-speed-evo-2027/",
+"es": "/es/palas/head-speed-evo-2027/",
+"fr": "/fr/raquettes/head-speed-evo-2027/"
 }
 },
 {
@@ -22653,6 +22968,15 @@
 }
 },
 {
+"path": "/es/palas/wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/racchette/wilson-defy-v2-2027/",
+"en": "/en/rackets/wilson-defy-v2-2027/",
+"es": "/es/palas/wilson-defy-v2-2027/",
+"fr": "/fr/raquettes/wilson-defy-v2-2027/"
+}
+},
+{
 "path": "/es/palas/wilson-endure-ls-v1-2026/",
 "alt": {
 "it": "/it/racchette/wilson-endure-ls-v1-2026/",
@@ -22806,12 +23130,30 @@
 }
 },
 {
+"path": "/fr/raquettes/adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-light-2027/",
+"en": "/en/rackets/adidas-arrow-hit-light-2027/",
+"es": "/es/palas/adidas-arrow-hit-light-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/fr/raquettes/adidas-arrow-hit-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-pro-edt-2026/",
 "en": "/en/rackets/adidas-arrow-hit-pro-edt-2026/",
 "es": "/es/palas/adidas-arrow-hit-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-arrow-hit-pro-edt-2026/"
+}
+},
+{
+"path": "/fr/raquettes/adidas-arrow-hit-team-2027/",
+"alt": {
+"it": "/it/racchette/adidas-arrow-hit-team-2027/",
+"en": "/en/rackets/adidas-arrow-hit-team-2027/",
+"es": "/es/palas/adidas-arrow-hit-team-2027/",
+"fr": "/fr/raquettes/adidas-arrow-hit-team-2027/"
 }
 },
 {
@@ -22830,6 +23172,15 @@
 "en": "/en/rackets/adidas-cross-it-carbon-2026/",
 "es": "/es/palas/adidas-cross-it-carbon-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-carbon-2026/"
+}
+},
+{
+"path": "/fr/raquettes/adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-carbon-2027/",
+"en": "/en/rackets/adidas-cross-it-carbon-2027/",
+"es": "/es/palas/adidas-cross-it-carbon-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-carbon-2027/"
 }
 },
 {
@@ -22875,6 +23226,15 @@
 "en": "/en/rackets/adidas-cross-it-light-2026/",
 "es": "/es/palas/adidas-cross-it-light-2026/",
 "fr": "/fr/raquettes/adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/fr/raquettes/adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/racchette/adidas-cross-it-light-2027/",
+"en": "/en/rackets/adidas-cross-it-light-2027/",
+"es": "/es/palas/adidas-cross-it-light-2027/",
+"fr": "/fr/raquettes/adidas-cross-it-light-2027/"
 }
 },
 {
@@ -23076,6 +23436,15 @@
 }
 },
 {
+"path": "/fr/raquettes/adidas-metalbone-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-2027/",
+"en": "/en/rackets/adidas-metalbone-2027/",
+"es": "/es/palas/adidas-metalbone-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-2027/"
+}
+},
+{
 "path": "/fr/raquettes/adidas-metalbone-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-3-4-2025/",
@@ -23130,6 +23499,15 @@
 }
 },
 {
+"path": "/fr/raquettes/adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/rackets/adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/palas/adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
 "path": "/fr/raquettes/adidas-metalbone-carbon-ctrl-3-4-2025/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-carbon-ctrl-3-4-2025/",
@@ -23166,12 +23544,30 @@
 }
 },
 {
+"path": "/fr/raquettes/adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-hrd-plus-2027/",
+"en": "/en/rackets/adidas-metalbone-hrd-plus-2027/",
+"es": "/es/palas/adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2027/"
+}
+},
+{
 "path": "/fr/raquettes/adidas-metalbone-pro-edt-2026/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-pro-edt-2026/",
 "en": "/en/rackets/adidas-metalbone-pro-edt-2026/",
 "es": "/es/palas/adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/raquettes/adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/fr/raquettes/adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/racchette/adidas-metalbone-red-2027/",
+"en": "/en/rackets/adidas-metalbone-red-2027/",
+"es": "/es/palas/adidas-metalbone-red-2027/",
+"fr": "/fr/raquettes/adidas-metalbone-red-2027/"
 }
 },
 {
@@ -23973,6 +24369,15 @@
 "en": "/en/rackets/black-crown-special-max-2026/",
 "es": "/es/palas/black-crown-special-max-2026/",
 "fr": "/fr/raquettes/black-crown-special-max-2026/"
+}
+},
+{
+"path": "/fr/raquettes/black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/racchette/black-crown-vanquish-2027/",
+"en": "/en/rackets/black-crown-vanquish-2027/",
+"es": "/es/palas/black-crown-vanquish-2027/",
+"fr": "/fr/raquettes/black-crown-vanquish-2027/"
 }
 },
 {
@@ -25722,6 +26127,15 @@
 }
 },
 {
+"path": "/fr/raquettes/head-gravity-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-gravity-evo-2027/",
+"en": "/en/rackets/head-gravity-evo-2027/",
+"es": "/es/palas/head-gravity-evo-2027/",
+"fr": "/fr/raquettes/head-gravity-evo-2027/"
+}
+},
+{
 "path": "/fr/raquettes/head-gravity-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-gravity-motion-2027/",
@@ -25827,6 +26241,15 @@
 "en": "/en/rackets/head-speed-evo-2025/",
 "es": "/es/palas/head-speed-evo-2025/",
 "fr": "/fr/raquettes/head-speed-evo-2025/"
+}
+},
+{
+"path": "/fr/raquettes/head-speed-evo-2027/",
+"alt": {
+"it": "/it/racchette/head-speed-evo-2027/",
+"en": "/en/rackets/head-speed-evo-2027/",
+"es": "/es/palas/head-speed-evo-2027/",
+"fr": "/fr/raquettes/head-speed-evo-2027/"
 }
 },
 {
@@ -30219,6 +30642,15 @@
 "en": "/en/rackets/wilson-defy-v1-se-2026/",
 "es": "/es/palas/wilson-defy-v1-se-2026/",
 "fr": "/fr/raquettes/wilson-defy-v1-se-2026/"
+}
+},
+{
+"path": "/fr/raquettes/wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/racchette/wilson-defy-v2-2027/",
+"en": "/en/rackets/wilson-defy-v2-2027/",
+"es": "/es/palas/wilson-defy-v2-2027/",
+"fr": "/fr/raquettes/wilson-defy-v2-2027/"
 }
 },
 {

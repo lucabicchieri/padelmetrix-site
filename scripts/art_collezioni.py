@@ -1,11 +1,13 @@
-"""Articoli: le collezioni 2027 per marca (Bullpadel, Siux, Nox), calcolati dal catalogo a ogni build.
+"""Articoli: le collezioni 2027 per marca (Bullpadel, Siux, Nox, Adidas), calcolati dal catalogo a ogni build.
 Importato da genera_articoli."""
 import collections
 
 import sito as S
 from sito import L, P, e
 
-MARCHE = {"bullpadel": "Bullpadel", "siux": "Siux", "nox": "Nox"}
+MARCHE = {"bullpadel": "Bullpadel", "siux": "Siux", "nox": "Nox", "adidas": "Adidas"}
+# collezioni annunciate solo in parte nel catalogo: modelli dichiarati dal marchio
+DICHIARATE = {"adidas": 31}
 ANNO = "2027"
 
 
@@ -18,7 +20,8 @@ for _m in MARCHE:
     S.SLUG_FR[slug_coll(_m)] = f"collection-{_m}-{ANNO}"
 
 SPECIALI = {"at10": "AT10 Genius", "genius": "AT10 Genius", "ml10": "ML10 Pro Cup", "pro": "Pro Cup",
-            "beat": "Beat Play", "tsunami": "Tsunami Go", "elite": "Elite W"}
+            "beat": "Beat Play", "tsunami": "Tsunami Go", "elite": "Elite W",
+            "cross": "Cross IT", "arrow": "Arrow Hit"}
 ORD_LIV = ["principiante", "intermedio", "intermedio-avanzato", "avanzato", "professionale"]
 
 
@@ -94,8 +97,19 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
     jr = (L(f" In più ci sono {len(junior)} racchette junior.", f" There are also {len(junior)} junior rackets.", f" Además hay {len(junior)} palas junior.",
             f" Il y a aussi {len(junior)} raquettes junior.") if junior else "")
     gtxt = ", ".join(giocatori[:6])
+    tot = DICHIARATE.get(m)
+    if tot:
+        apre = L(f"{marca} ha presentato la collezione 2027 il 1° dicembre 2026: {tot} racchette in totale. Nel database PadelMetrix ci sono già le prime {len(adulti)}, in {nl} linee, con dati verificati; {len(firmate)} sono firmate da giocatori professionisti, tra cui {gtxt}.{pz}{jr} Aggiungiamo le altre man mano che arrivano nei negozi con dati verificabili.",
+                 f"{marca} unveiled its 2027 collection on 1 December 2026: {tot} rackets in total. The PadelMetrix database already has the first {len(adulti)}, in {nl} lines, with verified data; {len(firmate)} are signed by pro players, including {gtxt}.{pz}{jr} We add the others as they reach shops with verifiable data.",
+                 f"{marca} presentó la colección 2027 el 1 de diciembre de 2026: {tot} palas en total. En la base de datos de PadelMetrix ya están las primeras {len(adulti)}, en {nl} líneas, con datos verificados; {len(firmate)} están firmadas por jugadores profesionales, entre ellos {gtxt}.{pz}{jr} Añadimos las demás a medida que llegan a las tiendas con datos verificables.",
+                 f"{marca} a présenté sa collection 2027 le 1er décembre 2026 : {tot} raquettes au total. La base de données PadelMetrix contient déjà les {len(adulti)} premières, en {nl} gammes, avec des données vérifiées ; {len(firmate)} sont signées par des joueurs professionnels, dont {gtxt}.{pz}{jr} Nous ajoutons les autres au fur et à mesure qu'elles arrivent en magasin avec des données vérifiables.")
+    else:
+        apre = L(f"La collezione {marca} 2027 conta {len(adulti)} racchette per adulti in {nl} linee; {len(firmate)} sono firmate o ispirate da giocatori professionisti, tra cui {gtxt}.{pz}{jr}",
+                 f"The {marca} 2027 collection has {len(adulti)} adult rackets in {nl} lines; {len(firmate)} are signed or inspired by pro players, including {gtxt}.{pz}{jr}",
+                 f"La colección {marca} 2027 tiene {len(adulti)} palas de adulto en {nl} líneas; {len(firmate)} están firmadas o inspiradas por jugadores profesionales, entre ellos {gtxt}.{pz}{jr}",
+                 f"La collection {marca} 2027 compte {len(adulti)} raquettes adultes réparties en {nl} gammes ; {len(firmate)} sont signées ou inspirées par des joueurs professionnels, dont {gtxt}.{pz}{jr}")
     corpo = L(
-        f'''<p><b>La collezione {marca} 2027 conta {len(adulti)} racchette per adulti in {nl} linee; {len(firmate)} sono firmate o ispirate da giocatori professionisti, tra cui {gtxt}.{pz}{jr}</b> Qui trovi tutte le linee, i modelli con i dati principali e quale scegliere in base al tuo livello.</p>
+        f'''<p><b>{apre}</b> Qui trovi tutte le linee, i modelli con i dati principali e quale scegliere in base al tuo livello.</p>
 <h2>Le linee in breve</h2>{t_linee}
 <h2>Tutti i modelli, linea per linea</h2>{sezioni}
 <p class="note">Dati dichiarati da {marca} e dai negozi, con le fonti in ogni scheda. "–" vuol dire dato non ancora dichiarato.</p>
@@ -104,7 +118,7 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
 <p>Per capire forma e peso adatti a te usa il <a href="{P("selettore")}">selettore di racchette</a>.</p>
 <h2>Cosa cambia rispetto al 2026</h2>{conf_htm}
 <p>Le tendenze generali dell'anno (forme, carbonio, prezzi) sono nell'articolo <a href="{tend}">racchette 2027: le tendenze rispetto al 2026</a>. Tutti i modelli {marca}, anche degli anni precedenti, sono nella <a href="{marca_p}">pagina del marchio</a>.</p>''',
-        f'''<p><b>The {marca} 2027 collection has {len(adulti)} adult rackets in {nl} lines; {len(firmate)} are signed or inspired by pro players, including {gtxt}.{pz}{jr}</b> Here are all the lines, the models with their key data and which one to choose for your level.</p>
+        f'''<p><b>{apre}</b> Here are all the lines, the models with their key data and which one to choose for your level.</p>
 <h2>The lines at a glance</h2>{t_linee}
 <h2>All models, line by line</h2>{sezioni}
 <p class="note">Data stated by {marca} and shops, with sources on each racket page. "–" means not stated yet.</p>
@@ -113,7 +127,7 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
 <p>To find the right shape and weight for you, try the <a href="{P("selettore")}">racket finder</a>.</p>
 <h2>What changes from 2026</h2>{conf_htm}
 <p>The overall trends of the year (shapes, carbon, prices) are in <a href="{tend}">2027 padel racket trends</a>. All {marca} models, including previous years, are on the <a href="{marca_p}">brand page</a>.</p>''',
-        f'''<p><b>La colección {marca} 2027 tiene {len(adulti)} palas de adulto en {nl} líneas; {len(firmate)} están firmadas o inspiradas por jugadores profesionales, entre ellos {gtxt}.{pz}{jr}</b> Aquí tienes todas las líneas, los modelos con sus datos principales y cuál elegir según tu nivel.</p>
+        f'''<p><b>{apre}</b> Aquí tienes todas las líneas, los modelos con sus datos principales y cuál elegir según tu nivel.</p>
 <h2>Las líneas en resumen</h2>{t_linee}
 <h2>Todos los modelos, línea por línea</h2>{sezioni}
 <p class="note">Datos declarados por {marca} y las tiendas, con las fuentes en cada ficha. "–" significa dato aún no declarado.</p>
@@ -122,7 +136,7 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
 <p>Para encontrar la forma y el peso adecuados, usa el <a href="{P("selettore")}">buscador de palas</a>.</p>
 <h2>Qué cambia respecto a 2026</h2>{conf_htm}
 <p>Las tendencias generales del año (formas, carbono, precios) están en <a href="{tend}">tendencias de las palas 2027</a>. Todos los modelos {marca}, también de años anteriores, están en la <a href="{marca_p}">página de la marca</a>.</p>''',
-        f'''<p><b>La collection {marca} 2027 compte {len(adulti)} raquettes adultes réparties en {nl} gammes ; {len(firmate)} sont signées ou inspirées par des joueurs professionnels, dont {gtxt}.{pz}{jr}</b> Voici toutes les gammes, les modèles avec leurs données principales et lequel choisir selon votre niveau.</p>
+        f'''<p><b>{apre}</b> Voici toutes les gammes, les modèles avec leurs données principales et lequel choisir selon votre niveau.</p>
 <h2>Les gammes en bref</h2>{t_linee}
 <h2>Tous les modèles, gamme par gamme</h2>{sezioni}
 <p class="note">Données déclarées par {marca} et les magasins, avec les sources sur chaque fiche. « – » signifie donnée pas encore déclarée.</p>
@@ -133,8 +147,10 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
 <p>Les tendances générales de l'année (formes, carbone, prix) sont dans <a href="{tend}">tendances des raquettes 2027</a>. Tous les modèles {marca}, y compris des années précédentes, sont sur la <a href="{marca_p}">page de la marque</a>.</p>''')
     top_n = next((n for n in firmate if n.get("livello") == "professionale"), next((n for n in firmate if n.get("livello") == "avanzato"), firmate[0] if firmate else None))
     qa = [(L(f"Quante racchette ha la collezione {marca} 2027?", f"How many rackets are in the {marca} 2027 collection?", f"¿Cuántas palas tiene la colección {marca} 2027?", f"Combien de raquettes compte la collection {marca} 2027 ?"),
-           L(f"Nel nostro catalogo {len(adulti)} racchette per adulti in {nl} linee.{jr}", f"In our catalogue, {len(adulti)} adult rackets in {nl} lines.{jr}",
-             f"En nuestro catálogo, {len(adulti)} palas de adulto en {nl} líneas.{jr}", f"Dans notre catalogue, {len(adulti)} raquettes adultes en {nl} gammes.{jr}"))]
+           (L(f"{marca} ne ha annunciate {tot} in tutto; nel nostro catalogo ci sono già le prime {len(adulti)}, in {nl} linee.{jr}", f"{marca} announced {tot} in total; our catalogue already has the first {len(adulti)}, in {nl} lines.{jr}",
+              f"{marca} ha anunciado {tot} en total; en nuestro catálogo ya están las primeras {len(adulti)}, en {nl} líneas.{jr}", f"{marca} en a annoncé {tot} au total ; notre catalogue contient déjà les {len(adulti)} premières, en {nl} gammes.{jr}") if tot else
+            L(f"Nel nostro catalogo {len(adulti)} racchette per adulti in {nl} linee.{jr}", f"In our catalogue, {len(adulti)} adult rackets in {nl} lines.{jr}",
+             f"En nuestro catálogo, {len(adulti)} palas de adulto en {nl} líneas.{jr}", f"Dans notre catalogue, {len(adulti)} raquettes adultes en {nl} gammes.{jr}")))]
     if top_n:
         g = top_n["giocatore"].split(" (")[0]
         qa.append((L(f"Che racchetta {marca} 2027 usa {g}?", f"Which {marca} 2027 racket does {g} use?", f"¿Qué pala {marca} 2027 usa {g}?", f"Quelle raquette {marca} 2027 utilise {g} ?"),
@@ -147,7 +163,10 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
     faq_htm, faq_ld = faq(qa)
     titolo = L(f"Collezione {marca} 2027: tutte le racchette, le linee e i prezzi", f"{marca} 2027 collection: all rackets, lines and prices",
                f"Colección {marca} 2027: todas las palas, líneas y precios", f"Collection {marca} 2027 : toutes les raquettes, gammes et prix")
-    desc = L(f"Tutte le {len(adulti)} racchette {marca} 2027 in {nl} linee: forma, peso, livello, giocatori ({gtxt}) e prezzi di listino, con quale scegliere.",
+    desc = L(f"Le racchette {marca} 2027 già disponibili ({len(adulti)} su {tot}), in {nl} linee: forma, peso, livello, giocatori ({gtxt}) e prezzi di listino.",
+             f"The {marca} 2027 rackets already out ({len(adulti)} of {tot}), in {nl} lines: shape, weight, level, players ({gtxt}) and list prices.",
+             f"Las palas {marca} 2027 ya disponibles ({len(adulti)} de {tot}), en {nl} líneas: forma, peso, nivel, jugadores ({gtxt}) y precios.",
+             f"Les raquettes {marca} 2027 déjà disponibles ({len(adulti)} sur {tot}), en {nl} gammes : forme, poids, niveau, joueurs ({gtxt}) et prix.") if tot else L(f"Tutte le {len(adulti)} racchette {marca} 2027 in {nl} linee: forma, peso, livello, giocatori ({gtxt}) e prezzi di listino, con quale scegliere.",
              f"All {len(adulti)} {marca} 2027 rackets in {nl} lines: shape, weight, level, players ({gtxt}) and list prices, plus which one to choose.",
              f"Las {len(adulti)} palas {marca} 2027 en {nl} líneas: forma, peso, nivel, jugadores ({gtxt}) y precios, y cuál elegir.",
              f"Les {len(adulti)} raquettes {marca} 2027 en {nl} gammes : forme, poids, niveau, joueurs ({gtxt}) et prix, et laquelle choisir.")

@@ -234,6 +234,15 @@
 }
 },
 {
+"path": "/it/domande/racchetta-ariana-sanchez/",
+"alt": {
+"it": "/it/domande/racchetta-ariana-sanchez/",
+"en": "/en/questions/ariana-sanchez-padel-racket/",
+"es": "/es/preguntas/pala-ariana-sanchez/",
+"fr": "/fr/questions/raquette-ariana-sanchez/"
+}
+},
+{
 "path": "/it/domande/racchetta-arturo-coello/",
 "alt": {
 "it": "/it/domande/racchetta-arturo-coello/",
@@ -477,6 +486,15 @@
 }
 },
 {
+"path": "/it/domande/racchetta-marta-ortega/",
+"alt": {
+"it": "/it/domande/racchetta-marta-ortega/",
+"en": "/en/questions/marta-ortega-padel-racket/",
+"es": "/es/preguntas/pala-marta-ortega/",
+"fr": "/fr/questions/raquette-marta-ortega/"
+}
+},
+{
 "path": "/it/domande/racchetta-martita-ortega/",
 "alt": {
 "it": "/it/domande/racchetta-martita-ortega/",
@@ -492,6 +510,15 @@
 "en": "/en/questions/martin-di-nenno-padel-racket/",
 "es": "/es/preguntas/pala-martin-di-nenno/",
 "fr": "/fr/questions/raquette-martin-di-nenno/"
+}
+},
+{
+"path": "/it/domande/racchetta-maxi-arce/",
+"alt": {
+"it": "/it/domande/racchetta-maxi-arce/",
+"en": "/en/questions/maxi-arce-padel-racket/",
+"es": "/es/preguntas/pala-maxi-arce/",
+"fr": "/fr/questions/raquette-maxi-arce/"
 }
 },
 {
@@ -927,6 +954,15 @@
 }
 },
 {
+"path": "/en/questions/ariana-sanchez-padel-racket/",
+"alt": {
+"it": "/it/domande/racchetta-ariana-sanchez/",
+"en": "/en/questions/ariana-sanchez-padel-racket/",
+"es": "/es/preguntas/pala-ariana-sanchez/",
+"fr": "/fr/questions/raquette-ariana-sanchez/"
+}
+},
+{
 "path": "/en/questions/arturo-coello-padel-racket/",
 "alt": {
 "it": "/it/domande/racchetta-arturo-coello/",
@@ -1170,6 +1206,15 @@
 }
 },
 {
+"path": "/en/questions/marta-ortega-padel-racket/",
+"alt": {
+"it": "/it/domande/racchetta-marta-ortega/",
+"en": "/en/questions/marta-ortega-padel-racket/",
+"es": "/es/preguntas/pala-marta-ortega/",
+"fr": "/fr/questions/raquette-marta-ortega/"
+}
+},
+{
 "path": "/en/questions/martita-ortega-padel-racket/",
 "alt": {
 "it": "/it/domande/racchetta-martita-ortega/",
@@ -1185,6 +1230,15 @@
 "en": "/en/questions/martin-di-nenno-padel-racket/",
 "es": "/es/preguntas/pala-martin-di-nenno/",
 "fr": "/fr/questions/raquette-martin-di-nenno/"
+}
+},
+{
+"path": "/en/questions/maxi-arce-padel-racket/",
+"alt": {
+"it": "/it/domande/racchetta-maxi-arce/",
+"en": "/en/questions/maxi-arce-padel-racket/",
+"es": "/es/preguntas/pala-maxi-arce/",
+"fr": "/fr/questions/raquette-maxi-arce/"
 }
 },
 {
@@ -1620,6 +1674,15 @@
 }
 },
 {
+"path": "/es/preguntas/pala-ariana-sanchez/",
+"alt": {
+"it": "/it/domande/racchetta-ariana-sanchez/",
+"en": "/en/questions/ariana-sanchez-padel-racket/",
+"es": "/es/preguntas/pala-ariana-sanchez/",
+"fr": "/fr/questions/raquette-ariana-sanchez/"
+}
+},
+{
 "path": "/es/preguntas/pala-arturo-coello/",
 "alt": {
 "it": "/it/domande/racchetta-arturo-coello/",
@@ -1863,6 +1926,15 @@
 }
 },
 {
+"path": "/es/preguntas/pala-marta-ortega/",
+"alt": {
+"it": "/it/domande/racchetta-marta-ortega/",
+"en": "/en/questions/marta-ortega-padel-racket/",
+"es": "/es/preguntas/pala-marta-ortega/",
+"fr": "/fr/questions/raquette-marta-ortega/"
+}
+},
+{
 "path": "/es/preguntas/pala-martita-ortega/",
 "alt": {
 "it": "/it/domande/racchetta-martita-ortega/",
@@ -1878,6 +1950,15 @@
 "en": "/en/questions/martin-di-nenno-padel-racket/",
 "es": "/es/preguntas/pala-martin-di-nenno/",
 "fr": "/fr/questions/raquette-martin-di-nenno/"
+}
+},
+{
+"path": "/es/preguntas/pala-maxi-arce/",
+"alt": {
+"it": "/it/domande/racchetta-maxi-arce/",
+"en": "/en/questions/maxi-arce-padel-racket/",
+"es": "/es/preguntas/pala-maxi-arce/",
+"fr": "/fr/questions/raquette-maxi-arce/"
 }
 },
 {
@@ -2313,6 +2394,15 @@
 }
 },
 {
+"path": "/fr/questions/raquette-ariana-sanchez/",
+"alt": {
+"it": "/it/domande/racchetta-ariana-sanchez/",
+"en": "/en/questions/ariana-sanchez-padel-racket/",
+"es": "/es/preguntas/pala-ariana-sanchez/",
+"fr": "/fr/questions/raquette-ariana-sanchez/"
+}
+},
+{
 "path": "/fr/questions/raquette-arturo-coello/",
 "alt": {
 "it": "/it/domande/racchetta-arturo-coello/",
@@ -2556,6 +2646,15 @@
 }
 },
 {
+"path": "/fr/questions/raquette-marta-ortega/",
+"alt": {
+"it": "/it/domande/racchetta-marta-ortega/",
+"en": "/en/questions/marta-ortega-padel-racket/",
+"es": "/es/preguntas/pala-marta-ortega/",
+"fr": "/fr/questions/raquette-marta-ortega/"
+}
+},
+{
 "path": "/fr/questions/raquette-martita-ortega/",
 "alt": {
 "it": "/it/domande/racchetta-martita-ortega/",
@@ -2571,6 +2670,15 @@
 "en": "/en/questions/martin-di-nenno-padel-racket/",
 "es": "/es/preguntas/pala-martin-di-nenno/",
 "fr": "/fr/questions/raquette-martin-di-nenno/"
+}
+},
+{
+"path": "/fr/questions/raquette-maxi-arce/",
+"alt": {
+"it": "/it/domande/racchetta-maxi-arce/",
+"en": "/en/questions/maxi-arce-padel-racket/",
+"es": "/es/preguntas/pala-maxi-arce/",
+"fr": "/fr/questions/raquette-maxi-arce/"
 }
 },
 {

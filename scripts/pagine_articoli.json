@@ -1,5 +1,14 @@
 [
 {
+"path": "/it/articoli/collezione-adidas-2027/",
+"alt": {
+"it": "/it/articoli/collezione-adidas-2027/",
+"en": "/en/articles/adidas-2027-collection/",
+"es": "/es/articulos/coleccion-adidas-2027/",
+"fr": "/fr/articles/collection-adidas-2027/"
+}
+},
+{
 "path": "/it/articoli/collezione-bullpadel-2027/",
 "alt": {
 "it": "/it/articoli/collezione-bullpadel-2027/",
@@ -465,6 +474,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/adidas-2027-collection/",
+"alt": {
+"it": "/it/articoli/collezione-adidas-2027/",
+"en": "/en/articles/adidas-2027-collection/",
+"es": "/es/articulos/coleccion-adidas-2027/",
+"fr": "/fr/articles/collection-adidas-2027/"
 }
 },
 {
@@ -936,6 +954,15 @@
 }
 },
 {
+"path": "/es/articulos/coleccion-adidas-2027/",
+"alt": {
+"it": "/it/articoli/collezione-adidas-2027/",
+"en": "/en/articles/adidas-2027-collection/",
+"es": "/es/articulos/coleccion-adidas-2027/",
+"fr": "/fr/articles/collection-adidas-2027/"
+}
+},
+{
 "path": "/es/articulos/coleccion-bullpadel-2027/",
 "alt": {
 "it": "/it/articoli/collezione-bullpadel-2027/",
@@ -1401,6 +1428,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/collection-adidas-2027/",
+"alt": {
+"it": "/it/articoli/collezione-adidas-2027/",
+"en": "/en/articles/adidas-2027-collection/",
+"es": "/es/articulos/coleccion-adidas-2027/",
+"fr": "/fr/articles/collection-adidas-2027/"
 }
 },
 {

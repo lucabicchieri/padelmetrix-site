@@ -1,5 +1,29 @@
 [
  {
+  "slug": "collezione-adidas-2027",
+  "cat": "novita",
+  "data": "2026-12-05",
+  "racchette": [],
+  "titolo": {
+   "it": "Collezione Adidas 2027: tutte le racchette, le linee e i prezzi",
+   "en": "Adidas 2027 collection: all rackets, lines and prices",
+   "es": "Colección Adidas 2027: todas las palas, líneas y precios",
+   "fr": "Collection Adidas 2027 : toutes les raquettes, gammes et prix"
+  },
+  "desc": {
+   "it": "Tutte le racchette Adidas 2027, linea per linea, e quale scegliere.",
+   "en": "All Adidas 2027 rackets, line by line, and which to choose.",
+   "es": "Todas las palas Adidas 2027, línea por línea, y cuál elegir.",
+   "fr": "Toutes les raquettes Adidas 2027, gamme par gamme, et laquelle choisir."
+  },
+  "url": {
+   "it": "/it/articoli/collezione-adidas-2027/",
+   "en": "/en/articles/adidas-2027-collection/",
+   "es": "/es/articulos/coleccion-adidas-2027/",
+   "fr": "/fr/articles/collection-adidas-2027/"
+  }
+ },
+ {
   "slug": "collezione-bullpadel-2027",
   "cat": "novita",
   "data": "2026-12-01",
@@ -383,17 +407,21 @@
   "racchette": [
    "adidas-metalbone-09-2025",
    "adidas-metalbone-2026",
+   "adidas-metalbone-2027",
    "adidas-metalbone-3-4-2025",
    "adidas-metalbone-3-4-hrd-plus-2025",
    "adidas-metalbone-carbon-2026",
    "adidas-metalbone-carbon-3-4-2025",
    "adidas-metalbone-carbon-apa-2026",
    "adidas-metalbone-carbon-ctrl-2026",
+   "adidas-metalbone-carbon-ctrl-2027",
    "adidas-metalbone-carbon-ctrl-3-4-2025",
    "adidas-metalbone-ctrl-2026",
    "adidas-metalbone-ctrl-3-4-2025",
    "adidas-metalbone-hrd-plus-2026",
+   "adidas-metalbone-hrd-plus-2027",
    "adidas-metalbone-pro-edt-2026",
+   "adidas-metalbone-red-2027",
    "adidas-metalbone-reserve-edt-2026",
    "adidas-metalbone-superlight-2026",
    "adidas-metalbone-team-2026",
@@ -1129,6 +1157,12 @@
   "cat": "novita",
   "data": "2026-10-31",
   "racchette": [
+   "adidas-arrow-hit-light-2026",
+   "adidas-arrow-hit-light-2027",
+   "adidas-metalbone-2026",
+   "adidas-metalbone-2027",
+   "adidas-metalbone-hrd-plus-2026",
+   "adidas-metalbone-hrd-plus-2027",
    "black-crown-hurricane-comfort-4-0-2026",
    "black-crown-hurricane-comfort-4-0-2027",
    "black-crown-hurricane-pro-4-0-2026",
@@ -1205,10 +1239,10 @@
    "fr": "Raquettes de padel 2027 vs 2026 : ce qui change, modèle par modèle"
   },
   "desc": {
-   "it": "34 rinnovi confrontati voce per voce: cosa cambia davvero.",
-   "en": "34 updates compared item by item: what really changes.",
-   "es": "34 renovaciones comparadas dato por dato: qué cambia de verdad.",
-   "fr": "34 mises à jour comparées critère par critère : ce qui change vraiment."
+   "it": "37 rinnovi confrontati voce per voce: cosa cambia davvero.",
+   "en": "37 updates compared item by item: what really changes.",
+   "es": "37 renovaciones comparadas dato por dato: qué cambia de verdad.",
+   "fr": "37 mises à jour comparées critère par critère : ce qui change vraiment."
   },
   "url": {
    "it": "/it/articoli/racchette-padel-2027-vs-2026-cosa-cambia/",
@@ -1229,10 +1263,10 @@
    "fr": "Raquettes de padel 2027 : les nouveautés de chaque marque"
   },
   "desc": {
-   "it": "116 modelli 2027 di 14 marchi, con dati e confronti.",
-   "en": "116 2027 models from 14 brands, with data and comparisons.",
-   "es": "116 modelos 2027 de 14 marcas, con datos y comparativas.",
-   "fr": "116 modèles 2027 de 14 marques, avec données et comparatifs."
+   "it": "128 modelli 2027 di 14 marchi, con dati e confronti.",
+   "en": "128 2027 models from 14 brands, with data and comparisons.",
+   "es": "128 modelos 2027 de 14 marcas, con datos y comparativas.",
+   "fr": "128 modèles 2027 de 14 marques, avec données et comparatifs."
   },
   "url": {
    "it": "/it/articoli/racchette-padel-2027-novita-per-marca/",

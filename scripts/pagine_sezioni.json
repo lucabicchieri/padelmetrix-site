@@ -18,21 +18,21 @@
 }
 },
 {
-"path": "/it/marche/nox/",
-"alt": {
-"it": "/it/marche/nox/",
-"en": "/en/brands/nox/",
-"es": "/es/marcas/nox/",
-"fr": "/fr/marques/nox/"
-}
-},
-{
 "path": "/it/marche/adidas/",
 "alt": {
 "it": "/it/marche/adidas/",
 "en": "/en/brands/adidas/",
 "es": "/es/marcas/adidas/",
 "fr": "/fr/marques/adidas/"
+}
+},
+{
+"path": "/it/marche/nox/",
+"alt": {
+"it": "/it/marche/nox/",
+"en": "/en/brands/nox/",
+"es": "/es/marcas/nox/",
+"fr": "/fr/marques/nox/"
 }
 },
 {
@@ -720,12 +720,48 @@
 }
 },
 {
+"path": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "alt": {
 "it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/"
+}
+},
+{
+"path": "/it/confronta/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"en": "/en/compare/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"es": "/es/comparar/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"fr": "/fr/comparer/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/"
+}
+},
+{
+"path": "/it/confronta/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/"
+}
+},
+{
+"path": "/it/confronta/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/"
 }
 },
 {
@@ -789,6 +825,15 @@
 "en": "/en/compare/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "es": "/es/comparar/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "fr": "/fr/comparer/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/it/confronta/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"en": "/en/compare/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"es": "/es/comparar/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"fr": "/fr/comparer/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/"
 }
 },
 {
@@ -954,6 +999,15 @@
 }
 },
 {
+"path": "/it/confronta/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"alt": {
+"it": "/it/confronta/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"en": "/en/compare/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"es": "/es/comparar/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"fr": "/fr/comparer/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/"
+}
+},
+{
 "path": "/it/confronta/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
 "alt": {
 "it": "/it/confronta/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
@@ -1026,12 +1080,30 @@
 }
 },
 {
+"path": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-2027/"
+}
+},
+{
 "path": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "alt": {
 "it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/"
+}
+},
+{
+"path": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/"
 }
 },
 {
@@ -1050,6 +1122,24 @@
 "en": "/en/compare/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "es": "/es/comparar/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "fr": "/fr/comparer/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/"
+}
+},
+{
+"path": "/it/confronta/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/compare/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/comparar/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/comparer/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
+"path": "/it/confronta/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"en": "/en/compare/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"es": "/es/comparar/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/comparer/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/"
 }
 },
 {
@@ -3699,6 +3789,15 @@
 }
 },
 {
+"path": "/it/confronta/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"alt": {
+"it": "/it/confronta/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"en": "/en/compare/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"es": "/es/comparar/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"fr": "/fr/comparer/head-speed-evo-2025-vs-head-speed-evo-2027/"
+}
+},
+{
 "path": "/it/confronta/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
 "alt": {
 "it": "/it/confronta/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
@@ -6264,6 +6363,15 @@
 }
 },
 {
+"path": "/it/confronta/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/confronta/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"en": "/en/compare/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"es": "/es/comparar/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"fr": "/fr/comparer/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/"
+}
+},
+{
 "path": "/it/confronta/wilson-endure-ls-v1-2026-vs-wilson-endure-v1-2026/",
 "alt": {
 "it": "/it/confronta/wilson-endure-ls-v1-2026-vs-wilson-endure-v1-2026/",
@@ -6390,21 +6498,21 @@
 }
 },
 {
-"path": "/en/brands/nox/",
-"alt": {
-"it": "/it/marche/nox/",
-"en": "/en/brands/nox/",
-"es": "/es/marcas/nox/",
-"fr": "/fr/marques/nox/"
-}
-},
-{
 "path": "/en/brands/adidas/",
 "alt": {
 "it": "/it/marche/adidas/",
 "en": "/en/brands/adidas/",
 "es": "/es/marcas/adidas/",
 "fr": "/fr/marques/adidas/"
+}
+},
+{
+"path": "/en/brands/nox/",
+"alt": {
+"it": "/it/marche/nox/",
+"en": "/en/brands/nox/",
+"es": "/es/marcas/nox/",
+"fr": "/fr/marques/nox/"
 }
 },
 {
@@ -7092,12 +7200,48 @@
 }
 },
 {
+"path": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "alt": {
 "it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/"
+}
+},
+{
+"path": "/en/compare/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"en": "/en/compare/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"es": "/es/comparar/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"fr": "/fr/comparer/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/"
+}
+},
+{
+"path": "/en/compare/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/"
+}
+},
+{
+"path": "/en/compare/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/"
 }
 },
 {
@@ -7161,6 +7305,15 @@
 "en": "/en/compare/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "es": "/es/comparar/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "fr": "/fr/comparer/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/en/compare/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"en": "/en/compare/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"es": "/es/comparar/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"fr": "/fr/comparer/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/"
 }
 },
 {
@@ -7326,6 +7479,15 @@
 }
 },
 {
+"path": "/en/compare/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"alt": {
+"it": "/it/confronta/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"en": "/en/compare/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"es": "/es/comparar/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"fr": "/fr/comparer/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/"
+}
+},
+{
 "path": "/en/compare/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
 "alt": {
 "it": "/it/confronta/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
@@ -7398,12 +7560,30 @@
 }
 },
 {
+"path": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-2027/"
+}
+},
+{
 "path": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "alt": {
 "it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/"
+}
+},
+{
+"path": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/"
 }
 },
 {
@@ -7422,6 +7602,24 @@
 "en": "/en/compare/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "es": "/es/comparar/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "fr": "/fr/comparer/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/"
+}
+},
+{
+"path": "/en/compare/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/compare/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/comparar/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/comparer/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
+"path": "/en/compare/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"en": "/en/compare/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"es": "/es/comparar/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/comparer/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/"
 }
 },
 {
@@ -10071,6 +10269,15 @@
 }
 },
 {
+"path": "/en/compare/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"alt": {
+"it": "/it/confronta/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"en": "/en/compare/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"es": "/es/comparar/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"fr": "/fr/comparer/head-speed-evo-2025-vs-head-speed-evo-2027/"
+}
+},
+{
 "path": "/en/compare/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
 "alt": {
 "it": "/it/confronta/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
@@ -12636,6 +12843,15 @@
 }
 },
 {
+"path": "/en/compare/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/confronta/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"en": "/en/compare/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"es": "/es/comparar/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"fr": "/fr/comparer/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/"
+}
+},
+{
 "path": "/en/compare/wilson-endure-ls-v1-2026-vs-wilson-endure-v1-2026/",
 "alt": {
 "it": "/it/confronta/wilson-endure-ls-v1-2026-vs-wilson-endure-v1-2026/",
@@ -12762,21 +12978,21 @@
 }
 },
 {
-"path": "/es/marcas/nox/",
-"alt": {
-"it": "/it/marche/nox/",
-"en": "/en/brands/nox/",
-"es": "/es/marcas/nox/",
-"fr": "/fr/marques/nox/"
-}
-},
-{
 "path": "/es/marcas/adidas/",
 "alt": {
 "it": "/it/marche/adidas/",
 "en": "/en/brands/adidas/",
 "es": "/es/marcas/adidas/",
 "fr": "/fr/marques/adidas/"
+}
+},
+{
+"path": "/es/marcas/nox/",
+"alt": {
+"it": "/it/marche/nox/",
+"en": "/en/brands/nox/",
+"es": "/es/marcas/nox/",
+"fr": "/fr/marques/nox/"
 }
 },
 {
@@ -13464,12 +13680,48 @@
 }
 },
 {
+"path": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "alt": {
 "it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/"
+}
+},
+{
+"path": "/es/comparar/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"en": "/en/compare/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"es": "/es/comparar/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"fr": "/fr/comparer/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/"
+}
+},
+{
+"path": "/es/comparar/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/"
+}
+},
+{
+"path": "/es/comparar/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/"
 }
 },
 {
@@ -13533,6 +13785,15 @@
 "en": "/en/compare/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "es": "/es/comparar/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "fr": "/fr/comparer/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/es/comparar/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"en": "/en/compare/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"es": "/es/comparar/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"fr": "/fr/comparer/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/"
 }
 },
 {
@@ -13698,6 +13959,15 @@
 }
 },
 {
+"path": "/es/comparar/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"alt": {
+"it": "/it/confronta/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"en": "/en/compare/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"es": "/es/comparar/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"fr": "/fr/comparer/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/"
+}
+},
+{
 "path": "/es/comparar/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
 "alt": {
 "it": "/it/confronta/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
@@ -13770,12 +14040,30 @@
 }
 },
 {
+"path": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-2027/"
+}
+},
+{
 "path": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "alt": {
 "it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/"
+}
+},
+{
+"path": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/"
 }
 },
 {
@@ -13794,6 +14082,24 @@
 "en": "/en/compare/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "es": "/es/comparar/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "fr": "/fr/comparer/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/"
+}
+},
+{
+"path": "/es/comparar/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/compare/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/comparar/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/comparer/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
+"path": "/es/comparar/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"en": "/en/compare/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"es": "/es/comparar/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/comparer/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/"
 }
 },
 {
@@ -16443,6 +16749,15 @@
 }
 },
 {
+"path": "/es/comparar/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"alt": {
+"it": "/it/confronta/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"en": "/en/compare/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"es": "/es/comparar/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"fr": "/fr/comparer/head-speed-evo-2025-vs-head-speed-evo-2027/"
+}
+},
+{
 "path": "/es/comparar/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
 "alt": {
 "it": "/it/confronta/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
@@ -19008,6 +19323,15 @@
 }
 },
 {
+"path": "/es/comparar/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/confronta/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"en": "/en/compare/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"es": "/es/comparar/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"fr": "/fr/comparer/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/"
+}
+},
+{
 "path": "/es/comparar/wilson-endure-ls-v1-2026-vs-wilson-endure-v1-2026/",
 "alt": {
 "it": "/it/confronta/wilson-endure-ls-v1-2026-vs-wilson-endure-v1-2026/",
@@ -19134,21 +19458,21 @@
 }
 },
 {
-"path": "/fr/marques/nox/",
-"alt": {
-"it": "/it/marche/nox/",
-"en": "/en/brands/nox/",
-"es": "/es/marcas/nox/",
-"fr": "/fr/marques/nox/"
-}
-},
-{
 "path": "/fr/marques/adidas/",
 "alt": {
 "it": "/it/marche/adidas/",
 "en": "/en/brands/adidas/",
 "es": "/es/marcas/adidas/",
 "fr": "/fr/marques/adidas/"
+}
+},
+{
+"path": "/fr/marques/nox/",
+"alt": {
+"it": "/it/marche/nox/",
+"en": "/en/brands/nox/",
+"es": "/es/marcas/nox/",
+"fr": "/fr/marques/nox/"
 }
 },
 {
@@ -19836,12 +20160,48 @@
 }
 },
 {
+"path": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/",
+"fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-arrow-hit-light-2027/"
+}
+},
+{
 "path": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "alt": {
 "it": "/it/confronta/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "en": "/en/compare/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "es": "/es/comparar/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/",
 "fr": "/fr/comparer/adidas-arrow-hit-light-2026-vs-adidas-metalbone-reserve-edt-2026/"
+}
+},
+{
+"path": "/fr/comparer/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"alt": {
+"it": "/it/confronta/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"en": "/en/compare/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"es": "/es/comparar/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/",
+"fr": "/fr/comparer/adidas-arrow-hit-team-2027-vs-akkeron-black-armageddon-2025/"
+}
+},
+{
+"path": "/fr/comparer/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2026-vs-adidas-cross-it-carbon-2027/"
+}
+},
+{
+"path": "/fr/comparer/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"en": "/en/compare/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"es": "/es/comparar/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/",
+"fr": "/fr/comparer/adidas-cross-it-carbon-2027-vs-black-crown-vanquish-2027/"
 }
 },
 {
@@ -19905,6 +20265,15 @@
 "en": "/en/compare/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "es": "/es/comparar/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/",
 "fr": "/fr/comparer/adidas-cross-it-ctrl-2026-vs-adidas-cross-it-light-2026/"
+}
+},
+{
+"path": "/fr/comparer/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"alt": {
+"it": "/it/confronta/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"en": "/en/compare/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"es": "/es/comparar/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/",
+"fr": "/fr/comparer/adidas-cross-it-light-2026-vs-adidas-cross-it-light-2027/"
 }
 },
 {
@@ -20070,6 +20439,15 @@
 }
 },
 {
+"path": "/fr/comparer/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"alt": {
+"it": "/it/confronta/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"en": "/en/compare/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"es": "/es/comparar/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/",
+"fr": "/fr/comparer/adidas-drive-3-4-2027-vs-head-gravity-evo-2027/"
+}
+},
+{
 "path": "/fr/comparer/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
 "alt": {
 "it": "/it/confronta/adidas-drive-3-4-2027-vs-quad-siza-vieira-2024/",
@@ -20142,12 +20520,30 @@
 }
 },
 {
+"path": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-2027/"
+}
+},
+{
 "path": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "alt": {
 "it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/",
 "fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-hrd-plus-2026/"
+}
+},
+{
+"path": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"en": "/en/compare/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"es": "/es/comparar/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/",
+"fr": "/fr/comparer/adidas-metalbone-2026-vs-adidas-metalbone-red-2027/"
 }
 },
 {
@@ -20166,6 +20562,24 @@
 "en": "/en/compare/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "es": "/es/comparar/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/",
 "fr": "/fr/comparer/adidas-metalbone-carbon-apa-2026-vs-joma-hyper-pro-2027/"
+}
+},
+{
+"path": "/fr/comparer/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"en": "/en/compare/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"es": "/es/comparar/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/",
+"fr": "/fr/comparer/adidas-metalbone-carbon-ctrl-2026-vs-adidas-metalbone-carbon-ctrl-2027/"
+}
+},
+{
+"path": "/fr/comparer/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"alt": {
+"it": "/it/confronta/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"en": "/en/compare/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"es": "/es/comparar/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/",
+"fr": "/fr/comparer/adidas-metalbone-hrd-plus-2026-vs-adidas-metalbone-hrd-plus-2027/"
 }
 },
 {
@@ -22815,6 +23229,15 @@
 }
 },
 {
+"path": "/fr/comparer/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"alt": {
+"it": "/it/confronta/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"en": "/en/compare/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"es": "/es/comparar/head-speed-evo-2025-vs-head-speed-evo-2027/",
+"fr": "/fr/comparer/head-speed-evo-2025-vs-head-speed-evo-2027/"
+}
+},
+{
 "path": "/fr/comparer/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
 "alt": {
 "it": "/it/confronta/head-speed-evo-2025-vs-joma-tournament-flex-2025/",
@@ -25377,6 +25800,15 @@
 "en": "/en/compare/wilson-defy-pro-v1-2026-vs-wilson-defy-v1-2026/",
 "es": "/es/comparar/wilson-defy-pro-v1-2026-vs-wilson-defy-v1-2026/",
 "fr": "/fr/comparer/wilson-defy-pro-v1-2026-vs-wilson-defy-v1-2026/"
+}
+},
+{
+"path": "/fr/comparer/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"alt": {
+"it": "/it/confronta/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"en": "/en/compare/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"es": "/es/comparar/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/",
+"fr": "/fr/comparer/wilson-defy-pro-v1-2026-vs-wilson-defy-v2-2027/"
 }
 },
 {
