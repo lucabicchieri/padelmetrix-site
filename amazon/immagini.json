@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-04T19:04Z",
+ "aggiornato": "2026-12-05T03:38Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -7,8 +7,8 @@
    "h": 500,
    "titolo": "adidas Adipower Legend 2025 Racchette da Padel 365g Unisex Argento | Diamante | 3K Carbonio | Bilanciata in testa | Potenza | Torneo",
    "scheda": "adidas-adipower-legend-2025",
-   "prezzo": "130,99 €",
-   "euro": 130.99
+   "prezzo": "131,99 €",
+   "euro": 131.99
   },
   "B0FZX8MFVX": {
    "img": "https://m.media-amazon.com/images/I/51O72C9e+BL._SL500_.jpg",
@@ -228,8 +228,11 @@
    "h": 500,
    "titolo": "Adidas Metalbone Reserve Edt 2026 Padel Racket 360-375 gr | Diamante | 16K Carbonio | Bilanciata in testa | Potenza | Torneo",
    "scheda": "adidas-metalbone-reserve-edt-2026",
-   "prezzo": "272,90 €",
-   "euro": 272.9
+   "prezzo": "199,50 €",
+   "euro": 199.5,
+   "sconto": 9,
+   "prima": "220,00 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0FZX4DT25": {
    "img": "https://m.media-amazon.com/images/I/416Gc+gtE9L._SL500_.jpg",
@@ -303,11 +306,8 @@
    "h": 500,
    "titolo": "Adidas Rx Series 2026 | Rotondo | Fibra di vetro | Bilanciato | Controllo | Avanzato",
    "scheda": "adidas-rx-series-2026",
-   "prezzo": "69,50 €",
-   "euro": 69.5,
-   "sconto": 11,
-   "prima": "77,72 €",
-   "tipo_prima": "WAS_PRICE"
+   "prezzo": "95,67 €",
+   "euro": 95.67
   },
   "B0FZX6Q474": {
    "img": "https://m.media-amazon.com/images/I/4147-EtcgXL._SL500_.jpg",
@@ -1091,8 +1091,8 @@
    "h": 500,
    "titolo": "HEAD Racchetta da paddle Speed Motion 2027",
    "scheda": "head-speed-motion-2027",
-   "prezzo": "346,01 €",
-   "euro": 346.01
+   "prezzo": "255,00 €",
+   "euro": 255.0
   },
   "B0DNTQTRND": {
    "img": "https://m.media-amazon.com/images/I/31RqxJY2+TL._SL500_.jpg",
@@ -1100,8 +1100,8 @@
    "h": 500,
    "titolo": "HEAD Speed One Padel 2025 - Il perfetto equilibrio tra forza e controllo con la nuova tecnologia HEAD ONE",
    "scheda": "head-speed-one-2025",
-   "prezzo": "159,50 €",
-   "euro": 159.5
+   "prezzo": "146,12 €",
+   "euro": 146.12
   },
   "B0DNTRCSMH": {
    "img": "https://m.media-amazon.com/images/I/41nnNT-XYuL._SL500_.jpg",
@@ -1653,8 +1653,8 @@
    "h": 500,
    "titolo": "SIUX Pegasus Pro 2027 - Racchetta da paddle per giocatori avanzati e professionisti, forma a goccia, carbonio 12K, equilibrio medio, finitura satinata 3D, potenza, rigidità e precisione",
    "scheda": "siux-pegasus-pro-2027",
-   "prezzo": "247,90 €",
-   "euro": 247.9
+   "prezzo": "247,50 €",
+   "euro": 247.5
   },
   "B0DZFLSMJY": {
    "img": "https://m.media-amazon.com/images/I/41rV0PE4kWL._SL500_.jpg",
@@ -1995,9 +1995,9 @@
    "h": 500,
    "titolo": "Wilson Blade V4 Racchetta da Padel, Verde | Racchetta da padel a goccia per intermedi e avanzati, con potenza esplosiva, controllo preciso e stabilità",
    "scheda": "wilson-blade-v4-2026",
-   "prezzo": "119,85 €",
-   "euro": 119.85,
-   "sconto": 8,
+   "prezzo": "115,00 €",
+   "euro": 115.0,
+   "sconto": 11,
    "prima": "129,90 €",
    "tipo_prima": "WAS_PRICE"
   },
@@ -2071,7 +2071,7 @@
    "img": "https://m.media-amazon.com/images/I/3162-vf3AOL._SL500_.jpg",
    "w": 205,
    "h": 500,
-   "titolo": "JOOLA Ben Johns Hyperion Pro V 16 - Pagaia per pickleball",
+   "titolo": "JOOLA Pro V - Pagaia per pickleball, 14 mm/16 mm, superficie ruvida in fibra di carbonio grezza, telaio migliorato e nucleo di propulsione, certificazione USAPA e UPA-A, chip NFC abilitato",
    "scheda": "pickleball/joola-hyperion-pro-v-16mm",
    "prezzo": "245,35 €",
    "euro": 245.35,
@@ -2097,8 +2097,8 @@
    "h": 500,
    "titolo": "JOOLA Racchetta da Pickleball Anna Bright Scorpeus Pro V 14 mm",
    "scheda": "pickleball/joola-scorpeus-pro-v-14mm",
-   "prezzo": "238,84 €",
-   "euro": 238.84,
+   "prezzo": "238,86 €",
+   "euro": 238.86,
    "sconto": 14,
    "prima": "279,00 €",
    "tipo_prima": "WAS_PRICE"
@@ -2333,8 +2333,8 @@
    "h": 500,
    "titolo": "Bounce Tube - Pressurizzatore Palline da Padel | Mantiene la Pressione – Durata Tripla – Design Premium – Made in France",
    "scheda": "regali",
-   "prezzo": "80,62 €",
-   "euro": 80.62
+   "prezzo": "97,42 €",
+   "euro": 97.42
   },
   "B0GBY5T9GM": {
    "img": "https://m.media-amazon.com/images/I/31nJT4IQFyL._SL500_.jpg",
@@ -2348,9 +2348,7 @@
    "w": 500,
    "h": 500,
    "titolo": "HEAD Padel Pro S+, palline da torneo con maggiore durata",
-   "scheda": "regali",
-   "prezzo": "10,48 €",
-   "euro": 10.48
+   "scheda": "regali"
   },
   "B07F18MPQQ": {
    "img": "https://m.media-amazon.com/images/I/51lqyNJ59OL._SL500_.jpg",
@@ -2388,8 +2386,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "12,30 €",
-   "euro": 12.3
+   "prezzo": "12,54 €",
+   "euro": 12.54
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2415,8 +2413,8 @@
    "h": 500,
    "titolo": "Wilson Padel X3 Box (24 tubi da 3 palle)",
    "scheda": "regali",
-   "prezzo": "91,69 €",
-   "euro": 91.69
+   "prezzo": "91,62 €",
+   "euro": 91.62
   },
   "B0C71M5GYN": {
    "img": "https://m.media-amazon.com/images/I/41wR4y0B-wL._SL500_.jpg",
@@ -2569,8 +2567,8 @@
    "h": 500,
    "titolo": "adidas Control Black 2026 Borsa per racchetta da padel Padel Unisex nero",
    "scheda": "regali",
-   "prezzo": "36,50 €",
-   "euro": 36.5
+   "prezzo": "44,99 €",
+   "euro": 44.99
   },
   "B0G15TNJW3": {
    "img": "https://m.media-amazon.com/images/I/31ScaamGeaL._SL500_.jpg",
@@ -2877,8 +2875,11 @@
    "h": 500,
    "titolo": "FLOKY S-Mash 3D calze padel biomeccaniche. Calza tennis e padel, antiscivolo. Caviglia stabilizzata, protezione tendine d'Achille, supporto plantare per comfort e recupero. (Nero, M-L)",
    "scheda": "regali",
-   "prezzo": "29,90 €",
-   "euro": 29.9
+   "prezzo": "28,00 €",
+   "euro": 28.0,
+   "sconto": 6,
+   "prima": "29,90 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0D79LRWXV": {
    "img": "https://m.media-amazon.com/images/I/31NFJ3BmSXL._SL500_.jpg",
