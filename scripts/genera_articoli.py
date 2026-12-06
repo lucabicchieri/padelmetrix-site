@@ -2936,15 +2936,14 @@ _REGALO_SVG = ('<svg viewBox="0 0 64 64" width="56" height="56" aria-hidden="tru
 
 
 def _amz(a):
-    # Pagine in inglese: ricerca su amazon.com per nome (gli ASIN di amazon.it spesso non esistono lì), senza tag
-    # finché non c'è un codice di affiliazione per quel mercato.
+    # Pagine in inglese: ricerca su amazon.com per nome (gli ASIN di amazon.it spesso non esistono lì), con il tag Amazon.com
     if S.lang() == "en":
-        return "https://www.amazon.com/s?k=" + quote_plus(_RP[a]["n"])
+        return "https://www.amazon.com/s?k=" + quote_plus(_RP[a]["n"]) + "&tag=padelmetrix-20"
     return f"https://www.amazon.it/dp/{a}?tag=padelmetrix-21"
 
 
 def _amz_rel():
-    return "nofollow noopener" if S.lang() == "en" else "sponsored nofollow noopener"
+    return "sponsored nofollow noopener"
 
 
 def _regalo_card(a, i):

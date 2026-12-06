@@ -12,7 +12,7 @@ from sito import ROOT, SITO, e, L, P, ALT, crumbs, pagina, LINGUE, set_lang, LIV
 from dati_pickleball import P as PADDLE, F, FORME  # noqa: E402
 
 AMAZON = {"it": "www.amazon.it", "en": "www.amazon.com", "es": "www.amazon.es", "fr": "www.amazon.fr"}
-AMAZON_TAG = {"it": "padelmetrix-21", "en": None, "es": None, "fr": None}
+AMAZON_TAG = {"it": "padelmetrix-21", "en": "padelmetrix-20", "es": None, "fr": None}
 OZ, IN = 28.3495, 2.54
 
 
