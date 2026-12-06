@@ -59,7 +59,7 @@
       "nota_html": "Punteggi su 10 pubblicati da <a href=\"https://padelverdict.com/it/?p=3369\" rel=\"nofollow noopener\" target=\"_blank\">PadelVerdict</a>. Babolat non pubblica valutazioni numeriche. Il punteggio PadelMetrix arriverà con il nostro metodo di valutazione."
     },
     "negozi": [
-      {"nome": "Amazon", "nota": "Spedizione e resi Amazon", "url": "https://www.amazon.it/s?k=Babolat+Viper+Juan+Lebron+3.1", "pulsante": "Vedi su Amazon", "amazon": true},
+      {"nome": "Amazon", "nota": "Spedizione e resi Amazon", "url": "https://www.amazon.it/s?k=Babolat+Viper+Juan+Lebron+3.1", "pulsante": "Vedi su Amazon", "amazon": true, "asin": "B0HLG36G5S"},
       {"nome": "Babolat", "nota": "Sito ufficiale · listino 390 €", "url": "https://www.babolat.com/it/padel/racchette/adulti.html", "pulsante": "Vedi sul sito"}
     ],
     "nota_prezzi": "Prezzo di listino rilevato sul sito Babolat il 18 ottobre 2026.",

@@ -42,7 +42,7 @@
       "nota_html": "Babolat non pubblica valutazioni numeriche e non abbiamo ancora trovato test indipendenti completi. Il punteggio PadelMetrix arriverà con il nostro metodo di valutazione."
     },
     "negozi": [
-      {"nome": "Amazon", "nota": "Spedizione e resi Amazon", "url": "https://www.amazon.it/s?k=Babolat+Air+Viper+2.6", "pulsante": "Vedi su Amazon", "amazon": true},
+      {"nome": "Amazon", "nota": "Spedizione e resi Amazon", "url": "https://www.amazon.it/s?k=Babolat+Air+Viper+2.6", "pulsante": "Vedi su Amazon", "amazon": true, "asin": "B0GCS9NHJN"},
       {"nome": "Babolat", "nota": "Sito ufficiale · listino 320 €", "url": "https://www.babolat.com/it/padel/racchette/adulti.html", "pulsante": "Vedi sul sito"}
     ],
     "nota_prezzi": "Prezzo di listino rilevato sul sito Babolat il 18 ottobre 2026; presso diversi rivenditori è già scontata.",
