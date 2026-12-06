@@ -153,6 +153,15 @@
 }
 },
 {
+"path": "/it/marche/lok/",
+"alt": {
+"it": "/it/marche/lok/",
+"en": "/en/brands/lok/",
+"es": "/es/marcas/lok/",
+"fr": "/fr/marques/lok/"
+}
+},
+{
 "path": "/it/marche/quad/",
 "alt": {
 "it": "/it/marche/quad/",
@@ -168,15 +177,6 @@
 "en": "/en/brands/varlion/",
 "es": "/es/marcas/varlion/",
 "fr": "/fr/marques/varlion/"
-}
-},
-{
-"path": "/it/marche/lok/",
-"alt": {
-"it": "/it/marche/lok/",
-"en": "/en/brands/lok/",
-"es": "/es/marcas/lok/",
-"fr": "/fr/marques/lok/"
 }
 },
 {
@@ -4338,6 +4338,24 @@
 }
 },
 {
+"path": "/it/confronta/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/"
+}
+},
+{
+"path": "/it/confronta/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/"
+}
+},
+{
 "path": "/it/confronta/munich-hyper-vibe-2026-vs-munich-sky-edge-2026/",
 "alt": {
 "it": "/it/confronta/munich-hyper-vibe-2026-vs-munich-sky-edge-2026/",
@@ -6633,6 +6651,15 @@
 }
 },
 {
+"path": "/en/brands/lok/",
+"alt": {
+"it": "/it/marche/lok/",
+"en": "/en/brands/lok/",
+"es": "/es/marcas/lok/",
+"fr": "/fr/marques/lok/"
+}
+},
+{
 "path": "/en/brands/quad/",
 "alt": {
 "it": "/it/marche/quad/",
@@ -6648,15 +6675,6 @@
 "en": "/en/brands/varlion/",
 "es": "/es/marcas/varlion/",
 "fr": "/fr/marques/varlion/"
-}
-},
-{
-"path": "/en/brands/lok/",
-"alt": {
-"it": "/it/marche/lok/",
-"en": "/en/brands/lok/",
-"es": "/es/marcas/lok/",
-"fr": "/fr/marques/lok/"
 }
 },
 {
@@ -10818,6 +10836,24 @@
 }
 },
 {
+"path": "/en/compare/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/"
+}
+},
+{
+"path": "/en/compare/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/"
+}
+},
+{
 "path": "/en/compare/munich-hyper-vibe-2026-vs-munich-sky-edge-2026/",
 "alt": {
 "it": "/it/confronta/munich-hyper-vibe-2026-vs-munich-sky-edge-2026/",
@@ -13113,6 +13149,15 @@
 }
 },
 {
+"path": "/es/marcas/lok/",
+"alt": {
+"it": "/it/marche/lok/",
+"en": "/en/brands/lok/",
+"es": "/es/marcas/lok/",
+"fr": "/fr/marques/lok/"
+}
+},
+{
 "path": "/es/marcas/quad/",
 "alt": {
 "it": "/it/marche/quad/",
@@ -13128,15 +13173,6 @@
 "en": "/en/brands/varlion/",
 "es": "/es/marcas/varlion/",
 "fr": "/fr/marques/varlion/"
-}
-},
-{
-"path": "/es/marcas/lok/",
-"alt": {
-"it": "/it/marche/lok/",
-"en": "/en/brands/lok/",
-"es": "/es/marcas/lok/",
-"fr": "/fr/marques/lok/"
 }
 },
 {
@@ -17298,6 +17334,24 @@
 }
 },
 {
+"path": "/es/comparar/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/"
+}
+},
+{
+"path": "/es/comparar/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/"
+}
+},
+{
 "path": "/es/comparar/munich-hyper-vibe-2026-vs-munich-sky-edge-2026/",
 "alt": {
 "it": "/it/confronta/munich-hyper-vibe-2026-vs-munich-sky-edge-2026/",
@@ -19593,6 +19647,15 @@
 }
 },
 {
+"path": "/fr/marques/lok/",
+"alt": {
+"it": "/it/marche/lok/",
+"en": "/en/brands/lok/",
+"es": "/es/marcas/lok/",
+"fr": "/fr/marques/lok/"
+}
+},
+{
 "path": "/fr/marques/quad/",
 "alt": {
 "it": "/it/marche/quad/",
@@ -19608,15 +19671,6 @@
 "en": "/en/brands/varlion/",
 "es": "/es/marcas/varlion/",
 "fr": "/fr/marques/varlion/"
-}
-},
-{
-"path": "/fr/marques/lok/",
-"alt": {
-"it": "/it/marche/lok/",
-"en": "/en/brands/lok/",
-"es": "/es/marcas/lok/",
-"fr": "/fr/marques/lok/"
 }
 },
 {
@@ -23775,6 +23829,24 @@
 "en": "/en/compare/lok-easy-hype-gen-2-2026-vs-wilson-defy-ls-v1-2026/",
 "es": "/es/comparar/lok-easy-hype-gen-2-2026-vs-wilson-defy-ls-v1-2026/",
 "fr": "/fr/comparer/lok-easy-hype-gen-2-2026-vs-wilson-defy-ls-v1-2026/"
+}
+},
+{
+"path": "/fr/comparer/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-2-2026-vs-lok-maxx-hype-gen-3-2027/"
+}
+},
+{
+"path": "/fr/comparer/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"alt": {
+"it": "/it/confronta/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"en": "/en/compare/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"es": "/es/comparar/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/",
+"fr": "/fr/comparer/lok-maxx-hype-gen-3-2027-vs-lok-maxx-hype-yanguas-world-2027/"
 }
 },
 {
