@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T13:29Z",
+ "aggiornato": "2026-12-06T17:03Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -73,7 +73,9 @@
    "w": 500,
    "h": 500,
    "titolo": "Adidas – Racchetta padel – Cross It Team Light - 2026 | Rotondo | Fibra di vetro | Bilanciata al manico | Controllo | Avanzato",
-   "scheda": "adidas-cross-it-team-light-2026"
+   "scheda": "adidas-cross-it-team-light-2026",
+   "prezzo": "132,81 €",
+   "euro": 132.81
   },
   "B0HKW8VHXX": {
    "img": "https://m.media-amazon.com/images/I/41R2Je1eIsL._SL500_.jpg",
@@ -318,6 +320,15 @@
    "prezzo": "150,00 €",
    "euro": 150.0
   },
+  "B0GCS9NHJN": {
+   "img": "https://m.media-amazon.com/images/I/41wx7+-wBRL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Babolat Air Viper 2.6",
+   "scheda": "babolat-air-viper-2-6-2026",
+   "prezzo": "180,00 €",
+   "euro": 180.0
+  },
   "B0F2HQTQJ5": {
    "img": "https://m.media-amazon.com/images/I/41ugVK68j9L._SL500_.jpg",
    "w": 500,
@@ -327,6 +338,15 @@
    "prezzo": "99,00 €",
    "euro": 99.0
   },
+  "B0GHX95DWF": {
+   "img": "https://m.media-amazon.com/images/I/41bKm7WPOPL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Babolat Counter Veron 2.6",
+   "scheda": "babolat-counter-veron-2-6-2026",
+   "prezzo": "159,00 €",
+   "euro": 159.0
+  },
   "B0GHWSN58R": {
    "img": "https://m.media-amazon.com/images/I/41AQE9uYK5L._SL500_.jpg",
    "w": 500,
@@ -334,17 +354,21 @@
    "titolo": "Babolat Counter Vertuo 2.6 - Racchetta da paddle Senior",
    "scheda": "babolat-counter-vertuo-2-6-2026"
   },
+  "B0GD3DPFPZ": {
+   "img": "https://m.media-amazon.com/images/I/41C-5f4QbOL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Babolat Counter Viper 2.6",
+   "scheda": "babolat-counter-viper-2-6-2026",
+   "prezzo": "172,00 €",
+   "euro": 172.0
+  },
   "B0F3P2DWHL": {
    "img": "https://m.media-amazon.com/images/I/413sl4xCeIL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Babolat Stima Vita 2025",
-   "scheda": "babolat-stima-vita-2025",
-   "prezzo": "75,85 €",
-   "euro": 75.85,
-   "sconto": 16,
-   "prima": "89,95 €",
-   "tipo_prima": "LIST_PRICE"
+   "scheda": "babolat-stima-vita-2025"
   },
   "B0GHWQFTLG": {
    "img": "https://m.media-amazon.com/images/I/41TtC++PigL._SL500_.jpg",
@@ -362,14 +386,35 @@
    "titolo": "Babolat Racchetta Padel Technical Viper 2025-150159100",
    "scheda": "babolat-technical-viper-2025"
   },
+  "B0GD32W32D": {
+   "img": "https://m.media-amazon.com/images/I/41oIrhJIpjL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Babolat Technical Viper 3.0",
+   "scheda": "babolat-technical-viper-3-0-2026",
+   "prezzo": "195,48 €",
+   "euro": 195.48
+  },
+  "B0GD2QFZJD": {
+   "img": "https://m.media-amazon.com/images/I/41mzJJVekfL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Babolat Tech Viper Soft 3.0",
+   "scheda": "babolat-technical-viper-soft-3-0-2026",
+   "prezzo": "149,00 €",
+   "euro": 149.0,
+   "sconto": 10,
+   "prima": "165,95 €",
+   "tipo_prima": "WAS_PRICE"
+  },
   "B0G4XVF9XL": {
    "img": "https://m.media-amazon.com/images/I/41vHt0NYjhL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Babolat Veron Juan Lebron 3.0 - Racchetta da paddle (arancione/nero)",
    "scheda": "babolat-veron-juan-lebron-3-0-2026",
-   "prezzo": "130,00 €",
-   "euro": 130.0
+   "prezzo": "127,90 €",
+   "euro": 127.9
   },
   "B0G4XY2Q2R": {
    "img": "https://m.media-amazon.com/images/I/41MExWnyPlL._SL500_.jpg",
@@ -377,8 +422,17 @@
    "h": 500,
    "titolo": "Babolat Viper Juan Lebrón 3.0 2026– Racchetta da Padel Professionale, Massima Potenza e Precisione, Edizione Signature Juan Lebrón",
    "scheda": "babolat-viper-juan-lebron-3-0-2026",
-   "prezzo": "200,00 €",
-   "euro": 200.0
+   "prezzo": "199,00 €",
+   "euro": 199.0
+  },
+  "B0HLG36G5S": {
+   "img": "https://m.media-amazon.com/images/I/415ugvoj0pL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Babolat Viper Juan Lebrón 3.1",
+   "scheda": "babolat-viper-juan-lebron-3-1-2027",
+   "prezzo": "278,10 €",
+   "euro": 278.1
   },
   "B0G4XYVXPJ": {
    "img": "https://m.media-amazon.com/images/I/41sAJQeyCqL._SL500_.jpg",
@@ -941,9 +995,9 @@
    "h": 500,
    "titolo": "HEAD Coello Motion 2026 Racchette da padel 390g Unisex grigio",
    "scheda": "head-coello-motion-2026",
-   "prezzo": "208,36 €",
-   "euro": 208.36,
-   "sconto": 40,
+   "prezzo": "207,00 €",
+   "euro": 207.0,
+   "sconto": 41,
    "prima": "350,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -1494,7 +1548,7 @@
    "img": "https://m.media-amazon.com/images/I/41Q+yM56PfL._SL500_.jpg",
    "w": 400,
    "h": 500,
-   "titolo": "RYZE IKARUS Racchetta da Padel 100% in Fibra di Carbonio - Massima Potenza + Controllo - con EVA-17 Flex - Struttura Leggera e Resistente - Padel Racchetta per Uomo e Donna - Custodia Inclusa",
+   "titolo": "RYZE IKARUS Racchetta da Padel 100% in Fibra di Carbonio - Massima Potenza + Controllo - 360g con EVA-17 Flex - Struttura Leggera e Resistente - Padel Racchetta per Uomo e Donna - Custodia Inclusa",
    "scheda": "ryze-ikarus-2026",
    "prezzo": "109,00 €",
    "euro": 109.0
@@ -1983,8 +2037,11 @@
    "h": 500,
    "titolo": "Wilson Defy Pro V1 Padel Racket 2",
    "scheda": "wilson-defy-pro-v1-2026",
-   "prezzo": "165,60 €",
-   "euro": 165.6
+   "prezzo": "165,00 €",
+   "euro": 165.0,
+   "sconto": 5,
+   "prima": "173,00 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0GF3C4TWM": {
    "img": "https://m.media-amazon.com/images/I/41lacd1ANRL._SL500_.jpg",
@@ -2320,7 +2377,9 @@
    "w": 500,
    "h": 500,
    "titolo": "HEAD Padel Pro S+, palline da torneo con maggiore durata",
-   "scheda": "regali"
+   "scheda": "regali",
+   "prezzo": "10,48 €",
+   "euro": 10.48
   },
   "B07F18MPQQ": {
    "img": "https://m.media-amazon.com/images/I/51lqyNJ59OL._SL500_.jpg",
@@ -2358,8 +2417,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "13,64 €",
-   "euro": 13.64
+   "prezzo": "13,76 €",
+   "euro": 13.76
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2704,9 +2763,7 @@
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Flow 25i Donna Blu Scuro Cz76067000",
-   "scheda": "regali",
-   "prezzo": "65,99 €",
-   "euro": 65.99
+   "scheda": "regali"
   },
   "B0DHVYP2PC": {
    "img": "https://m.media-amazon.com/images/I/316H+VQtsjL._SL500_.jpg",
