@@ -6,6 +6,8 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
+    // le pagine in inglese passano dal worker (link Amazon.co.uk per i visitatori britannici)
+    "run_worker_first": ["/en/*"],
     "not_found_handling": "404-page"
   },
   "workers_dev": false,
