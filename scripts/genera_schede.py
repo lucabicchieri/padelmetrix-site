@@ -24,7 +24,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 AMAZON = {"it": "www.amazon.it", "en": "www.amazon.com", "es": "www.amazon.es", "fr": "www.amazon.fr"}
 # Tracking ID del Programma Affiliazione Amazon per paese (None = programma non ancora attivo)
-AMAZON_TAG = {"it": "padelmetrix-21", "en": "padelmetrix-20", "es": "padelmetrix08-21", "fr": None}
+AMAZON_TAG = {"it": "padelmetrix-21", "en": "padelmetrix-20", "es": "padelmetrix08-21", "fr": "padelmetrix03-21"}
 
 
 def chips(items):
