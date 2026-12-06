@@ -17,6 +17,7 @@ from sito import (L, P, ALT, tr, e, carica, coppie, confronto_url, crumbs, pagin
                   loc, loc_html, numero, euro, data_txt, data_it_to_iso, LINGUE, set_lang)
 import traduci as T  # noqa: E402
 import analisi as A  # noqa: E402
+import negozi as NG  # noqa: E402
 _AF = pathlib.Path(__file__).resolve().parent.parent / "data" / "articoli.json"
 ARTICOLI = json.loads(_AF.read_text(encoding="utf-8")) if _AF.exists() else []
 
@@ -72,6 +73,38 @@ def store(s):
         if tag and "tag=" not in u:
             u += ("&" if "?" in u else "?") + "tag=" + tag
     return f'<div class="store"><div><strong>{e(s["nome"])}</strong><small>{e(tr(s["nota"]))}</small></div><a class="{cls}" href="{e(u)}" rel="{rel}" target="_blank">{e(tr(s["pulsante"]))}</a></div>'
+
+
+def riga_prezzo(s):
+    """Riga del confronto prezzi per un negozio della scheda (Amazon o rivenditore citato)."""
+    html = store(s)
+    pz = ""
+    if s.get("amazon") and s.get("asin") and S.lang() == "it":  # prezzi Amazon disponibili solo per amazon.it
+        pz = f'<span class="pz" data-amz="{e(s["asin"])}"></span>'
+    else:
+        pz = '<span class="pz pz-na">' + L("prezzo sul sito", "price on site", "precio en la web", "prix sur le site") + "</span>"
+    return html.replace('</small></div><a ', f'</small></div>{pz}<a ', 1)
+
+
+def riga_negozio(k, n, u):
+    """Riga di un negozio affiliato (CJ/Awin) con il prezzo dal catalogo."""
+    bt = L("Vedi su ", "View on ", "Ver en ", "Voir sur ") + n["nome"]
+    return (f'<div class="store"><div><strong>{e(n["nome"])}</strong><small>{e(n["nota"][S.lang()])}</small></div>'
+            f'<span class="pz" data-neg="{e(k)}"></span>'
+            f'<a class="btn" href="{e(u)}" rel="sponsored nofollow noopener" target="_blank">{e(bt)}</a></div>')
+
+
+CONFRONTO_JS = ("<script>(function(){var b=document.getElementById('dove');if(!b||!window.fetch||!window.Promise)return;"
+    "var slug=b.getAttribute('data-slug'),lg=document.documentElement.lang||'it',J=[];"
+    "function fmt(v){try{return v.toLocaleString(lg,{style:'currency',currency:'EUR'})}catch(e){return v.toFixed(2)+' €'}}"
+    "function get(u,h,f){J.push(fetch(u,{cache:'no-cache'}).then(function(r){return r.json()}).then(function(j){var t=Date.parse(j.aggiornato||'');if(!t||Date.now()-t>h*36e5)return;f(j)}).catch(function(){}))}"
+    "if(b.querySelector('[data-amz]'))get('/amazon/immagini.json',24,function(j){[].forEach.call(b.querySelectorAll('[data-amz]'),function(el){var x=(j.prodotti||{})[el.getAttribute('data-amz')];if(x&&x.euro)el.setAttribute('data-euro',x.euro)})});"
+    "if(b.querySelector('[data-neg]'))get('/negozi/prezzi.json',48,function(j){var p=(j.prodotti||{})[slug]||{};[].forEach.call(b.querySelectorAll('[data-neg]'),function(el){var x=p[el.getAttribute('data-neg')];if(x&&x.euro)el.setAttribute('data-euro',x.euro)})});"
+    "Promise.all(J).then(function(){var box=b.querySelector('.stores'),rows=[].slice.call(box.querySelectorAll('.store')),min=null;"
+    "rows.forEach(function(r){var el=r.querySelector('[data-euro]');r._e=el?+el.getAttribute('data-euro'):Infinity;if(el)el.textContent=fmt(r._e);if(el&&(min===null||r._e<min))min=r._e});"
+    "rows.sort(function(a,c){return a._e-c._e});rows.forEach(function(r){box.appendChild(r)});"
+    "if(min!==null){var n=rows.filter(function(r){return r._e<Infinity}).length;if(n>1){var t=rows[0].querySelector('.pz');t.classList.add('best');t.insertAdjacentHTML('beforeend','<em>PLACEHOLDER_BEST</em>')}"
+    "var m=document.querySelector('[data-pzmin]');if(m)m.innerHTML='<small>" + "PLACEHOLDER_DA" + "</small> <b>'+fmt(min)+'</b>'}})})();</script>")
 
 
 NON_TRADURRE = ("Marca", "Modello", "Giocatore", "Linea")
@@ -381,14 +414,12 @@ def render(d, n, db, pair_set):
     foto_attr = f' data-asin="{e(asin)}" data-alt="{e(nome_completo)}"' if asin else ""
     primo_neg = next((x for x in p["negozi"] if isinstance(x, dict) and x.get("amazon")), None) or next((x for x in p["negozi"] if isinstance(x, dict)), None)
     if primo_neg:
-        bb_btn = re.search(r"<a [^>]*>.*?</a>", store(primo_neg), re.S).group(0)
-        bb_btn = re.sub(r">([^<]*?)(Amazon)</a>$", lambda m: f'><span class="bb-v">{m.group(1)}</span>{m.group(2)}</a>', bb_btn)
-        bb_conf = re.search(r'href="([^"]+)"', conf_btn).group(1)
-        prezzo_bb = (f'<span class="bb-pz" data-pzb="{e(asin)}"></span>' if asin else "")
         bb_js = ('<script>(function(){var b=document.getElementById("buybar"),d=document.getElementById("dove");if(!b||!d||!window.IntersectionObserver)return;'
                  'new IntersectionObserver(function(e){b.classList.toggle("off",e[0].isIntersecting)}).observe(d)})();</script>')
-        buybar = (f'<div class="buybar" id="buybar"><div class="bb-t"><b class="bb-n">{e(sh)}</b>{prezzo_bb}</div>{bb_btn}'
-                  f'<a class="bb-c" href="{bb_conf}">{L("Confronta", "Compare", "Comparar", "Comparer")}</a></div>' + bb_js)
+        bb_btn = f'<a class="btn lime" href="#dove">{L("Confronta prezzi", "Compare prices", "Comparar precios", "Comparer les prix")}</a>'
+        buybar = (f'<div class="buybar" id="buybar"><div class="bb-t"><b class="bb-n">{e(sh)}</b><span class="bb-pz" data-pzmin></span></div>{bb_btn}</div>'
+                  + bb_js + CONFRONTO_JS.replace("PLACEHOLDER_DA", L("da", "from", "desde", "dès"))
+                  .replace("PLACEHOLDER_BEST", L("il più basso", "lowest", "el más bajo", "le moins cher")))
     else:
         buybar = ""
     tatto_row = ""
@@ -420,10 +451,10 @@ def render(d, n, db, pair_set):
 {avviso}
 {blocco_val}
 
-<div class="card" id="dove">
-<h2>{L("Dove comprare la", "Where to buy the", "Dónde comprar la", "Où acheter la")} {e(sh)}</h2>
+<div class="card" id="dove" data-slug="{e(slug)}">
+<h2>{L("Confronta i prezzi della", "Compare prices for the", "Compara precios de la", "Comparer les prix de la")} {e(sh)}</h2>
 <div class="stores">
-{chr(10).join(store(s) for s in p["negozi"])}
+{chr(10).join([riga_prezzo(s) for s in p["negozi"]] + [riga_negozio(k, nn, u) for k, nn, u in NG.offerte(slug, S.lang())])}
 </div>
 <p class="note">{e(tr(p["nota_prezzi"]))} {nota_aff}</p>
 </div>
