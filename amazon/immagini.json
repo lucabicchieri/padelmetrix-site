@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-06T07:47Z",
+ "aggiornato": "2026-12-06T13:29Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -18,8 +18,8 @@
    "scheda": "adidas-arrow-hit-ctrl-2026",
    "prezzo": "175,00 €",
    "euro": 175.0,
-   "sconto": 7,
-   "prima": "189,00 €",
+   "sconto": 6,
+   "prima": "186,09 €",
    "tipo_prima": "WAS_PRICE"
   },
   "B0H2WTCHH6": {
@@ -54,9 +54,7 @@
    "w": 500,
    "h": 500,
    "titolo": "Adidas - Racchetta padel - Cross It Light - 2026 | Rotondo | 24K Carbonio | Bilanciato | Controllo | Torneo",
-   "scheda": "adidas-cross-it-light-2026",
-   "prezzo": "153,95 €",
-   "euro": 153.95
+   "scheda": "adidas-cross-it-light-2026"
   },
   "B0H2WG9RQT": {
    "img": "https://m.media-amazon.com/images/I/41rswDjsq8L._SL500_.jpg",
@@ -75,9 +73,7 @@
    "w": 500,
    "h": 500,
    "titolo": "Adidas – Racchetta padel – Cross It Team Light - 2026 | Rotondo | Fibra di vetro | Bilanciata al manico | Controllo | Avanzato",
-   "scheda": "adidas-cross-it-team-light-2026",
-   "prezzo": "94,95 €",
-   "euro": 94.95
+   "scheda": "adidas-cross-it-team-light-2026"
   },
   "B0HKW8VHXX": {
    "img": "https://m.media-amazon.com/images/I/41R2Je1eIsL._SL500_.jpg",
@@ -130,8 +126,8 @@
    "scheda": "adidas-metalbone-2026",
    "prezzo": "171,00 €",
    "euro": 171.0,
-   "sconto": 14,
-   "prima": "197,90 €",
+   "sconto": 13,
+   "prima": "197,00 €",
    "tipo_prima": "WAS_PRICE"
   },
   "B0DMCWSDW6": {
@@ -201,7 +197,7 @@
    "prezzo": "170,50 €",
    "euro": 170.5,
    "sconto": 15,
-   "prima": "199,50 €",
+   "prima": "199,49 €",
    "tipo_prima": "WAS_PRICE"
   },
   "B0H2WL5C39": {
@@ -222,11 +218,8 @@
    "h": 500,
    "titolo": "Adidas Metalbone Reserve Edt 2026 Padel Racket 360-375 gr | Diamante | 16K Carbonio | Bilanciata in testa | Potenza | Torneo",
    "scheda": "adidas-metalbone-reserve-edt-2026",
-   "prezzo": "199,50 €",
-   "euro": 199.5,
-   "sconto": 9,
-   "prima": "220,00 €",
-   "tipo_prima": "WAS_PRICE"
+   "prezzo": "272,90 €",
+   "euro": 272.9
   },
   "B0FZX4DT25": {
    "img": "https://m.media-amazon.com/images/I/416Gc+gtE9L._SL500_.jpg",
@@ -625,15 +618,17 @@
    "h": 500,
    "titolo": "Bullpadel Neuron 02 Edge",
    "scheda": "bullpadel-neuron-02-edge-2026",
-   "prezzo": "161,00 €",
-   "euro": 161.0
+   "prezzo": "188,00 €",
+   "euro": 188.0
   },
   "B0HG1L21LR": {
    "img": "https://m.media-amazon.com/images/I/41sLE4y88jL._SL500_.jpg",
    "w": 500,
    "h": 500,
    "titolo": "Bullpadel Padel Racket Nitro Control 2027 Pala de Padel",
-   "scheda": "bullpadel-nitro-control-2027"
+   "scheda": "bullpadel-nitro-control-2027",
+   "prezzo": "66,05 €",
+   "euro": 66.05
   },
   "B0HG1VYLB6": {
    "img": "https://m.media-amazon.com/images/I/415Ga5QRZyL._SL500_.jpg",
@@ -875,9 +870,7 @@
    "w": 275,
    "h": 500,
    "titolo": "DUNLOP 25 Galactica PRO | Ibrido | 16K Carbonio | Bilanciato | Potenza | Avanzato",
-   "scheda": "dunlop-galactica-pro-2025",
-   "prezzo": "125,55 €",
-   "euro": 125.55
+   "scheda": "dunlop-galactica-pro-2025"
   },
   "B0G2LM28R5": {
    "img": "https://m.media-amazon.com/images/I/415BTJgxHAL._SL500_.jpg",
@@ -974,8 +967,8 @@
    "scheda": "head-extreme-motion-2026",
    "prezzo": "157,00 €",
    "euro": 157.0,
-   "sconto": 6,
-   "prima": "166,50 €",
+   "sconto": 5,
+   "prima": "166,00 €",
    "tipo_prima": "WAS_PRICE"
   },
   "B0G59VPKS4": {
@@ -1320,8 +1313,8 @@
    "h": 500,
    "titolo": "Nox Racchetta Da Padel Pro Cup Soft By Agustin Tapia One Size",
    "scheda": "nox-pro-cup-soft-2027",
-   "prezzo": "205,43 €",
-   "euro": 205.43
+   "prezzo": "204,43 €",
+   "euro": 204.43
   },
   "B0F1V6HQGR": {
    "img": "https://m.media-amazon.com/images/I/41ukw5h+QaL._SL500_.jpg",
@@ -1346,7 +1339,7 @@
    "img": "https://m.media-amazon.com/images/I/415AkqWyYjL._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "NOX X-Aura 2026 Racchetta da Padel",
+   "titolo": "NOX Racchetta da paddle X-Aura 2026",
    "scheda": "nox-x-aura-2026",
    "prezzo": "93,30 €",
    "euro": 93.3
@@ -1852,8 +1845,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Triton Power+ 2027",
    "scheda": "starvie-triton-power-plus-2027",
-   "prezzo": "262,90 €",
-   "euro": 262.9
+   "prezzo": "268,90 €",
+   "euro": 268.9
   },
   "B0HJHDMMPF": {
    "img": "https://m.media-amazon.com/images/I/41rHdAlv9rL._SL500_.jpg",
@@ -2044,8 +2037,8 @@
    "h": 500,
    "titolo": "Pala Pickleball Joola Johns Hyperion Pro V 14 600580",
    "scheda": "pickleball/joola-hyperion-pro-v-14mm",
-   "prezzo": "294,49 €",
-   "euro": 294.49
+   "prezzo": "304,38 €",
+   "euro": 304.38
   },
   "B0GFXSQSWH": {
    "img": "https://m.media-amazon.com/images/I/3162-vf3AOL._SL500_.jpg",
@@ -2240,8 +2233,8 @@
    "h": 500,
    "titolo": "Selkirk Sport SLK ERA Power Pickleball Paddles | Allungata Ciano | Una racchetta da pickleball per giocatori aggressivi da intermedi ad avanzati, alimentata dalla tecnologia Raw Spin per il",
    "scheda": "pickleball/slk-era-power-elongated",
-   "prezzo": "202,01 €",
-   "euro": 202.01
+   "prezzo": "248,60 €",
+   "euro": 248.6
   },
   "B0GGCDY41K": {
    "img": "https://m.media-amazon.com/images/I/21Al6a4Y3jL._SL500_.jpg",
@@ -2249,8 +2242,8 @@
    "h": 500,
    "titolo": "Selkirk Sport SLK ERA Power Pickleball Paddles | Widebody Regal | Una racchetta da pickleball per giocatori aggressivi da intermedi ad avanzati, alimentata dalla tecnologia Raw Spin per il",
    "scheda": "pickleball/slk-era-power-widebody",
-   "prezzo": "202,33 €",
-   "euro": 202.33
+   "prezzo": "248,92 €",
+   "euro": 248.92
   },
   "B0CVR1THC4": {
    "img": "https://m.media-amazon.com/images/I/417-G2tqR6L._SL500_.jpg",
@@ -2327,9 +2320,7 @@
    "w": 500,
    "h": 500,
    "titolo": "HEAD Padel Pro S+, palline da torneo con maggiore durata",
-   "scheda": "regali",
-   "prezzo": "10,48 €",
-   "euro": 10.48
+   "scheda": "regali"
   },
   "B07F18MPQQ": {
    "img": "https://m.media-amazon.com/images/I/51lqyNJ59OL._SL500_.jpg",
@@ -2367,8 +2358,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "13,47 €",
-   "euro": 13.47
+   "prezzo": "13,64 €",
+   "euro": 13.64
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2376,8 +2367,8 @@
    "h": 500,
    "titolo": "HEAD Padel Radical Balls, Esclusiva Amazon, 3 x 3 Lattine di Palline (9 Palline)",
    "scheda": "regali",
-   "prezzo": "15,96 €",
-   "euro": 15.96
+   "prezzo": "15,98 €",
+   "euro": 15.98
   },
   "B0DKJSNYTS": {
    "img": "https://m.media-amazon.com/images/I/51q0aRjXEdL._SL500_.jpg",
@@ -2394,8 +2385,8 @@
    "h": 500,
    "titolo": "Wilson Padel X3 Box (24 tubi da 3 palle)",
    "scheda": "regali",
-   "prezzo": "91,63 €",
-   "euro": 91.63
+   "prezzo": "92,00 €",
+   "euro": 92.0
   },
   "B0C71M5GYN": {
    "img": "https://m.media-amazon.com/images/I/41wR4y0B-wL._SL500_.jpg",
@@ -2559,8 +2550,8 @@
    "scheda": "regali",
    "prezzo": "60,50 €",
    "euro": 60.5,
-   "sconto": 25,
-   "prima": "80,19 €",
+   "sconto": 24,
+   "prima": "79,99 €",
    "tipo_prima": "WAS_PRICE"
   },
   "B0BSNRVGWK": {
@@ -2735,9 +2726,9 @@
    "h": 500,
    "titolo": "HEAD Club Shorts, Uomo, Nero, L | facile da pulire | regolatore di umidità | asciugatura rapida | Girovita con elastico | Girovita con cordino",
    "scheda": "regali",
-   "prezzo": "28,99 €",
-   "euro": 28.99,
-   "sconto": 36,
+   "prezzo": "29,99 €",
+   "euro": 29.99,
+   "sconto": 33,
    "prima": "45,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -2796,9 +2787,9 @@
    "h": 500,
    "titolo": "HEAD Club Basic Skirts, Donna, Nero, M | regolatore di umidità | facile da pulire | asciugatura rapida | Colletto largo | Girovita con elastico",
    "scheda": "regali",
-   "prezzo": "30,88 €",
-   "euro": 30.88,
-   "sconto": 31,
+   "prezzo": "29,99 €",
+   "euro": 29.99,
+   "sconto": 33,
    "prima": "45,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -2856,8 +2847,8 @@
    "h": 500,
    "titolo": "FLOKY S-Mash 3D calze padel biomeccaniche. Calza tennis e padel, antiscivolo. Caviglia stabilizzata, protezione tendine d'Achille, supporto plantare per comfort e recupero. (Nero, M-L)",
    "scheda": "regali",
-   "prezzo": "28,04 €",
-   "euro": 28.04,
+   "prezzo": "28,01 €",
+   "euro": 28.01,
    "sconto": 6,
    "prima": "29,90 €",
    "tipo_prima": "WAS_PRICE"
@@ -2893,10 +2884,7 @@
    "titolo": "Coello Junior 2026",
    "scheda": "regali",
    "prezzo": "70,31 €",
-   "euro": 70.31,
-   "sconto": 12,
-   "prima": "80,21 €",
-   "tipo_prima": "WAS_PRICE"
+   "euro": 70.31
   },
   "B0G2LPNDGW": {
    "img": "https://m.media-amazon.com/images/I/41P4dhPRvTL._SL500_.jpg",
