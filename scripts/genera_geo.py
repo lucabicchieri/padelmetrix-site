@@ -97,7 +97,7 @@ def chi_siamo(db):
 <h2>Da dove vengono i dati</h2>
 <p>Ogni dato tecnico (peso, forma, bilanciamento, materiali, livello) viene dai siti dei produttori, dalle schede dei rivenditori specializzati o da test pubblicati. Ogni scheda elenca le sue fonti con il link. Quando due fonti non coincidono riportiamo quella della scheda prodotto; quando un dato non è pubblicato scriviamo "non dichiarato" invece di stimarlo.</p>
 <h2>Punteggi e recensioni</h2>
-<p>Dove esistono test indipendenti riportiamo i punteggi così come li ha pubblicati la fonte (per esempio Padelful o PadelZoom), sempre con il nome e il link. Non inventiamo voti. L'indice PadelMetrix, un punteggio unico calcolato con un metodo pubblico, è in preparazione: questa pagina ne descriverà la formula prima della pubblicazione.</p>
+<p>Dove esistono test indipendenti riportiamo i punteggi così come li ha pubblicati la fonte (per esempio Padelful o PadelZoom), sempre con il nome e il link. Non inventiamo voti. Il <a href="{P("punteggio")}">punteggio PadelMetrix</a> è calcolato con un metodo pubblico, descritto passo per passo nella sua pagina.</p>
 <h2>Indipendenza e guadagni</h2>
 <p>PadelMetrix non vende racchette e non riceve compensi dai marchi per le schede. Alcuni link verso i negozi sono link di affiliazione: se acquisti, il sito può ricevere una piccola commissione senza costi per te. Le commissioni non influenzano dati, confronti e consigli.</p>
 <h2>Ogni quanto aggiorniamo</h2>
@@ -113,7 +113,7 @@ def chi_siamo(db):
 <h2>Where the data comes from</h2>
 <p>Every technical value (weight, shape, balance, materials, level) comes from manufacturers' websites, specialist retailers' product pages or published tests. Each page lists its sources with a link. When two sources disagree we report the product page's value; when a value is not published we write "not stated" instead of estimating it.</p>
 <h2>Scores and reviews</h2>
-<p>Where independent tests exist we report the scores exactly as the source published them (for example Padelful or PadelZoom), always with its name and a link. We do not invent ratings. The PadelMetrix index, a single score calculated with a public method, is in preparation: this page will describe its formula before it is published.</p>
+<p>Where independent tests exist we report the scores exactly as the source published them (for example Padelful or PadelZoom), always with its name and a link. We do not invent ratings. The <a href="{P("punteggio")}">PadelMetrix score</a> is calculated with a public method, described step by step on its own page.</p>
 <h2>Independence and income</h2>
 <p>PadelMetrix does not sell rackets and receives no payment from brands for its pages. Some links to shops are affiliate links: if you buy, the site may receive a small commission at no cost to you. Commissions do not influence data, comparisons or advice.</p>
 <h2>How often we update</h2>
@@ -129,14 +129,14 @@ def chi_siamo(db):
 <h2>De dónde vienen los datos</h2>
 <p>Cada dato técnico (peso, forma, balance, materiales, nivel) procede de las webs de los fabricantes, de las fichas de tiendas especializadas o de pruebas publicadas. Cada ficha enumera sus fuentes con el enlace. Cuando dos fuentes no coinciden indicamos la de la ficha de producto; cuando un dato no está publicado escribimos "no declarado" en lugar de estimarlo.</p>
 <h2>Puntuaciones y reseñas</h2>
-<p>Donde existen pruebas independientes indicamos las puntuaciones tal como las publicó la fuente (por ejemplo Padelful o PadelZoom), siempre con su nombre y enlace. No inventamos notas. El índice PadelMetrix, una puntuación única calculada con un método público, está en preparación: esta página describirá su fórmula antes de la publicación.</p>
+<p>Donde existen pruebas independientes indicamos las puntuaciones tal como las publicó la fuente (por ejemplo Padelful o PadelZoom), siempre con su nombre y enlace. No inventamos notas. La <a href="{P("punteggio")}">puntuación PadelMetrix</a> se calcula con un método público, descrito paso a paso en su propia página.</p>
 <h2>Independencia e ingresos</h2>
 <p>PadelMetrix no vende palas y no recibe pagos de las marcas por las fichas. Algunos enlaces a tiendas son enlaces de afiliado: si compras, la web puede recibir una pequeña comisión sin coste para ti. Las comisiones no influyen en los datos, las comparativas ni los consejos.</p>
 <h2>Cada cuánto actualizamos</h2>
 <p>La base de datos se actualiza cuando salen nuevas colecciones y cuando cambian los precios o llegan nuevas reseñas. Cada página muestra la fecha de su última actualización. Los datos también están disponibles como <a href="{P("dati")}">dataset abierto</a>.</p>
 <h2>Citar PadelMetrix</h2>
 <p>Puedes reutilizar datos y estadísticas citando la fuente: {cit}.</p>
-</div>''', f'''{cr}\n<div class="intro"><h1>Qui sommes-nous et comment nous travaillons</h1>\n<p>PadelMetrix est une base de données indépendante de raquettes de padel : {s["n"]} fiches des collections 2026 et 2027 de {len(s["marche"])} marques, avec caractéristiques, sources citées et comparatifs. Elle est gérée par Luca Bicchieri.</p>{data_riga()}</div>\n<div class="prose">\n<h2>Qui est derrière</h2>\n<p>PadelMetrix est géré par Luca Bicchieri, joueur de padel amateur (actuellement avec une Bullpadel Neuron 02 2027). Il a créé le site parce que choisir une raquette obligeait à passer d'un magasin et d'un avis à l'autre, avec des données différentes : ici, les données sont alignées, avec leurs sources, dans le même format pour toutes les marques. Pour un signalement ou une correction, écrivez à <a href="mailto:info@padelmetrix.com">info@padelmetrix.com</a>.</p>\n<h2>D'où viennent les données</h2>\n<p>Chaque valeur technique (poids, forme, équilibre, matériaux, niveau) provient des sites des fabricants, des fiches produit de magasins spécialisés ou de tests publiés. Chaque fiche indique ses sources avec un lien. Quand deux sources divergent, nous indiquons la valeur de la fiche produit ; quand une valeur n'est pas publiée, nous écrivons « non communiqué » au lieu de l'estimer.</p>\n<h2>Notes et avis</h2>\n<p>Quand il existe des tests indépendants, nous reprenons les notes telles que la source les a publiées (par exemple Padelful ou PadelZoom), toujours avec son nom et un lien. Nous n'inventons pas de notes. L'indice PadelMetrix, une note unique calculée avec une méthode publique, est en préparation : cette page décrira sa formule avant sa publication.</p>\n<h2>Indépendance et revenus</h2>\n<p>PadelMetrix ne vend pas de raquettes et ne reçoit aucun paiement des marques pour ses fiches. Certains liens vers des boutiques sont des liens affiliés : si vous achetez, le site peut recevoir une petite commission sans frais pour vous. Les commissions n'influencent ni les données, ni les comparatifs, ni les conseils.</p>\n<h2>Fréquence des mises à jour</h2>\n<p>La base est mise à jour à la sortie des nouvelles collections et quand les prix changent ou que de nouveaux avis paraissent. Chaque fiche indique la date de sa dernière mise à jour. Les données sont aussi disponibles en <a href="{P("dati")}">jeu de données ouvert</a>.</p>\n<h2>Citer PadelMetrix</h2>\n<p>Vous pouvez réutiliser données et statistiques en citant la source : {cit}.</p>\n</div>''')
+</div>''', f'''{cr}\n<div class="intro"><h1>Qui sommes-nous et comment nous travaillons</h1>\n<p>PadelMetrix est une base de données indépendante de raquettes de padel : {s["n"]} fiches des collections 2026 et 2027 de {len(s["marche"])} marques, avec caractéristiques, sources citées et comparatifs. Elle est gérée par Luca Bicchieri.</p>{data_riga()}</div>\n<div class="prose">\n<h2>Qui est derrière</h2>\n<p>PadelMetrix est géré par Luca Bicchieri, joueur de padel amateur (actuellement avec une Bullpadel Neuron 02 2027). Il a créé le site parce que choisir une raquette obligeait à passer d'un magasin et d'un avis à l'autre, avec des données différentes : ici, les données sont alignées, avec leurs sources, dans le même format pour toutes les marques. Pour un signalement ou une correction, écrivez à <a href="mailto:info@padelmetrix.com">info@padelmetrix.com</a>.</p>\n<h2>D'où viennent les données</h2>\n<p>Chaque valeur technique (poids, forme, équilibre, matériaux, niveau) provient des sites des fabricants, des fiches produit de magasins spécialisés ou de tests publiés. Chaque fiche indique ses sources avec un lien. Quand deux sources divergent, nous indiquons la valeur de la fiche produit ; quand une valeur n'est pas publiée, nous écrivons « non communiqué » au lieu de l'estimer.</p>\n<h2>Notes et avis</h2>\n<p>Quand il existe des tests indépendants, nous reprenons les notes telles que la source les a publiées (par exemple Padelful ou PadelZoom), toujours avec son nom et un lien. Nous n'inventons pas de notes. La <a href="{P("punteggio")}">note PadelMetrix</a> est calculée avec une méthode publique, décrite étape par étape sur sa page.</p>\n<h2>Indépendance et revenus</h2>\n<p>PadelMetrix ne vend pas de raquettes et ne reçoit aucun paiement des marques pour ses fiches. Certains liens vers des boutiques sont des liens affiliés : si vous achetez, le site peut recevoir une petite commission sans frais pour vous. Les commissions n'influencent ni les données, ni les comparatifs, ni les conseils.</p>\n<h2>Fréquence des mises à jour</h2>\n<p>La base est mise à jour à la sortie des nouvelles collections et quand les prix changent ou que de nouveaux avis paraissent. Chaque fiche indique la date de sa dernière mise à jour. Les données sont aussi disponibles en <a href="{P("dati")}">jeu de données ouvert</a>.</p>\n<h2>Citer PadelMetrix</h2>\n<p>Vous pouvez réutiliser données et statistiques en citant la source : {cit}.</p>\n</div>''')
     about = {"@context": "https://schema.org", "@type": "AboutPage", "name": L("Chi siamo e metodo", "About and method", "Quiénes somos y método", "À propos et méthode"), "dateModified": OGGI,
              "publisher": S.editore(), "author": S.autore()}
     path, alt = P("chi-siamo"), ALT("chi-siamo")
@@ -146,6 +146,85 @@ def chi_siamo(db):
                           "Who runs PadelMetrix, where the padel racket data comes from, how we handle scores and reviews and how we earn money.",
                           "Quién lleva PadelMetrix, de dónde vienen los datos de las palas de pádel, cómo tratamos puntuaciones y reseñas y cómo ganamos dinero.", "Qui gère PadelMetrix, d\'où viennent les données des raquettes de padel, comment nous traitons notes et avis et comment nous gagnons de l\'argent."),
                         path, corpo, ld=[ld, about], alt=alt), alt)
+
+
+# ------------------------------------------------------------------ punteggio PadelMetrix: metodo e classifiche
+
+def metodo_punteggio(db):
+    import punteggio as PM
+    import analisi as A
+    m = PM.modello()
+    tutti = A.tutti()
+    per = {n["slug"]: n for n in db}
+    n_tot = len(tutti)
+    n_comb = sum(1 for x in tutti.values() if x["tipo"] == "combinato")
+    err = m["errore_medio"]
+    err_txt = ", ".join(f"{A.voce_min(i)} {S.numero(x)}" for i, x in enumerate(err))
+    err_med = S.numero(round(sum(err) / len(err), 1))
+    cr, ld = crumbs([H(), (L("Punteggio PadelMetrix", "PadelMetrix score", "Puntuación PadelMetrix", "Note PadelMetrix"), None)])
+
+    def tabella(forma):
+        righe = sorted(((s, x) for s, x in tutti.items() if x["forma"] == forma and x["tipo"] == "combinato" and s in per and str(x["anno"]) in ("2026", "2027")),
+                       key=lambda z: (-z[1]["indice"], z[0]))[:5]
+        if not righe:
+            return ""
+        body = "".join(
+            f'<tr><td><a href="{url_r(per[s])}">{e(per[s]["titolo"])}</a></td><td><b>{S.numero(x["indice"])}</b></td>'
+            f'<td>{" · ".join(S.numero(v) for v in x["voci"])}</td><td>{L("stimato", "estimated", "estimado", "estimé") if x["tipo"] == "stimato" else e(x["test"]["fonte"]) + L(" + dati", " + specs", " + datos", " + données")}</td></tr>'
+            for s, x in righe)
+        head = (f'<tr><th>{L("Racchetta", "Racket", "Pala", "Raquette")}</th><th>{L("Indice", "Index", "Índice", "Indice")}</th>'
+                f'<th>{" · ".join(A.voce(i) for i in range(5))}</th><th>{L("Base", "Basis", "Base", "Base")}</th></tr>')
+        tit = L(f"Le 5 racchette {A.forme_pl(forma)} con il punteggio più alto", f"The 5 highest-scoring {A.forme_pl(forma)}",
+                f"Las 5 palas {A.forme_pl(forma)} con la puntuación más alta", f"Les 5 {A.forme_pl(forma)} les mieux notées")
+        tit += L(" (con test indipendente)", " (with an independent test)", " (con prueba independiente)", " (avec test indépendant)")
+        return f'<h2>{tit}</h2><div class="tablebox"><table class="rev"><thead>{head}</thead><tbody>{body}</tbody></table></div>'
+
+    tabelle = "".join(tabella(f) for f in ("diamante", "goccia", "rotonda", "ibrida"))
+    pt = round(m["peso_test"] * 100)
+    corpo = f'''{cr}
+<div class="intro"><h1>{L("Punteggio PadelMetrix: come lo calcoliamo", "PadelMetrix score: how we calculate it", "Puntuación PadelMetrix: cómo la calculamos", "Note PadelMetrix : notre méthode de calcul")}</h1>
+<p>{L(f"Ogni scheda ha un punteggio su 10 in cinque voci: potenza, controllo, uscita di palla, maneggevolezza e sweet spot. Oggi è calcolato per {n_tot} racchette, {n_comb} delle quali hanno anche un test indipendente.",
+      f"Every racket page has a score out of 10 on five criteria: power, control, ball output, maneuverability and sweet spot. It is currently calculated for {n_tot} rackets, {n_comb} of which also have an independent test.",
+      f"Cada ficha tiene una puntuación sobre 10 en cinco criterios: potencia, control, salida de bola, manejabilidad y punto dulce. Hoy se calcula para {n_tot} palas, {n_comb} de las cuales tienen también una prueba independiente.",
+      f"Chaque fiche a une note sur 10 sur cinq critères : puissance, contrôle, sortie de balle, maniabilité et sweet spot. Elle est actuellement calculée pour {n_tot} raquettes, dont {n_comb} disposent aussi d'un test indépendant.")}</p>{data_riga()}</div>
+<div class="prose">
+<h2>{L("1. La stima dai dati tecnici", "1. The estimate from the specs", "1. La estimación por los datos técnicos", "1. L'estimation à partir des caractéristiques")}</h2>
+<p>{L(f"Per ogni voce usiamo un modello lineare (regressione ridge) che parte dai dati dichiarati della racchetta: forma, peso, bilanciamento, tatto della gomma, materiale della superficie (fibra di vetro, carbonio e grado K, finitura alluminizzata), livello e stile di gioco. Il modello è calibrato su {m['n_test']} test indipendenti pubblicati, come quelli di Padelful e PadelZoom: impara, per esempio, quanto una forma a diamante o un bilanciamento alto spostano la potenza e la maneggevolezza.",
+      f"For each criterion we use a linear model (ridge regression) based on the racket's declared specs: shape, weight, balance, core feel, face material (fiberglass, carbon and K grade, aluminised finish), level and playing style. The model is calibrated on {m['n_test']} published independent tests, such as Padelful's and PadelZoom's: it learns, for example, how much a diamond shape or a high balance shifts power and maneuverability.",
+      f"Para cada criterio usamos un modelo lineal (regresión ridge) que parte de los datos declarados de la pala: forma, peso, balance, tacto de la goma, material de la cara (fibra de vidrio, carbono y grado K, acabado aluminizado), nivel y estilo de juego. El modelo está calibrado con {m['n_test']} pruebas independientes publicadas, como las de Padelful y PadelZoom: aprende, por ejemplo, cuánto mueven la potencia y la manejabilidad una forma diamante o un balance alto.",
+      f"Pour chaque critère, nous utilisons un modèle linéaire (régression ridge) fondé sur les caractéristiques déclarées : forme, poids, équilibre, toucher de la gomme, matériau de la surface (fibre de verre, carbone et grade K, finition aluminisée), niveau et style de jeu. Le modèle est calibré sur {m['n_test']} tests indépendants publiés, comme ceux de Padelful et PadelZoom : il apprend par exemple combien une forme diamant ou un équilibre haut modifient la puissance et la maniabilité.")}</p>
+<h2>{L("2. Quanto è precisa", "2. How accurate it is", "2. Qué precisión tiene", "2. Sa précision")}</h2>
+<p>{L(f"Lo verifichiamo con una validazione incrociata a 10 blocchi: il modello stima racchette che non ha visto in calibrazione. L'errore medio è di circa {err_med} punti su 10 ({err_txt}). È una stima affidabile per capire il carattere di una racchetta, non un sostituto della prova in campo.",
+      f"We check it with 10-fold cross-validation: the model estimates rackets it did not see during calibration. The average error is about {err_med} points out of 10 ({err_txt}). It is a reliable guide to a racket's character, not a substitute for trying it on court.",
+      f"La comprobamos con una validación cruzada de 10 bloques: el modelo estima palas que no vio durante la calibración. El error medio es de unos {err_med} puntos sobre 10 ({err_txt}). Es una estimación fiable para entender el carácter de una pala, no un sustituto de probarla en pista.",
+      f"Nous la vérifions par validation croisée en 10 blocs : le modèle estime des raquettes qu'il n'a pas vues lors du calibrage. L'erreur moyenne est d'environ {err_med} point sur 10 ({err_txt}). C'est un repère fiable du caractère d'une raquette, pas un substitut à l'essai sur le court.")}</p>
+<h2>{L("3. Test indipendenti e stima insieme", "3. Independent tests and estimate together", "3. Pruebas independientes y estimación juntas", "3. Tests indépendants et estimation ensemble")}</h2>
+<p>{L(f"Quando esiste un test indipendente, il punteggio PadelMetrix pesa il test per il {pt}% e la stima per il {100 - pt}%: il test in campo conta di più, la stima corregge i valori fuori scala. Senza test, la scheda mostra la sola stima con l'etichetta «stimato». L'indice è la media delle cinque voci. I punteggi originali delle fonti restano sempre visibili, con il link, nella tabella delle recensioni.",
+      f"When an independent test exists, the PadelMetrix score weights the test at {pt}% and the estimate at {100 - pt}%: the on-court test counts more, the estimate smooths out-of-scale values. Without a test, the page shows the estimate alone, labelled “estimated”. The index is the average of the five criteria. The sources' original scores always remain visible, with a link, in the reviews table.",
+      f"Cuando existe una prueba independiente, la puntuación PadelMetrix pondera la prueba al {pt}% y la estimación al {100 - pt}%: la prueba en pista cuenta más, la estimación corrige los valores fuera de escala. Sin prueba, la ficha muestra solo la estimación con la etiqueta «estimado». El índice es la media de los cinco criterios. Las puntuaciones originales de las fuentes siguen visibles, con el enlace, en la tabla de reseñas.",
+      f"Quand un test indépendant existe, la note PadelMetrix pondère le test à {pt} % et l'estimation à {100 - pt} % : le test sur le court compte davantage, l'estimation corrige les valeurs hors norme. Sans test, la fiche affiche la seule estimation, avec la mention « estimé ». L'indice est la moyenne des cinq critères. Les notes d'origine des sources restent toujours visibles, avec un lien, dans le tableau des avis.")}</p>
+<h2>{L("4. Cosa il punteggio non dice", "4. What the score does not tell you", "4. Lo que la puntuación no dice", "4. Ce que la note ne dit pas")}</h2>
+<p>{L("Un indice alto non significa «racchetta migliore per tutti»: una diamante da attacco e una rotonda da controllo servono giocatori diversi. Per scegliere conviene guardare le singole voci, il livello consigliato e usare il <a href=\"" + P("selettore") + "\">test Trova la tua racchetta</a>. Esclusi per ora i modelli junior, che hanno troppi pochi test per una calibrazione seria.",
+      "A high index does not mean “the best racket for everyone”: an attacking diamond and a control round racket suit different players. To choose, look at the individual criteria and the recommended level, and try the <a href=\"" + P("selettore") + "\">Racket finder</a>. Junior models are excluded for now: there are too few tests to calibrate them properly.",
+      "Un índice alto no significa «la mejor pala para todos»: una diamante de ataque y una redonda de control sirven a jugadores distintos. Para elegir conviene mirar cada criterio y el nivel recomendado, y usar el <a href=\"" + P("selettore") + "\">test Encuentra tu pala</a>. Por ahora quedan excluidos los modelos junior, con muy pocas pruebas para calibrarlos bien.",
+      "Un indice élevé ne signifie pas « la meilleure raquette pour tous » : une diamant d'attaque et une ronde de contrôle conviennent à des joueurs différents. Pour choisir, regardez chaque critère et le niveau conseillé, et utilisez le <a href=\"" + P("selettore") + "\">test Trouve ta raquette</a>. Les modèles junior sont exclus pour l'instant : trop peu de tests pour bien les calibrer.")}</p>
+{tabelle}
+<h2>{L("Dati aperti", "Open data", "Datos abiertos", "Données ouvertes")}</h2>
+<p>{L(f"I coefficienti del modello sono pubblici e i dati delle racchette sono scaricabili dalla pagina <a href=\"{P('dati')}\">dati aperti</a>. Ultima calibrazione: {data_txt(m['aggiornato'])}.",
+      f"The model's coefficients are public and the racket data can be downloaded from the <a href=\"{P('dati')}\">open data</a> page. Last calibration: {data_txt(m['aggiornato'])}.",
+      f"Los coeficientes del modelo son públicos y los datos de las palas se pueden descargar en la página de <a href=\"{P('dati')}\">datos abiertos</a>. Última calibración: {data_txt(m['aggiornato'])}.",
+      f"Les coefficients du modèle sont publics et les données des raquettes sont téléchargeables sur la page <a href=\"{P('dati')}\">données ouvertes</a>. Dernier calibrage : {data_txt(m['aggiornato'])}.")}</p>
+</div>'''
+    titolo = L("Punteggio PadelMetrix: il metodo e le racchette da padel con il voto più alto",
+               "PadelMetrix score: the method and the highest-rated padel rackets",
+               "Puntuación PadelMetrix: el método y las palas de pádel mejor valoradas",
+               "Note PadelMetrix : la méthode et les raquettes de padel les mieux notées")
+    desc = L(f"Come calcoliamo il punteggio PadelMetrix delle racchette da padel: modello calibrato su {m['n_test']} test indipendenti, errore medio e classifiche per forma.",
+             f"How we calculate the PadelMetrix score for padel rackets: a model calibrated on {m['n_test']} independent tests, its average error and rankings by shape.",
+             f"Cómo calculamos la puntuación PadelMetrix de las palas de pádel: modelo calibrado con {m['n_test']} pruebas independientes, error medio y clasificaciones por forma.",
+             f"Comment nous calculons la note PadelMetrix des raquettes de padel : modèle calibré sur {m['n_test']} tests indépendants, erreur moyenne et classements par forme.")
+    path, alt = P("punteggio"), ALT("punteggio")
+    scrivi(path, pagina(titolo + " | PadelMetrix", desc, path, corpo, ld=[ld, meta_art(titolo, desc, path)], alt=alt), alt)
 
 
 # ------------------------------------------------------------------ report in numeri
@@ -597,6 +676,7 @@ def main():
     for l in LINGUE:
         set_lang(l)
         chi_siamo(db)
+        metodo_punteggio(db)
         stats = report(db)
         dataset(nr)
         glossario()

@@ -16,6 +16,7 @@ import sito as S  # noqa: E402
 from sito import (L, P, ALT, tr, e, carica, coppie, confronto_url, crumbs, pagina, SITO, FORMA, LIVN, STILEN,  # noqa: E402
                   loc, loc_html, numero, euro, data_txt, data_it_to_iso, LINGUE, set_lang)
 import traduci as T  # noqa: E402
+import analisi as A  # noqa: E402
 _AF = pathlib.Path(__file__).resolve().parent.parent / "data" / "articoli.json"
 ARTICOLI = json.loads(_AF.read_text(encoding="utf-8")) if _AF.exists() else []
 
@@ -80,11 +81,22 @@ def specs(items):
     return "\n".join(f"<div><dt>{e(tr(k))}</dt><dd>{e((tr(v) if k == "Giocatore" and str(v).endswith(" (ispirata)") else v) if k in NON_TRADURRE else tr(v))}</dd></div>" for k, v in items)
 
 
-def rev_rows(items):
+def generata(sintesi):
+    """True se la sintesi è quella automatica del lotto (testo della fonte ripetuto + 'recensioni ancora poche')."""
+    return sintesi.startswith(("Per Padelful ottiene", "Le recensioni indipendenti di questo modello sono ancora poche"))
+
+
+def rev_rows(items, d=None):
     out = []
+    det = A.dettaglio_test(d) if d else None
+    gen = d is not None and generata(d["pagina"]["sintesi"])
     for r in items:
+        sint = e(tr(r["sintesi"]))
+        dett = e(tr(r.get("voto_dettaglio", "")))
+        if gen and det and r["fonte"] in d["pagina"].get("valutazioni", {}).get("titolo", ""):
+            sint = L("Valori del test: ", "Test values: ", "Valores de la prueba: ", "Valeurs du test : ") + e(det) + "."
         out.append(
-            f'<tr><td><a href="{e(r["url"])}" rel="nofollow noopener" target="_blank">{e(r["fonte"])}</a></td><td>{e(tr(r["voto"]))}<br><small>{e(tr(r.get("voto_dettaglio", "")))}</small></td><td>{e(tr(r["sintesi"]))}</td></tr>'
+            f'<tr><td><a href="{e(r["url"])}" rel="nofollow noopener" target="_blank">{e(r["fonte"])}</a></td><td>{e(tr(r["voto"]))}<br><small>{dett}</small></td><td>{sint}</td></tr>'
         )
     return "\n".join(out)
 
@@ -170,13 +182,16 @@ def faq(d, n, db):
                      f"What is the difference between the {sh} and the {o['modello']} {o['anno']}?",
                      f"¿Qué diferencia hay entre la {sh} y la {o['modello']} {o['anno']}?", f"Quelle différence entre la {sh} et la {o['modello']} {o['anno']} ?"),
                    txt + L(" Confronto completo nella pagina dedicata.", " Full comparison on the dedicated page.", " Comparación completa en la página dedicada.", " Comparaison complète sur la page dédiée.")))
+    fq = A.faq(d["slug"], sh)
+    if fq:
+        qa.insert(min(2, len(qa)), fq)
     if n["prezzo"]:
         pr = euro(n["prezzo"])
         qa.append((L(f"Quanto costa la {sh}?", f"How much does the {sh} cost?", f"¿Cuánto cuesta la {sh}?", f"Combien coûte la {sh} ?"),
                    L(f"Il prezzo di listino indicativo è {pr}; nei negozi online si trova spesso scontata.",
                      f"The indicative list price is {pr}; online shops often sell it at a discount.",
                      f"El precio de lista orientativo es {pr}; en las tiendas online suele encontrarse rebajada.", f"Le prix public indicatif est de {pr} ; les boutiques en ligne la proposent souvent en promotion.")))
-    return qa[:5]
+    return qa[:6]
 
 
 def frase_liv(k):
@@ -279,14 +294,14 @@ def render(d, n, db, pair_set):
     arts = [a for a in ARTICOLI if d["slug"] in a["racchette"] and S.lang() in a["url"]]
     leggi = (f'<div class="card"><h3 style="font-size:17px">{L("Leggi anche", "Read next", "Lee también", "À lire aussi")}</h3><ul class="clean">'
              + "".join(f'<li><a href="{a["url"][S.lang()]}">{e(a["titolo"][S.lang()])}</a></li>' for a in arts) + "</ul></div>") if arts else ""
-    blocco_val = bars(p["valutazioni"]) if p.get("valutazioni") else tratti(p["tratti"])
+    blocco_val = A.card(slug, sh) or (bars(p["valutazioni"]) if p.get("valutazioni") else tratti(p["tratti"]))
     recensioni = ""
     if p.get("recensioni"):
         recensioni = f"""<div class="tablebox">
 <table class="rev">
 <thead><tr><th>{L("Fonte", "Source", "Fuente", "Source")}</th><th>{L("Valutazione", "Rating", "Valoración", "Note")}</th><th>{L("In sintesi", "In short", "En resumen", "En bref")}</th></tr></thead>
 <tbody>
-{rev_rows(p["recensioni"])}
+{rev_rows(p["recensioni"], d)}
 </tbody>
 </table>
 </div>"""
@@ -329,6 +344,10 @@ def render(d, n, db, pair_set):
     if n.get("tatto") and not any(str(k).lower() in ("tatto", "sensazione") for k, _ in p["specifiche"]):
         stima = L(" (stimato dalla gomma)", " (estimated from the core)", " (estimado por la goma)", " (estimé d'après la gomme)") if n.get("tatto_stima") else ""
         tatto_row = f'\n<div><dt>{L("Tatto", "Feel", "Tacto", "Toucher")}</dt><dd>{e(S.TATTI()[n["tatto"]] + stima)}</dd></div>'
+    sintesi_txt = tr(p["sintesi"])
+    if generata(p["sintesi"]):
+        sintesi_txt = A.testo(slug, sh) or sintesi_txt
+    contro = [x for x in p["contro"] if x != "Recensioni indipendenti ancora poche"] or p["contro"]
     corpo = f"""{cr_html}
 
 <div class="top">
@@ -371,11 +390,11 @@ def render(d, n, db, pair_set):
 <section class="block">
 <h2>{e(sh)}: {L("recensioni e opinioni", "reviews and opinions", "reseñas y opiniones", "tests et avis")}</h2>
 <div class="card">
-<p style="margin:0;font-size:16px">{e(tr(p["sintesi"]))}</p>
+<p style="margin:0;font-size:16px">{e(sintesi_txt)}</p>
 </div>
 <div class="two">
 <div class="card pros"><h3>{L("Punti di forza", "Strengths", "Puntos fuertes", "Points forts")}</h3><ul class="clean">{li(p["pro"])}</ul></div>
-<div class="card cons"><h3>{L("Limiti", "Limitations", "Limitaciones", "Limites")}</h3><ul class="clean">{li(p["contro"])}</ul></div>
+<div class="card cons"><h3>{L("Limiti", "Limitations", "Limitaciones", "Limites")}</h3><ul class="clean">{li(contro)}</ul></div>
 </div>
 <div class="two">
 <div class="card"><h3 style="font-size:17px">{L(f"La {e(sh)} è adatta se", f"The {e(sh)} is right for you if", f"La {e(sh)} es para ti si", f"La {e(sh)} est faite pour vous si")}</h3><ul class="clean">{li(p["adatta"])}</ul></div>

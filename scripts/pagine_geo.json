@@ -9,6 +9,15 @@
 }
 },
 {
+"path": "/it/punteggio-padelmetrix/",
+"alt": {
+"it": "/it/punteggio-padelmetrix/",
+"en": "/en/padelmetrix-score/",
+"es": "/es/puntuacion-padelmetrix/",
+"fr": "/fr/note-padelmetrix/"
+}
+},
+{
 "path": "/it/report/racchette-padel-2026-2027-in-numeri/",
 "alt": {
 "it": "/it/report/racchette-padel-2026-2027-in-numeri/",
@@ -726,6 +735,15 @@
 "en": "/en/about/",
 "es": "/es/quienes-somos/",
 "fr": "/fr/a-propos/"
+}
+},
+{
+"path": "/en/padelmetrix-score/",
+"alt": {
+"it": "/it/punteggio-padelmetrix/",
+"en": "/en/padelmetrix-score/",
+"es": "/es/puntuacion-padelmetrix/",
+"fr": "/fr/note-padelmetrix/"
 }
 },
 {
@@ -1449,6 +1467,15 @@
 }
 },
 {
+"path": "/es/puntuacion-padelmetrix/",
+"alt": {
+"it": "/it/punteggio-padelmetrix/",
+"en": "/en/padelmetrix-score/",
+"es": "/es/puntuacion-padelmetrix/",
+"fr": "/fr/note-padelmetrix/"
+}
+},
+{
 "path": "/es/informe/palas-padel-2026-2027-en-cifras/",
 "alt": {
 "it": "/it/report/racchette-padel-2026-2027-in-numeri/",
@@ -2166,6 +2193,15 @@
 "en": "/en/about/",
 "es": "/es/quienes-somos/",
 "fr": "/fr/a-propos/"
+}
+},
+{
+"path": "/fr/note-padelmetrix/",
+"alt": {
+"it": "/it/punteggio-padelmetrix/",
+"en": "/en/padelmetrix-score/",
+"es": "/es/puntuacion-padelmetrix/",
+"fr": "/fr/note-padelmetrix/"
 }
 },
 {

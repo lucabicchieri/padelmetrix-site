@@ -119,6 +119,7 @@ SEZ = {
     "bambini": ("bambini", "kids", "ninos", "enfants"),
     "abbigliamento": ("abbigliamento", "clothing", "ropa", "vetements"),
     "chi-siamo": ("chi-siamo", "about", "quienes-somos", "a-propos"),
+    "punteggio": ("punteggio-padelmetrix", "padelmetrix-score", "puntuacion-padelmetrix", "note-padelmetrix"),
     "contatti": ("contatti", "contact", "contacto", "contact"),
     "report": ("report", "report", "informe", "rapport"),
     "dati": ("dati", "data", "datos", "donnees"),
