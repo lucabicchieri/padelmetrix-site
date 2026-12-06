@@ -90,15 +90,6 @@
 }
 },
 {
-"path": "/it/racchette/adidas-arrow-hit-light-2026/",
-"alt": {
-"it": "/it/racchette/adidas-arrow-hit-light-2026/",
-"en": "/en/rackets/adidas-arrow-hit-light-2026/",
-"es": "/es/palas/adidas-arrow-hit-light-2026/",
-"fr": "/fr/raquettes/adidas-arrow-hit-light-2026/"
-}
-},
-{
 "path": "/it/racchette/adidas-arrow-hit-light-2027/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-light-2027/",
@@ -396,15 +387,6 @@
 }
 },
 {
-"path": "/it/racchette/adidas-metalbone-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-2026/",
-"en": "/en/rackets/adidas-metalbone-2026/",
-"es": "/es/palas/adidas-metalbone-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-2026/"
-}
-},
-{
 "path": "/it/racchette/adidas-metalbone-2027/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-2027/",
@@ -501,15 +483,6 @@
 "en": "/en/rackets/adidas-metalbone-ctrl-3-4-2025/",
 "es": "/es/palas/adidas-metalbone-ctrl-3-4-2025/",
 "fr": "/fr/raquettes/adidas-metalbone-ctrl-3-4-2025/"
-}
-},
-{
-"path": "/it/racchette/adidas-metalbone-hrd-plus-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-hrd-plus-2026/",
-"en": "/en/rackets/adidas-metalbone-hrd-plus-2026/",
-"es": "/es/palas/adidas-metalbone-hrd-plus-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2026/"
 }
 },
 {
@@ -774,15 +747,6 @@
 }
 },
 {
-"path": "/it/racchette/alkemia-ignis-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-ignis-2025/",
-"en": "/en/rackets/alkemia-ignis-2025/",
-"es": "/es/palas/alkemia-ignis-2025/",
-"fr": "/fr/raquettes/alkemia-ignis-2025/"
-}
-},
-{
 "path": "/it/racchette/alkemia-ignis-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-ignis-2026/",
@@ -792,30 +756,12 @@
 }
 },
 {
-"path": "/it/racchette/alkemia-tenebris-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-tenebris-2025/",
-"en": "/en/rackets/alkemia-tenebris-2025/",
-"es": "/es/palas/alkemia-tenebris-2025/",
-"fr": "/fr/raquettes/alkemia-tenebris-2025/"
-}
-},
-{
 "path": "/it/racchette/alkemia-tenebris-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-tenebris-2026/",
 "en": "/en/rackets/alkemia-tenebris-2026/",
 "es": "/es/palas/alkemia-tenebris-2026/",
 "fr": "/fr/raquettes/alkemia-tenebris-2026/"
-}
-},
-{
-"path": "/it/racchette/alkemia-terra-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-terra-2025/",
-"en": "/en/rackets/alkemia-terra-2025/",
-"es": "/es/palas/alkemia-terra-2025/",
-"fr": "/fr/raquettes/alkemia-terra-2025/"
 }
 },
 {
@@ -834,15 +780,6 @@
 "en": "/en/rackets/alkemia-thunder-2025/",
 "es": "/es/palas/alkemia-thunder-2025/",
 "fr": "/fr/raquettes/alkemia-thunder-2025/"
-}
-},
-{
-"path": "/it/racchette/alkemia-vento-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-vento-2025/",
-"en": "/en/rackets/alkemia-vento-2025/",
-"es": "/es/palas/alkemia-vento-2025/",
-"fr": "/fr/raquettes/alkemia-vento-2025/"
 }
 },
 {
@@ -978,15 +915,6 @@
 "en": "/en/rackets/babolat-counter-x-crest-2026/",
 "es": "/es/palas/babolat-counter-x-crest-2026/",
 "fr": "/fr/raquettes/babolat-counter-x-crest-2026/"
-}
-},
-{
-"path": "/it/racchette/babolat-lamborghini-bl-002-2025/",
-"alt": {
-"it": "/it/racchette/babolat-lamborghini-bl-002-2025/",
-"en": "/en/rackets/babolat-lamborghini-bl-002-2025/",
-"es": "/es/palas/babolat-lamborghini-bl-002-2025/",
-"fr": "/fr/raquettes/babolat-lamborghini-bl-002-2025/"
 }
 },
 {
@@ -1170,15 +1098,6 @@
 }
 },
 {
-"path": "/it/racchette/black-crown-hurricane-comfort-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-comfort-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-comfort-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-comfort-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-comfort-4-0-2026/"
-}
-},
-{
 "path": "/it/racchette/black-crown-hurricane-comfort-4-0-2027/",
 "alt": {
 "it": "/it/racchette/black-crown-hurricane-comfort-4-0-2027/",
@@ -1194,15 +1113,6 @@
 "en": "/en/rackets/black-crown-hurricane-pro-3-0-2025/",
 "es": "/es/palas/black-crown-hurricane-pro-3-0-2025/",
 "fr": "/fr/raquettes/black-crown-hurricane-pro-3-0-2025/"
-}
-},
-{
-"path": "/it/racchette/black-crown-hurricane-pro-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-pro-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-pro-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-pro-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-pro-4-0-2026/"
 }
 },
 {
@@ -1413,15 +1323,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-flow-legend-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-flow-legend-2026/",
-"en": "/en/rackets/bullpadel-flow-legend-2026/",
-"es": "/es/palas/bullpadel-flow-legend-2026/",
-"fr": "/fr/raquettes/bullpadel-flow-legend-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-flow-legend-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-flow-legend-2027/",
@@ -1458,15 +1359,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-hack-04-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-2025/",
-"en": "/en/rackets/bullpadel-hack-04-2025/",
-"es": "/es/palas/bullpadel-hack-04-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-2025/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-hack-04-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-04-2026/",
@@ -1482,15 +1374,6 @@
 "en": "/en/rackets/bullpadel-hack-04-comfort-2026/",
 "es": "/es/palas/bullpadel-hack-04-comfort-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-04-comfort-2026/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-hack-04-hybrid-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-hybrid-2025/",
-"en": "/en/rackets/bullpadel-hack-04-hybrid-2025/",
-"es": "/es/palas/bullpadel-hack-04-hybrid-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-hybrid-2025/"
 }
 },
 {
@@ -1557,39 +1440,12 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-hack-junior-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-junior-2025/",
-"en": "/en/rackets/bullpadel-hack-junior-2025/",
-"es": "/es/palas/bullpadel-hack-junior-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-junior-2025/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-hack-junior-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-junior-2026/",
 "en": "/en/rackets/bullpadel-hack-junior-2026/",
 "es": "/es/palas/bullpadel-hack-junior-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-junior-2026/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-icon-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2025/",
-"en": "/en/rackets/bullpadel-icon-2025/",
-"es": "/es/palas/bullpadel-icon-2025/",
-"fr": "/fr/raquettes/bullpadel-icon-2025/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-icon-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2026/",
-"en": "/en/rackets/bullpadel-icon-2026/",
-"es": "/es/palas/bullpadel-icon-2026/",
-"fr": "/fr/raquettes/bullpadel-icon-2026/"
 }
 },
 {
@@ -1620,15 +1476,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-indiga-boy-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-boy-2026/",
-"en": "/en/rackets/bullpadel-indiga-boy-2026/",
-"es": "/es/palas/bullpadel-indiga-boy-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-boy-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-indiga-boy-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-boy-2027/",
@@ -1647,30 +1494,12 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-indiga-ctr-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-ctr-2025/",
-"en": "/en/rackets/bullpadel-indiga-ctr-2025/",
-"es": "/es/palas/bullpadel-indiga-ctr-2025/",
-"fr": "/fr/raquettes/bullpadel-indiga-ctr-2025/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-indiga-ctr-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-ctr-2026/",
 "en": "/en/rackets/bullpadel-indiga-ctr-2026/",
 "es": "/es/palas/bullpadel-indiga-ctr-2026/",
 "fr": "/fr/raquettes/bullpadel-indiga-ctr-2026/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-indiga-girl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-girl-2026/",
-"en": "/en/rackets/bullpadel-indiga-girl-2026/",
-"es": "/es/palas/bullpadel-indiga-girl-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-girl-2026/"
 }
 },
 {
@@ -1719,15 +1548,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-ionic-control-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-control-2025/",
-"en": "/en/rackets/bullpadel-ionic-control-2025/",
-"es": "/es/palas/bullpadel-ionic-control-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-control-2025/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-ionic-control-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-control-2026/",
@@ -1737,30 +1557,12 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-ionic-light-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-light-2025/",
-"en": "/en/rackets/bullpadel-ionic-light-2025/",
-"es": "/es/palas/bullpadel-ionic-light-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-light-2025/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-ionic-light-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-light-2026/",
 "en": "/en/rackets/bullpadel-ionic-light-2026/",
 "es": "/es/palas/bullpadel-ionic-light-2026/",
 "fr": "/fr/raquettes/bullpadel-ionic-light-2026/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-ionic-power-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-power-2025/",
-"en": "/en/rackets/bullpadel-ionic-power-2025/",
-"es": "/es/palas/bullpadel-ionic-power-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-power-2025/"
 }
 },
 {
@@ -1782,15 +1584,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-neuron-02-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-2026/",
-"es": "/es/palas/bullpadel-neuron-02-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-neuron-02-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-neuron-02-2027/",
@@ -1806,15 +1599,6 @@
 "en": "/en/rackets/bullpadel-neuron-02-cloud-2026/",
 "es": "/es/palas/bullpadel-neuron-02-cloud-2026/",
 "fr": "/fr/raquettes/bullpadel-neuron-02-cloud-2026/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-neuron-02-edge-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-edge-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-edge-2026/",
-"es": "/es/palas/bullpadel-neuron-02-edge-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-edge-2026/"
 }
 },
 {
@@ -1872,15 +1656,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-pearl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-pearl-2026/",
-"en": "/en/rackets/bullpadel-pearl-2026/",
-"es": "/es/palas/bullpadel-pearl-2026/",
-"fr": "/fr/raquettes/bullpadel-pearl-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-pearl-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-pearl-2027/",
@@ -1935,15 +1710,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-vertex-05-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-2026/",
-"es": "/es/palas/bullpadel-vertex-05-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-vertex-05-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-2027/",
@@ -1962,15 +1728,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-vertex-05-geo-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-geo-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-geo-2026/",
-"es": "/es/palas/bullpadel-vertex-05-geo-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-geo-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-vertex-05-geo-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-geo-2027/",
@@ -1980,30 +1737,12 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-vertex-05-hybrid-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-hybrid-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-hybrid-2026/",
-"es": "/es/palas/bullpadel-vertex-05-hybrid-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-vertex-05-hybrid-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-hybrid-2027/",
 "en": "/en/rackets/bullpadel-vertex-05-hybrid-2027/",
 "es": "/es/palas/bullpadel-vertex-05-hybrid-2027/",
 "fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2027/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-vertex-05-w-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-w-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-w-2026/",
-"es": "/es/palas/bullpadel-vertex-05-w-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-w-2026/"
 }
 },
 {
@@ -2061,15 +1800,6 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-wonder-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-wonder-2026/",
-"en": "/en/rackets/bullpadel-wonder-2026/",
-"es": "/es/palas/bullpadel-wonder-2026/",
-"fr": "/fr/raquettes/bullpadel-wonder-2026/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-wonder-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-wonder-2027/",
@@ -2097,30 +1827,12 @@
 }
 },
 {
-"path": "/it/racchette/bullpadel-xplo-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-2025/",
-"en": "/en/rackets/bullpadel-xplo-2025/",
-"es": "/es/palas/bullpadel-xplo-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-2025/"
-}
-},
-{
 "path": "/it/racchette/bullpadel-xplo-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-xplo-2026/",
 "en": "/en/rackets/bullpadel-xplo-2026/",
 "es": "/es/palas/bullpadel-xplo-2026/",
 "fr": "/fr/raquettes/bullpadel-xplo-2026/"
-}
-},
-{
-"path": "/it/racchette/bullpadel-xplo-comfort-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-comfort-2025/",
-"en": "/en/rackets/bullpadel-xplo-comfort-2025/",
-"es": "/es/palas/bullpadel-xplo-comfort-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-comfort-2025/"
 }
 },
 {
@@ -2889,30 +2601,12 @@
 }
 },
 {
-"path": "/it/racchette/head-bolt-2025/",
-"alt": {
-"it": "/it/racchette/head-bolt-2025/",
-"en": "/en/rackets/head-bolt-2025/",
-"es": "/es/palas/head-bolt-2025/",
-"fr": "/fr/raquettes/head-bolt-2025/"
-}
-},
-{
 "path": "/it/racchette/head-bolt-2026/",
 "alt": {
 "it": "/it/racchette/head-bolt-2026/",
 "en": "/en/rackets/head-bolt-2026/",
 "es": "/es/palas/head-bolt-2026/",
 "fr": "/fr/raquettes/head-bolt-2026/"
-}
-},
-{
-"path": "/it/racchette/head-coello-junior-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-junior-2025/",
-"en": "/en/rackets/head-coello-junior-2025/",
-"es": "/es/palas/head-coello-junior-2025/",
-"fr": "/fr/raquettes/head-coello-junior-2025/"
 }
 },
 {
@@ -2925,30 +2619,12 @@
 }
 },
 {
-"path": "/it/racchette/head-coello-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-motion-2025/",
-"en": "/en/rackets/head-coello-motion-2025/",
-"es": "/es/palas/head-coello-motion-2025/",
-"fr": "/fr/raquettes/head-coello-motion-2025/"
-}
-},
-{
 "path": "/it/racchette/head-coello-motion-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-motion-2026/",
 "en": "/en/rackets/head-coello-motion-2026/",
 "es": "/es/palas/head-coello-motion-2026/",
 "fr": "/fr/raquettes/head-coello-motion-2026/"
-}
-},
-{
-"path": "/it/racchette/head-coello-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-pro-2025/",
-"en": "/en/rackets/head-coello-pro-2025/",
-"es": "/es/palas/head-coello-pro-2025/",
-"fr": "/fr/raquettes/head-coello-pro-2025/"
 }
 },
 {
@@ -2961,30 +2637,12 @@
 }
 },
 {
-"path": "/it/racchette/head-coello-team-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-team-2025/",
-"en": "/en/rackets/head-coello-team-2025/",
-"es": "/es/palas/head-coello-team-2025/",
-"fr": "/fr/raquettes/head-coello-team-2025/"
-}
-},
-{
 "path": "/it/racchette/head-coello-team-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-team-2026/",
 "en": "/en/rackets/head-coello-team-2026/",
 "es": "/es/palas/head-coello-team-2026/",
 "fr": "/fr/raquettes/head-coello-team-2026/"
-}
-},
-{
-"path": "/it/racchette/head-coello-vibe-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-vibe-2025/",
-"en": "/en/rackets/head-coello-vibe-2025/",
-"es": "/es/palas/head-coello-vibe-2025/",
-"fr": "/fr/raquettes/head-coello-vibe-2025/"
 }
 },
 {
@@ -3024,15 +2682,6 @@
 }
 },
 {
-"path": "/it/racchette/head-extreme-motion-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-motion-2026/",
-"en": "/en/rackets/head-extreme-motion-2026/",
-"es": "/es/palas/head-extreme-motion-2026/",
-"fr": "/fr/raquettes/head-extreme-motion-2026/"
-}
-},
-{
 "path": "/it/racchette/head-extreme-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-extreme-motion-2027/",
@@ -3057,15 +2706,6 @@
 "en": "/en/rackets/head-extreme-one-x-2026/",
 "es": "/es/palas/head-extreme-one-x-2026/",
 "fr": "/fr/raquettes/head-extreme-one-x-2026/"
-}
-},
-{
-"path": "/it/racchette/head-extreme-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-pro-2026/",
-"en": "/en/rackets/head-extreme-pro-2026/",
-"es": "/es/palas/head-extreme-pro-2026/",
-"fr": "/fr/raquettes/head-extreme-pro-2026/"
 }
 },
 {
@@ -3111,15 +2751,6 @@
 "en": "/en/rackets/head-gravity-motion-2027/",
 "es": "/es/palas/head-gravity-motion-2027/",
 "fr": "/fr/raquettes/head-gravity-motion-2027/"
-}
-},
-{
-"path": "/it/racchette/head-gravity-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-gravity-pro-2026/",
-"en": "/en/rackets/head-gravity-pro-2026/",
-"es": "/es/palas/head-gravity-pro-2026/",
-"fr": "/fr/raquettes/head-gravity-pro-2026/"
 }
 },
 {
@@ -3231,15 +2862,6 @@
 }
 },
 {
-"path": "/it/racchette/head-speed-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-motion-2025/",
-"en": "/en/rackets/head-speed-motion-2025/",
-"es": "/es/palas/head-speed-motion-2025/",
-"fr": "/fr/raquettes/head-speed-motion-2025/"
-}
-},
-{
 "path": "/it/racchette/head-speed-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-motion-2027/",
@@ -3267,15 +2889,6 @@
 }
 },
 {
-"path": "/it/racchette/head-speed-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-2025/",
-"en": "/en/rackets/head-speed-pro-2025/",
-"es": "/es/palas/head-speed-pro-2025/",
-"fr": "/fr/raquettes/head-speed-pro-2025/"
-}
-},
-{
 "path": "/it/racchette/head-speed-pro-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-2027/",
@@ -3285,39 +2898,12 @@
 }
 },
 {
-"path": "/it/racchette/head-speed-pro-x-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-x-2025/",
-"en": "/en/rackets/head-speed-pro-x-2025/",
-"es": "/es/palas/head-speed-pro-x-2025/",
-"fr": "/fr/raquettes/head-speed-pro-x-2025/"
-}
-},
-{
 "path": "/it/racchette/head-speed-pro-x-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-x-2027/",
 "en": "/en/rackets/head-speed-pro-x-2027/",
 "es": "/es/palas/head-speed-pro-x-2027/",
 "fr": "/fr/raquettes/head-speed-pro-x-2027/"
-}
-},
-{
-"path": "/it/racchette/head-speed-team-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2025/",
-"en": "/en/rackets/head-speed-team-2025/",
-"es": "/es/palas/head-speed-team-2025/",
-"fr": "/fr/raquettes/head-speed-team-2025/"
-}
-},
-{
-"path": "/it/racchette/head-speed-team-2026/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2026/",
-"en": "/en/rackets/head-speed-team-2026/",
-"es": "/es/palas/head-speed-team-2026/",
-"fr": "/fr/raquettes/head-speed-team-2026/"
 }
 },
 {
@@ -3390,15 +2976,6 @@
 "en": "/en/rackets/joma-blast-pro-sft-2026/",
 "es": "/es/palas/joma-blast-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-blast-pro-sft-2026/"
-}
-},
-{
-"path": "/it/racchette/joma-blast-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-blast-pro-soft-2026/",
-"en": "/en/rackets/joma-blast-pro-soft-2026/",
-"es": "/es/palas/joma-blast-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-blast-pro-soft-2026/"
 }
 },
 {
@@ -3519,15 +3096,6 @@
 }
 },
 {
-"path": "/it/racchette/joma-slam-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-slam-pro-iconic-2026/",
-"en": "/en/rackets/joma-slam-pro-iconic-2026/",
-"es": "/es/palas/joma-slam-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-slam-pro-iconic-2026/"
-}
-},
-{
 "path": "/it/racchette/joma-slam-pro-iconic-2027/",
 "alt": {
 "it": "/it/racchette/joma-slam-pro-iconic-2027/",
@@ -3561,15 +3129,6 @@
 "en": "/en/rackets/joma-tournament-flex-2025/",
 "es": "/es/palas/joma-tournament-flex-2025/",
 "fr": "/fr/raquettes/joma-tournament-flex-2025/"
-}
-},
-{
-"path": "/it/racchette/joma-tournament-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-tournament-pro-iconic-2026/",
-"en": "/en/rackets/joma-tournament-pro-iconic-2026/",
-"es": "/es/palas/joma-tournament-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-tournament-pro-iconic-2026/"
 }
 },
 {
@@ -3624,15 +3183,6 @@
 "en": "/en/rackets/joma-valkiria-pro-sft-2026/",
 "es": "/es/palas/joma-valkiria-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-valkiria-pro-sft-2026/"
-}
-},
-{
-"path": "/it/racchette/joma-valkiria-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-valkiria-pro-soft-2026/",
-"en": "/en/rackets/joma-valkiria-pro-soft-2026/",
-"es": "/es/palas/joma-valkiria-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-valkiria-pro-soft-2026/"
 }
 },
 {
@@ -4122,15 +3672,6 @@
 }
 },
 {
-"path": "/it/racchette/nox-at10-genius-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-18k-alum-2025/"
-}
-},
-{
 "path": "/it/racchette/nox-at10-genius-18k-alum-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-genius-18k-alum-2026/",
@@ -4155,15 +3696,6 @@
 "en": "/en/rackets/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "es": "/es/palas/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "fr": "/fr/raquettes/nox-at10-genius-attack-12k-alum-xtrem-2026/"
-}
-},
-{
-"path": "/it/racchette/nox-at10-genius-attack-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-attack-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-attack-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-attack-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-attack-18k-alum-2025/"
 }
 },
 {
@@ -4239,15 +3771,6 @@
 }
 },
 {
-"path": "/it/racchette/nox-at10-pro-cup-hard-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-pro-cup-hard-2025/",
-"en": "/en/rackets/nox-at10-pro-cup-hard-2025/",
-"es": "/es/palas/nox-at10-pro-cup-hard-2025/",
-"fr": "/fr/raquettes/nox-at10-pro-cup-hard-2025/"
-}
-},
-{
 "path": "/it/racchette/nox-at10-pro-cup-hard-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-pro-cup-hard-2026/",
@@ -4302,15 +3825,6 @@
 }
 },
 {
-"path": "/it/racchette/nox-equation-hard-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-hard-advanced-2026/",
-"en": "/en/rackets/nox-equation-hard-advanced-2026/",
-"es": "/es/palas/nox-equation-hard-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-hard-advanced-2026/"
-}
-},
-{
 "path": "/it/racchette/nox-equation-hard-advanced-2027/",
 "alt": {
 "it": "/it/racchette/nox-equation-hard-advanced-2027/",
@@ -4326,15 +3840,6 @@
 "en": "/en/rackets/nox-equation-light-woman-2025/",
 "es": "/es/palas/nox-equation-light-woman-2025/",
 "fr": "/fr/raquettes/nox-equation-light-woman-2025/"
-}
-},
-{
-"path": "/it/racchette/nox-equation-soft-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-soft-advanced-2026/",
-"en": "/en/rackets/nox-equation-soft-advanced-2026/",
-"es": "/es/palas/nox-equation-soft-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-soft-advanced-2026/"
 }
 },
 {
@@ -4608,15 +4113,6 @@
 }
 },
 {
-"path": "/it/racchette/nox-ventus-hybrid-12k-lite-2026/",
-"alt": {
-"it": "/it/racchette/nox-ventus-hybrid-12k-lite-2026/",
-"en": "/en/rackets/nox-ventus-hybrid-12k-lite-2026/",
-"es": "/es/palas/nox-ventus-hybrid-12k-lite-2026/",
-"fr": "/fr/raquettes/nox-ventus-hybrid-12k-lite-2026/"
-}
-},
-{
 "path": "/it/racchette/nox-ventus-hybrid-12k-lite-2027/",
 "alt": {
 "it": "/it/racchette/nox-ventus-hybrid-12k-lite-2027/",
@@ -4680,30 +4176,12 @@
 }
 },
 {
-"path": "/it/racchette/nox-x-one-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-2025/",
-"en": "/en/rackets/nox-x-one-2025/",
-"es": "/es/palas/nox-x-one-2025/",
-"fr": "/fr/raquettes/nox-x-one-2025/"
-}
-},
-{
 "path": "/it/racchette/nox-x-one-2026/",
 "alt": {
 "it": "/it/racchette/nox-x-one-2026/",
 "en": "/en/rackets/nox-x-one-2026/",
 "es": "/es/palas/nox-x-one-2026/",
 "fr": "/fr/raquettes/nox-x-one-2026/"
-}
-},
-{
-"path": "/it/racchette/nox-x-one-silhouette-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-silhouette-2025/",
-"en": "/en/rackets/nox-x-one-silhouette-2025/",
-"es": "/es/palas/nox-x-one-silhouette-2025/",
-"fr": "/fr/raquettes/nox-x-one-silhouette-2025/"
 }
 },
 {
@@ -4905,15 +4383,6 @@
 }
 },
 {
-"path": "/it/racchette/oxdog-ultimate-court-2025/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-court-2025/",
-"en": "/en/rackets/oxdog-ultimate-court-2025/",
-"es": "/es/palas/oxdog-ultimate-court-2025/",
-"fr": "/fr/raquettes/oxdog-ultimate-court-2025/"
-}
-},
-{
 "path": "/it/racchette/oxdog-ultimate-court-2026/",
 "alt": {
 "it": "/it/racchette/oxdog-ultimate-court-2026/",
@@ -4947,15 +4416,6 @@
 "en": "/en/rackets/oxdog-ultimate-pro-2026/",
 "es": "/es/palas/oxdog-ultimate-pro-2026/",
 "fr": "/fr/raquettes/oxdog-ultimate-pro-2026/"
-}
-},
-{
-"path": "/it/racchette/oxdog-ultimate-pro-light-2026/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-pro-light-2026/",
-"en": "/en/rackets/oxdog-ultimate-pro-light-2026/",
-"es": "/es/palas/oxdog-ultimate-pro-light-2026/",
-"fr": "/fr/raquettes/oxdog-ultimate-pro-light-2026/"
 }
 },
 {
@@ -5382,15 +4842,6 @@
 }
 },
 {
-"path": "/it/racchette/royal-padel-fury-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-fury-2025/",
-"en": "/en/rackets/royal-padel-fury-2025/",
-"es": "/es/palas/royal-padel-fury-2025/",
-"fr": "/fr/raquettes/royal-padel-fury-2025/"
-}
-},
-{
 "path": "/it/racchette/royal-padel-fury-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-fury-2026/",
@@ -5445,30 +4896,12 @@
 }
 },
 {
-"path": "/it/racchette/royal-padel-r-ace-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-2025/",
-"en": "/en/rackets/royal-padel-r-ace-2025/",
-"es": "/es/palas/royal-padel-r-ace-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-2025/"
-}
-},
-{
 "path": "/it/racchette/royal-padel-r-ace-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-r-ace-2026/",
 "en": "/en/rackets/royal-padel-r-ace-2026/",
 "es": "/es/palas/royal-padel-r-ace-2026/",
 "fr": "/fr/raquettes/royal-padel-r-ace-2026/"
-}
-},
-{
-"path": "/it/racchette/royal-padel-r-ace-light-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-light-2025/",
-"en": "/en/rackets/royal-padel-r-ace-light-2025/",
-"es": "/es/palas/royal-padel-r-ace-light-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-light-2025/"
 }
 },
 {
@@ -5517,15 +4950,6 @@
 }
 },
 {
-"path": "/it/racchette/royal-padel-whip-extreme-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-extreme-2025/",
-"en": "/en/rackets/royal-padel-whip-extreme-2025/",
-"es": "/es/palas/royal-padel-whip-extreme-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-extreme-2025/"
-}
-},
-{
 "path": "/it/racchette/royal-padel-whip-extreme-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-whip-extreme-2026/",
@@ -5550,15 +4974,6 @@
 "en": "/en/rackets/royal-padel-whip-light-2026/",
 "es": "/es/palas/royal-padel-whip-light-2026/",
 "fr": "/fr/raquettes/royal-padel-whip-light-2026/"
-}
-},
-{
-"path": "/it/racchette/royal-padel-whip-polietileno-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-polietileno-2025/",
-"en": "/en/rackets/royal-padel-whip-polietileno-2025/",
-"es": "/es/palas/royal-padel-whip-polietileno-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-polietileno-2025/"
 }
 },
 {
@@ -5895,15 +5310,6 @@
 }
 },
 {
-"path": "/it/racchette/siux-diablo-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-diablo-pro-2026/",
-"en": "/en/rackets/siux-diablo-pro-2026/",
-"es": "/es/palas/siux-diablo-pro-2026/",
-"fr": "/fr/raquettes/siux-diablo-pro-2026/"
-}
-},
-{
 "path": "/it/racchette/siux-diablo-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-diablo-pro-2027/",
@@ -5940,15 +5346,6 @@
 }
 },
 {
-"path": "/it/racchette/siux-electra-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-elite-2026/",
-"en": "/en/rackets/siux-electra-elite-2026/",
-"es": "/es/palas/siux-electra-elite-2026/",
-"fr": "/fr/raquettes/siux-electra-elite-2026/"
-}
-},
-{
 "path": "/it/racchette/siux-electra-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-electra-elite-2027/",
@@ -5973,15 +5370,6 @@
 "en": "/en/rackets/siux-electra-go-2025/",
 "es": "/es/palas/siux-electra-go-2025/",
 "fr": "/fr/raquettes/siux-electra-go-2025/"
-}
-},
-{
-"path": "/it/racchette/siux-electra-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-pro-2026/",
-"en": "/en/rackets/siux-electra-pro-2026/",
-"es": "/es/palas/siux-electra-pro-2026/",
-"fr": "/fr/raquettes/siux-electra-pro-2026/"
 }
 },
 {
@@ -6030,15 +5418,6 @@
 }
 },
 {
-"path": "/it/racchette/siux-fenix-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-elite-2026/",
-"en": "/en/rackets/siux-fenix-elite-2026/",
-"es": "/es/palas/siux-fenix-elite-2026/",
-"fr": "/fr/raquettes/siux-fenix-elite-2026/"
-}
-},
-{
 "path": "/it/racchette/siux-fenix-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-fenix-elite-2027/",
@@ -6054,15 +5433,6 @@
 "en": "/en/rackets/siux-fenix-elite-5-2025/",
 "es": "/es/palas/siux-fenix-elite-5-2025/",
 "fr": "/fr/raquettes/siux-fenix-elite-5-2025/"
-}
-},
-{
-"path": "/it/racchette/siux-fenix-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-pro-2026/",
-"en": "/en/rackets/siux-fenix-pro-2026/",
-"es": "/es/palas/siux-fenix-pro-2026/",
-"fr": "/fr/raquettes/siux-fenix-pro-2026/"
 }
 },
 {
@@ -6156,15 +5526,6 @@
 }
 },
 {
-"path": "/it/racchette/siux-pegasus-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-pegasus-pro-2026/",
-"en": "/en/rackets/siux-pegasus-pro-2026/",
-"es": "/es/palas/siux-pegasus-pro-2026/",
-"fr": "/fr/raquettes/siux-pegasus-pro-2026/"
-}
-},
-{
 "path": "/it/racchette/siux-pegasus-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-pegasus-pro-2027/",
@@ -6255,15 +5616,6 @@
 }
 },
 {
-"path": "/it/racchette/siux-valkiria-elite-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-elite-2025/",
-"en": "/en/rackets/siux-valkiria-elite-2025/",
-"es": "/es/palas/siux-valkiria-elite-2025/",
-"fr": "/fr/raquettes/siux-valkiria-elite-2025/"
-}
-},
-{
 "path": "/it/racchette/siux-valkiria-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-valkiria-elite-2027/",
@@ -6279,24 +5631,6 @@
 "en": "/en/rackets/siux-valkiria-go-2025/",
 "es": "/es/palas/siux-valkiria-go-2025/",
 "fr": "/fr/raquettes/siux-valkiria-go-2025/"
-}
-},
-{
-"path": "/it/racchette/siux-valkiria-pro-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2025/",
-"en": "/en/rackets/siux-valkiria-pro-2025/",
-"es": "/es/palas/siux-valkiria-pro-2025/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2025/"
-}
-},
-{
-"path": "/it/racchette/siux-valkiria-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2026/",
-"en": "/en/rackets/siux-valkiria-pro-2026/",
-"es": "/es/palas/siux-valkiria-pro-2026/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2026/"
 }
 },
 {
@@ -6486,15 +5820,6 @@
 "en": "/en/rackets/starvie-basalto-soft-2025/",
 "es": "/es/palas/starvie-basalto-soft-2025/",
 "fr": "/fr/raquettes/starvie-basalto-soft-2025/"
-}
-},
-{
-"path": "/it/racchette/starvie-black-titan-2026/",
-"alt": {
-"it": "/it/racchette/starvie-black-titan-2026/",
-"en": "/en/rackets/starvie-black-titan-2026/",
-"es": "/es/palas/starvie-black-titan-2026/",
-"fr": "/fr/raquettes/starvie-black-titan-2026/"
 }
 },
 {
@@ -6732,15 +6057,6 @@
 }
 },
 {
-"path": "/it/racchette/starvie-triton-balance-plus-2026/",
-"alt": {
-"it": "/it/racchette/starvie-triton-balance-plus-2026/",
-"en": "/en/rackets/starvie-triton-balance-plus-2026/",
-"es": "/es/palas/starvie-triton-balance-plus-2026/",
-"fr": "/fr/raquettes/starvie-triton-balance-plus-2026/"
-}
-},
-{
 "path": "/it/racchette/starvie-triton-balance-plus-2027/",
 "alt": {
 "it": "/it/racchette/starvie-triton-balance-plus-2027/",
@@ -6927,15 +6243,6 @@
 "en": "/en/rackets/tecnifibre-curva-power-2026/",
 "es": "/es/palas/tecnifibre-curva-power-2026/",
 "fr": "/fr/raquettes/tecnifibre-curva-power-2026/"
-}
-},
-{
-"path": "/it/racchette/tecnifibre-curva-soft-2026/",
-"alt": {
-"it": "/it/racchette/tecnifibre-curva-soft-2026/",
-"en": "/en/rackets/tecnifibre-curva-soft-2026/",
-"es": "/es/palas/tecnifibre-curva-soft-2026/",
-"fr": "/fr/raquettes/tecnifibre-curva-soft-2026/"
 }
 },
 {
@@ -7434,15 +6741,6 @@
 }
 },
 {
-"path": "/it/racchette/vibor-a-yarara-pro-2025/",
-"alt": {
-"it": "/it/racchette/vibor-a-yarara-pro-2025/",
-"en": "/en/rackets/vibor-a-yarara-pro-2025/",
-"es": "/es/palas/vibor-a-yarara-pro-2025/",
-"fr": "/fr/raquettes/vibor-a-yarara-pro-2025/"
-}
-},
-{
 "path": "/it/racchette/vibor-a-yarara-pro-2026/",
 "alt": {
 "it": "/it/racchette/vibor-a-yarara-pro-2026/",
@@ -7785,15 +7083,6 @@
 }
 },
 {
-"path": "/en/rackets/adidas-arrow-hit-light-2026/",
-"alt": {
-"it": "/it/racchette/adidas-arrow-hit-light-2026/",
-"en": "/en/rackets/adidas-arrow-hit-light-2026/",
-"es": "/es/palas/adidas-arrow-hit-light-2026/",
-"fr": "/fr/raquettes/adidas-arrow-hit-light-2026/"
-}
-},
-{
 "path": "/en/rackets/adidas-arrow-hit-light-2027/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-light-2027/",
@@ -8091,15 +7380,6 @@
 }
 },
 {
-"path": "/en/rackets/adidas-metalbone-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-2026/",
-"en": "/en/rackets/adidas-metalbone-2026/",
-"es": "/es/palas/adidas-metalbone-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-2026/"
-}
-},
-{
 "path": "/en/rackets/adidas-metalbone-2027/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-2027/",
@@ -8196,15 +7476,6 @@
 "en": "/en/rackets/adidas-metalbone-ctrl-3-4-2025/",
 "es": "/es/palas/adidas-metalbone-ctrl-3-4-2025/",
 "fr": "/fr/raquettes/adidas-metalbone-ctrl-3-4-2025/"
-}
-},
-{
-"path": "/en/rackets/adidas-metalbone-hrd-plus-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-hrd-plus-2026/",
-"en": "/en/rackets/adidas-metalbone-hrd-plus-2026/",
-"es": "/es/palas/adidas-metalbone-hrd-plus-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2026/"
 }
 },
 {
@@ -8469,15 +7740,6 @@
 }
 },
 {
-"path": "/en/rackets/alkemia-ignis-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-ignis-2025/",
-"en": "/en/rackets/alkemia-ignis-2025/",
-"es": "/es/palas/alkemia-ignis-2025/",
-"fr": "/fr/raquettes/alkemia-ignis-2025/"
-}
-},
-{
 "path": "/en/rackets/alkemia-ignis-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-ignis-2026/",
@@ -8487,30 +7749,12 @@
 }
 },
 {
-"path": "/en/rackets/alkemia-tenebris-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-tenebris-2025/",
-"en": "/en/rackets/alkemia-tenebris-2025/",
-"es": "/es/palas/alkemia-tenebris-2025/",
-"fr": "/fr/raquettes/alkemia-tenebris-2025/"
-}
-},
-{
 "path": "/en/rackets/alkemia-tenebris-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-tenebris-2026/",
 "en": "/en/rackets/alkemia-tenebris-2026/",
 "es": "/es/palas/alkemia-tenebris-2026/",
 "fr": "/fr/raquettes/alkemia-tenebris-2026/"
-}
-},
-{
-"path": "/en/rackets/alkemia-terra-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-terra-2025/",
-"en": "/en/rackets/alkemia-terra-2025/",
-"es": "/es/palas/alkemia-terra-2025/",
-"fr": "/fr/raquettes/alkemia-terra-2025/"
 }
 },
 {
@@ -8529,15 +7773,6 @@
 "en": "/en/rackets/alkemia-thunder-2025/",
 "es": "/es/palas/alkemia-thunder-2025/",
 "fr": "/fr/raquettes/alkemia-thunder-2025/"
-}
-},
-{
-"path": "/en/rackets/alkemia-vento-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-vento-2025/",
-"en": "/en/rackets/alkemia-vento-2025/",
-"es": "/es/palas/alkemia-vento-2025/",
-"fr": "/fr/raquettes/alkemia-vento-2025/"
 }
 },
 {
@@ -8673,15 +7908,6 @@
 "en": "/en/rackets/babolat-counter-x-crest-2026/",
 "es": "/es/palas/babolat-counter-x-crest-2026/",
 "fr": "/fr/raquettes/babolat-counter-x-crest-2026/"
-}
-},
-{
-"path": "/en/rackets/babolat-lamborghini-bl-002-2025/",
-"alt": {
-"it": "/it/racchette/babolat-lamborghini-bl-002-2025/",
-"en": "/en/rackets/babolat-lamborghini-bl-002-2025/",
-"es": "/es/palas/babolat-lamborghini-bl-002-2025/",
-"fr": "/fr/raquettes/babolat-lamborghini-bl-002-2025/"
 }
 },
 {
@@ -8865,15 +8091,6 @@
 }
 },
 {
-"path": "/en/rackets/black-crown-hurricane-comfort-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-comfort-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-comfort-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-comfort-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-comfort-4-0-2026/"
-}
-},
-{
 "path": "/en/rackets/black-crown-hurricane-comfort-4-0-2027/",
 "alt": {
 "it": "/it/racchette/black-crown-hurricane-comfort-4-0-2027/",
@@ -8889,15 +8106,6 @@
 "en": "/en/rackets/black-crown-hurricane-pro-3-0-2025/",
 "es": "/es/palas/black-crown-hurricane-pro-3-0-2025/",
 "fr": "/fr/raquettes/black-crown-hurricane-pro-3-0-2025/"
-}
-},
-{
-"path": "/en/rackets/black-crown-hurricane-pro-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-pro-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-pro-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-pro-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-pro-4-0-2026/"
 }
 },
 {
@@ -9108,15 +8316,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-flow-legend-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-flow-legend-2026/",
-"en": "/en/rackets/bullpadel-flow-legend-2026/",
-"es": "/es/palas/bullpadel-flow-legend-2026/",
-"fr": "/fr/raquettes/bullpadel-flow-legend-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-flow-legend-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-flow-legend-2027/",
@@ -9153,15 +8352,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-hack-04-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-2025/",
-"en": "/en/rackets/bullpadel-hack-04-2025/",
-"es": "/es/palas/bullpadel-hack-04-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-2025/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-hack-04-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-04-2026/",
@@ -9177,15 +8367,6 @@
 "en": "/en/rackets/bullpadel-hack-04-comfort-2026/",
 "es": "/es/palas/bullpadel-hack-04-comfort-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-04-comfort-2026/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-hack-04-hybrid-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-hybrid-2025/",
-"en": "/en/rackets/bullpadel-hack-04-hybrid-2025/",
-"es": "/es/palas/bullpadel-hack-04-hybrid-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-hybrid-2025/"
 }
 },
 {
@@ -9252,39 +8433,12 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-hack-junior-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-junior-2025/",
-"en": "/en/rackets/bullpadel-hack-junior-2025/",
-"es": "/es/palas/bullpadel-hack-junior-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-junior-2025/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-hack-junior-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-junior-2026/",
 "en": "/en/rackets/bullpadel-hack-junior-2026/",
 "es": "/es/palas/bullpadel-hack-junior-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-junior-2026/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-icon-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2025/",
-"en": "/en/rackets/bullpadel-icon-2025/",
-"es": "/es/palas/bullpadel-icon-2025/",
-"fr": "/fr/raquettes/bullpadel-icon-2025/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-icon-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2026/",
-"en": "/en/rackets/bullpadel-icon-2026/",
-"es": "/es/palas/bullpadel-icon-2026/",
-"fr": "/fr/raquettes/bullpadel-icon-2026/"
 }
 },
 {
@@ -9315,15 +8469,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-indiga-boy-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-boy-2026/",
-"en": "/en/rackets/bullpadel-indiga-boy-2026/",
-"es": "/es/palas/bullpadel-indiga-boy-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-boy-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-indiga-boy-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-boy-2027/",
@@ -9342,30 +8487,12 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-indiga-ctr-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-ctr-2025/",
-"en": "/en/rackets/bullpadel-indiga-ctr-2025/",
-"es": "/es/palas/bullpadel-indiga-ctr-2025/",
-"fr": "/fr/raquettes/bullpadel-indiga-ctr-2025/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-indiga-ctr-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-ctr-2026/",
 "en": "/en/rackets/bullpadel-indiga-ctr-2026/",
 "es": "/es/palas/bullpadel-indiga-ctr-2026/",
 "fr": "/fr/raquettes/bullpadel-indiga-ctr-2026/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-indiga-girl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-girl-2026/",
-"en": "/en/rackets/bullpadel-indiga-girl-2026/",
-"es": "/es/palas/bullpadel-indiga-girl-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-girl-2026/"
 }
 },
 {
@@ -9414,15 +8541,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-ionic-control-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-control-2025/",
-"en": "/en/rackets/bullpadel-ionic-control-2025/",
-"es": "/es/palas/bullpadel-ionic-control-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-control-2025/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-ionic-control-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-control-2026/",
@@ -9432,30 +8550,12 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-ionic-light-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-light-2025/",
-"en": "/en/rackets/bullpadel-ionic-light-2025/",
-"es": "/es/palas/bullpadel-ionic-light-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-light-2025/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-ionic-light-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-light-2026/",
 "en": "/en/rackets/bullpadel-ionic-light-2026/",
 "es": "/es/palas/bullpadel-ionic-light-2026/",
 "fr": "/fr/raquettes/bullpadel-ionic-light-2026/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-ionic-power-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-power-2025/",
-"en": "/en/rackets/bullpadel-ionic-power-2025/",
-"es": "/es/palas/bullpadel-ionic-power-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-power-2025/"
 }
 },
 {
@@ -9477,15 +8577,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-neuron-02-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-2026/",
-"es": "/es/palas/bullpadel-neuron-02-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-neuron-02-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-neuron-02-2027/",
@@ -9501,15 +8592,6 @@
 "en": "/en/rackets/bullpadel-neuron-02-cloud-2026/",
 "es": "/es/palas/bullpadel-neuron-02-cloud-2026/",
 "fr": "/fr/raquettes/bullpadel-neuron-02-cloud-2026/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-neuron-02-edge-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-edge-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-edge-2026/",
-"es": "/es/palas/bullpadel-neuron-02-edge-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-edge-2026/"
 }
 },
 {
@@ -9567,15 +8649,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-pearl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-pearl-2026/",
-"en": "/en/rackets/bullpadel-pearl-2026/",
-"es": "/es/palas/bullpadel-pearl-2026/",
-"fr": "/fr/raquettes/bullpadel-pearl-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-pearl-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-pearl-2027/",
@@ -9630,15 +8703,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-vertex-05-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-2026/",
-"es": "/es/palas/bullpadel-vertex-05-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-vertex-05-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-2027/",
@@ -9657,15 +8721,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-vertex-05-geo-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-geo-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-geo-2026/",
-"es": "/es/palas/bullpadel-vertex-05-geo-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-geo-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-vertex-05-geo-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-geo-2027/",
@@ -9675,30 +8730,12 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-vertex-05-hybrid-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-hybrid-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-hybrid-2026/",
-"es": "/es/palas/bullpadel-vertex-05-hybrid-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-vertex-05-hybrid-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-hybrid-2027/",
 "en": "/en/rackets/bullpadel-vertex-05-hybrid-2027/",
 "es": "/es/palas/bullpadel-vertex-05-hybrid-2027/",
 "fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2027/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-vertex-05-w-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-w-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-w-2026/",
-"es": "/es/palas/bullpadel-vertex-05-w-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-w-2026/"
 }
 },
 {
@@ -9756,15 +8793,6 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-wonder-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-wonder-2026/",
-"en": "/en/rackets/bullpadel-wonder-2026/",
-"es": "/es/palas/bullpadel-wonder-2026/",
-"fr": "/fr/raquettes/bullpadel-wonder-2026/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-wonder-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-wonder-2027/",
@@ -9792,30 +8820,12 @@
 }
 },
 {
-"path": "/en/rackets/bullpadel-xplo-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-2025/",
-"en": "/en/rackets/bullpadel-xplo-2025/",
-"es": "/es/palas/bullpadel-xplo-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-2025/"
-}
-},
-{
 "path": "/en/rackets/bullpadel-xplo-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-xplo-2026/",
 "en": "/en/rackets/bullpadel-xplo-2026/",
 "es": "/es/palas/bullpadel-xplo-2026/",
 "fr": "/fr/raquettes/bullpadel-xplo-2026/"
-}
-},
-{
-"path": "/en/rackets/bullpadel-xplo-comfort-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-comfort-2025/",
-"en": "/en/rackets/bullpadel-xplo-comfort-2025/",
-"es": "/es/palas/bullpadel-xplo-comfort-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-comfort-2025/"
 }
 },
 {
@@ -10584,30 +9594,12 @@
 }
 },
 {
-"path": "/en/rackets/head-bolt-2025/",
-"alt": {
-"it": "/it/racchette/head-bolt-2025/",
-"en": "/en/rackets/head-bolt-2025/",
-"es": "/es/palas/head-bolt-2025/",
-"fr": "/fr/raquettes/head-bolt-2025/"
-}
-},
-{
 "path": "/en/rackets/head-bolt-2026/",
 "alt": {
 "it": "/it/racchette/head-bolt-2026/",
 "en": "/en/rackets/head-bolt-2026/",
 "es": "/es/palas/head-bolt-2026/",
 "fr": "/fr/raquettes/head-bolt-2026/"
-}
-},
-{
-"path": "/en/rackets/head-coello-junior-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-junior-2025/",
-"en": "/en/rackets/head-coello-junior-2025/",
-"es": "/es/palas/head-coello-junior-2025/",
-"fr": "/fr/raquettes/head-coello-junior-2025/"
 }
 },
 {
@@ -10620,30 +9612,12 @@
 }
 },
 {
-"path": "/en/rackets/head-coello-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-motion-2025/",
-"en": "/en/rackets/head-coello-motion-2025/",
-"es": "/es/palas/head-coello-motion-2025/",
-"fr": "/fr/raquettes/head-coello-motion-2025/"
-}
-},
-{
 "path": "/en/rackets/head-coello-motion-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-motion-2026/",
 "en": "/en/rackets/head-coello-motion-2026/",
 "es": "/es/palas/head-coello-motion-2026/",
 "fr": "/fr/raquettes/head-coello-motion-2026/"
-}
-},
-{
-"path": "/en/rackets/head-coello-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-pro-2025/",
-"en": "/en/rackets/head-coello-pro-2025/",
-"es": "/es/palas/head-coello-pro-2025/",
-"fr": "/fr/raquettes/head-coello-pro-2025/"
 }
 },
 {
@@ -10656,30 +9630,12 @@
 }
 },
 {
-"path": "/en/rackets/head-coello-team-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-team-2025/",
-"en": "/en/rackets/head-coello-team-2025/",
-"es": "/es/palas/head-coello-team-2025/",
-"fr": "/fr/raquettes/head-coello-team-2025/"
-}
-},
-{
 "path": "/en/rackets/head-coello-team-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-team-2026/",
 "en": "/en/rackets/head-coello-team-2026/",
 "es": "/es/palas/head-coello-team-2026/",
 "fr": "/fr/raquettes/head-coello-team-2026/"
-}
-},
-{
-"path": "/en/rackets/head-coello-vibe-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-vibe-2025/",
-"en": "/en/rackets/head-coello-vibe-2025/",
-"es": "/es/palas/head-coello-vibe-2025/",
-"fr": "/fr/raquettes/head-coello-vibe-2025/"
 }
 },
 {
@@ -10719,15 +9675,6 @@
 }
 },
 {
-"path": "/en/rackets/head-extreme-motion-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-motion-2026/",
-"en": "/en/rackets/head-extreme-motion-2026/",
-"es": "/es/palas/head-extreme-motion-2026/",
-"fr": "/fr/raquettes/head-extreme-motion-2026/"
-}
-},
-{
 "path": "/en/rackets/head-extreme-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-extreme-motion-2027/",
@@ -10752,15 +9699,6 @@
 "en": "/en/rackets/head-extreme-one-x-2026/",
 "es": "/es/palas/head-extreme-one-x-2026/",
 "fr": "/fr/raquettes/head-extreme-one-x-2026/"
-}
-},
-{
-"path": "/en/rackets/head-extreme-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-pro-2026/",
-"en": "/en/rackets/head-extreme-pro-2026/",
-"es": "/es/palas/head-extreme-pro-2026/",
-"fr": "/fr/raquettes/head-extreme-pro-2026/"
 }
 },
 {
@@ -10806,15 +9744,6 @@
 "en": "/en/rackets/head-gravity-motion-2027/",
 "es": "/es/palas/head-gravity-motion-2027/",
 "fr": "/fr/raquettes/head-gravity-motion-2027/"
-}
-},
-{
-"path": "/en/rackets/head-gravity-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-gravity-pro-2026/",
-"en": "/en/rackets/head-gravity-pro-2026/",
-"es": "/es/palas/head-gravity-pro-2026/",
-"fr": "/fr/raquettes/head-gravity-pro-2026/"
 }
 },
 {
@@ -10926,15 +9855,6 @@
 }
 },
 {
-"path": "/en/rackets/head-speed-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-motion-2025/",
-"en": "/en/rackets/head-speed-motion-2025/",
-"es": "/es/palas/head-speed-motion-2025/",
-"fr": "/fr/raquettes/head-speed-motion-2025/"
-}
-},
-{
 "path": "/en/rackets/head-speed-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-motion-2027/",
@@ -10962,15 +9882,6 @@
 }
 },
 {
-"path": "/en/rackets/head-speed-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-2025/",
-"en": "/en/rackets/head-speed-pro-2025/",
-"es": "/es/palas/head-speed-pro-2025/",
-"fr": "/fr/raquettes/head-speed-pro-2025/"
-}
-},
-{
 "path": "/en/rackets/head-speed-pro-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-2027/",
@@ -10980,39 +9891,12 @@
 }
 },
 {
-"path": "/en/rackets/head-speed-pro-x-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-x-2025/",
-"en": "/en/rackets/head-speed-pro-x-2025/",
-"es": "/es/palas/head-speed-pro-x-2025/",
-"fr": "/fr/raquettes/head-speed-pro-x-2025/"
-}
-},
-{
 "path": "/en/rackets/head-speed-pro-x-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-x-2027/",
 "en": "/en/rackets/head-speed-pro-x-2027/",
 "es": "/es/palas/head-speed-pro-x-2027/",
 "fr": "/fr/raquettes/head-speed-pro-x-2027/"
-}
-},
-{
-"path": "/en/rackets/head-speed-team-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2025/",
-"en": "/en/rackets/head-speed-team-2025/",
-"es": "/es/palas/head-speed-team-2025/",
-"fr": "/fr/raquettes/head-speed-team-2025/"
-}
-},
-{
-"path": "/en/rackets/head-speed-team-2026/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2026/",
-"en": "/en/rackets/head-speed-team-2026/",
-"es": "/es/palas/head-speed-team-2026/",
-"fr": "/fr/raquettes/head-speed-team-2026/"
 }
 },
 {
@@ -11085,15 +9969,6 @@
 "en": "/en/rackets/joma-blast-pro-sft-2026/",
 "es": "/es/palas/joma-blast-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-blast-pro-sft-2026/"
-}
-},
-{
-"path": "/en/rackets/joma-blast-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-blast-pro-soft-2026/",
-"en": "/en/rackets/joma-blast-pro-soft-2026/",
-"es": "/es/palas/joma-blast-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-blast-pro-soft-2026/"
 }
 },
 {
@@ -11214,15 +10089,6 @@
 }
 },
 {
-"path": "/en/rackets/joma-slam-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-slam-pro-iconic-2026/",
-"en": "/en/rackets/joma-slam-pro-iconic-2026/",
-"es": "/es/palas/joma-slam-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-slam-pro-iconic-2026/"
-}
-},
-{
 "path": "/en/rackets/joma-slam-pro-iconic-2027/",
 "alt": {
 "it": "/it/racchette/joma-slam-pro-iconic-2027/",
@@ -11256,15 +10122,6 @@
 "en": "/en/rackets/joma-tournament-flex-2025/",
 "es": "/es/palas/joma-tournament-flex-2025/",
 "fr": "/fr/raquettes/joma-tournament-flex-2025/"
-}
-},
-{
-"path": "/en/rackets/joma-tournament-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-tournament-pro-iconic-2026/",
-"en": "/en/rackets/joma-tournament-pro-iconic-2026/",
-"es": "/es/palas/joma-tournament-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-tournament-pro-iconic-2026/"
 }
 },
 {
@@ -11319,15 +10176,6 @@
 "en": "/en/rackets/joma-valkiria-pro-sft-2026/",
 "es": "/es/palas/joma-valkiria-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-valkiria-pro-sft-2026/"
-}
-},
-{
-"path": "/en/rackets/joma-valkiria-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-valkiria-pro-soft-2026/",
-"en": "/en/rackets/joma-valkiria-pro-soft-2026/",
-"es": "/es/palas/joma-valkiria-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-valkiria-pro-soft-2026/"
 }
 },
 {
@@ -11817,15 +10665,6 @@
 }
 },
 {
-"path": "/en/rackets/nox-at10-genius-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-18k-alum-2025/"
-}
-},
-{
 "path": "/en/rackets/nox-at10-genius-18k-alum-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-genius-18k-alum-2026/",
@@ -11850,15 +10689,6 @@
 "en": "/en/rackets/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "es": "/es/palas/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "fr": "/fr/raquettes/nox-at10-genius-attack-12k-alum-xtrem-2026/"
-}
-},
-{
-"path": "/en/rackets/nox-at10-genius-attack-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-attack-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-attack-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-attack-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-attack-18k-alum-2025/"
 }
 },
 {
@@ -11934,15 +10764,6 @@
 }
 },
 {
-"path": "/en/rackets/nox-at10-pro-cup-hard-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-pro-cup-hard-2025/",
-"en": "/en/rackets/nox-at10-pro-cup-hard-2025/",
-"es": "/es/palas/nox-at10-pro-cup-hard-2025/",
-"fr": "/fr/raquettes/nox-at10-pro-cup-hard-2025/"
-}
-},
-{
 "path": "/en/rackets/nox-at10-pro-cup-hard-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-pro-cup-hard-2026/",
@@ -11997,15 +10818,6 @@
 }
 },
 {
-"path": "/en/rackets/nox-equation-hard-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-hard-advanced-2026/",
-"en": "/en/rackets/nox-equation-hard-advanced-2026/",
-"es": "/es/palas/nox-equation-hard-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-hard-advanced-2026/"
-}
-},
-{
 "path": "/en/rackets/nox-equation-hard-advanced-2027/",
 "alt": {
 "it": "/it/racchette/nox-equation-hard-advanced-2027/",
@@ -12021,15 +10833,6 @@
 "en": "/en/rackets/nox-equation-light-woman-2025/",
 "es": "/es/palas/nox-equation-light-woman-2025/",
 "fr": "/fr/raquettes/nox-equation-light-woman-2025/"
-}
-},
-{
-"path": "/en/rackets/nox-equation-soft-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-soft-advanced-2026/",
-"en": "/en/rackets/nox-equation-soft-advanced-2026/",
-"es": "/es/palas/nox-equation-soft-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-soft-advanced-2026/"
 }
 },
 {
@@ -12303,15 +11106,6 @@
 }
 },
 {
-"path": "/en/rackets/nox-ventus-hybrid-12k-lite-2026/",
-"alt": {
-"it": "/it/racchette/nox-ventus-hybrid-12k-lite-2026/",
-"en": "/en/rackets/nox-ventus-hybrid-12k-lite-2026/",
-"es": "/es/palas/nox-ventus-hybrid-12k-lite-2026/",
-"fr": "/fr/raquettes/nox-ventus-hybrid-12k-lite-2026/"
-}
-},
-{
 "path": "/en/rackets/nox-ventus-hybrid-12k-lite-2027/",
 "alt": {
 "it": "/it/racchette/nox-ventus-hybrid-12k-lite-2027/",
@@ -12375,30 +11169,12 @@
 }
 },
 {
-"path": "/en/rackets/nox-x-one-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-2025/",
-"en": "/en/rackets/nox-x-one-2025/",
-"es": "/es/palas/nox-x-one-2025/",
-"fr": "/fr/raquettes/nox-x-one-2025/"
-}
-},
-{
 "path": "/en/rackets/nox-x-one-2026/",
 "alt": {
 "it": "/it/racchette/nox-x-one-2026/",
 "en": "/en/rackets/nox-x-one-2026/",
 "es": "/es/palas/nox-x-one-2026/",
 "fr": "/fr/raquettes/nox-x-one-2026/"
-}
-},
-{
-"path": "/en/rackets/nox-x-one-silhouette-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-silhouette-2025/",
-"en": "/en/rackets/nox-x-one-silhouette-2025/",
-"es": "/es/palas/nox-x-one-silhouette-2025/",
-"fr": "/fr/raquettes/nox-x-one-silhouette-2025/"
 }
 },
 {
@@ -12600,15 +11376,6 @@
 }
 },
 {
-"path": "/en/rackets/oxdog-ultimate-court-2025/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-court-2025/",
-"en": "/en/rackets/oxdog-ultimate-court-2025/",
-"es": "/es/palas/oxdog-ultimate-court-2025/",
-"fr": "/fr/raquettes/oxdog-ultimate-court-2025/"
-}
-},
-{
 "path": "/en/rackets/oxdog-ultimate-court-2026/",
 "alt": {
 "it": "/it/racchette/oxdog-ultimate-court-2026/",
@@ -12642,15 +11409,6 @@
 "en": "/en/rackets/oxdog-ultimate-pro-2026/",
 "es": "/es/palas/oxdog-ultimate-pro-2026/",
 "fr": "/fr/raquettes/oxdog-ultimate-pro-2026/"
-}
-},
-{
-"path": "/en/rackets/oxdog-ultimate-pro-light-2026/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-pro-light-2026/",
-"en": "/en/rackets/oxdog-ultimate-pro-light-2026/",
-"es": "/es/palas/oxdog-ultimate-pro-light-2026/",
-"fr": "/fr/raquettes/oxdog-ultimate-pro-light-2026/"
 }
 },
 {
@@ -13077,15 +11835,6 @@
 }
 },
 {
-"path": "/en/rackets/royal-padel-fury-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-fury-2025/",
-"en": "/en/rackets/royal-padel-fury-2025/",
-"es": "/es/palas/royal-padel-fury-2025/",
-"fr": "/fr/raquettes/royal-padel-fury-2025/"
-}
-},
-{
 "path": "/en/rackets/royal-padel-fury-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-fury-2026/",
@@ -13140,30 +11889,12 @@
 }
 },
 {
-"path": "/en/rackets/royal-padel-r-ace-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-2025/",
-"en": "/en/rackets/royal-padel-r-ace-2025/",
-"es": "/es/palas/royal-padel-r-ace-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-2025/"
-}
-},
-{
 "path": "/en/rackets/royal-padel-r-ace-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-r-ace-2026/",
 "en": "/en/rackets/royal-padel-r-ace-2026/",
 "es": "/es/palas/royal-padel-r-ace-2026/",
 "fr": "/fr/raquettes/royal-padel-r-ace-2026/"
-}
-},
-{
-"path": "/en/rackets/royal-padel-r-ace-light-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-light-2025/",
-"en": "/en/rackets/royal-padel-r-ace-light-2025/",
-"es": "/es/palas/royal-padel-r-ace-light-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-light-2025/"
 }
 },
 {
@@ -13212,15 +11943,6 @@
 }
 },
 {
-"path": "/en/rackets/royal-padel-whip-extreme-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-extreme-2025/",
-"en": "/en/rackets/royal-padel-whip-extreme-2025/",
-"es": "/es/palas/royal-padel-whip-extreme-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-extreme-2025/"
-}
-},
-{
 "path": "/en/rackets/royal-padel-whip-extreme-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-whip-extreme-2026/",
@@ -13245,15 +11967,6 @@
 "en": "/en/rackets/royal-padel-whip-light-2026/",
 "es": "/es/palas/royal-padel-whip-light-2026/",
 "fr": "/fr/raquettes/royal-padel-whip-light-2026/"
-}
-},
-{
-"path": "/en/rackets/royal-padel-whip-polietileno-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-polietileno-2025/",
-"en": "/en/rackets/royal-padel-whip-polietileno-2025/",
-"es": "/es/palas/royal-padel-whip-polietileno-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-polietileno-2025/"
 }
 },
 {
@@ -13590,15 +12303,6 @@
 }
 },
 {
-"path": "/en/rackets/siux-diablo-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-diablo-pro-2026/",
-"en": "/en/rackets/siux-diablo-pro-2026/",
-"es": "/es/palas/siux-diablo-pro-2026/",
-"fr": "/fr/raquettes/siux-diablo-pro-2026/"
-}
-},
-{
 "path": "/en/rackets/siux-diablo-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-diablo-pro-2027/",
@@ -13635,15 +12339,6 @@
 }
 },
 {
-"path": "/en/rackets/siux-electra-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-elite-2026/",
-"en": "/en/rackets/siux-electra-elite-2026/",
-"es": "/es/palas/siux-electra-elite-2026/",
-"fr": "/fr/raquettes/siux-electra-elite-2026/"
-}
-},
-{
 "path": "/en/rackets/siux-electra-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-electra-elite-2027/",
@@ -13668,15 +12363,6 @@
 "en": "/en/rackets/siux-electra-go-2025/",
 "es": "/es/palas/siux-electra-go-2025/",
 "fr": "/fr/raquettes/siux-electra-go-2025/"
-}
-},
-{
-"path": "/en/rackets/siux-electra-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-pro-2026/",
-"en": "/en/rackets/siux-electra-pro-2026/",
-"es": "/es/palas/siux-electra-pro-2026/",
-"fr": "/fr/raquettes/siux-electra-pro-2026/"
 }
 },
 {
@@ -13725,15 +12411,6 @@
 }
 },
 {
-"path": "/en/rackets/siux-fenix-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-elite-2026/",
-"en": "/en/rackets/siux-fenix-elite-2026/",
-"es": "/es/palas/siux-fenix-elite-2026/",
-"fr": "/fr/raquettes/siux-fenix-elite-2026/"
-}
-},
-{
 "path": "/en/rackets/siux-fenix-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-fenix-elite-2027/",
@@ -13749,15 +12426,6 @@
 "en": "/en/rackets/siux-fenix-elite-5-2025/",
 "es": "/es/palas/siux-fenix-elite-5-2025/",
 "fr": "/fr/raquettes/siux-fenix-elite-5-2025/"
-}
-},
-{
-"path": "/en/rackets/siux-fenix-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-pro-2026/",
-"en": "/en/rackets/siux-fenix-pro-2026/",
-"es": "/es/palas/siux-fenix-pro-2026/",
-"fr": "/fr/raquettes/siux-fenix-pro-2026/"
 }
 },
 {
@@ -13851,15 +12519,6 @@
 }
 },
 {
-"path": "/en/rackets/siux-pegasus-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-pegasus-pro-2026/",
-"en": "/en/rackets/siux-pegasus-pro-2026/",
-"es": "/es/palas/siux-pegasus-pro-2026/",
-"fr": "/fr/raquettes/siux-pegasus-pro-2026/"
-}
-},
-{
 "path": "/en/rackets/siux-pegasus-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-pegasus-pro-2027/",
@@ -13950,15 +12609,6 @@
 }
 },
 {
-"path": "/en/rackets/siux-valkiria-elite-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-elite-2025/",
-"en": "/en/rackets/siux-valkiria-elite-2025/",
-"es": "/es/palas/siux-valkiria-elite-2025/",
-"fr": "/fr/raquettes/siux-valkiria-elite-2025/"
-}
-},
-{
 "path": "/en/rackets/siux-valkiria-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-valkiria-elite-2027/",
@@ -13974,24 +12624,6 @@
 "en": "/en/rackets/siux-valkiria-go-2025/",
 "es": "/es/palas/siux-valkiria-go-2025/",
 "fr": "/fr/raquettes/siux-valkiria-go-2025/"
-}
-},
-{
-"path": "/en/rackets/siux-valkiria-pro-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2025/",
-"en": "/en/rackets/siux-valkiria-pro-2025/",
-"es": "/es/palas/siux-valkiria-pro-2025/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2025/"
-}
-},
-{
-"path": "/en/rackets/siux-valkiria-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2026/",
-"en": "/en/rackets/siux-valkiria-pro-2026/",
-"es": "/es/palas/siux-valkiria-pro-2026/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2026/"
 }
 },
 {
@@ -14181,15 +12813,6 @@
 "en": "/en/rackets/starvie-basalto-soft-2025/",
 "es": "/es/palas/starvie-basalto-soft-2025/",
 "fr": "/fr/raquettes/starvie-basalto-soft-2025/"
-}
-},
-{
-"path": "/en/rackets/starvie-black-titan-2026/",
-"alt": {
-"it": "/it/racchette/starvie-black-titan-2026/",
-"en": "/en/rackets/starvie-black-titan-2026/",
-"es": "/es/palas/starvie-black-titan-2026/",
-"fr": "/fr/raquettes/starvie-black-titan-2026/"
 }
 },
 {
@@ -14427,15 +13050,6 @@
 }
 },
 {
-"path": "/en/rackets/starvie-triton-balance-plus-2026/",
-"alt": {
-"it": "/it/racchette/starvie-triton-balance-plus-2026/",
-"en": "/en/rackets/starvie-triton-balance-plus-2026/",
-"es": "/es/palas/starvie-triton-balance-plus-2026/",
-"fr": "/fr/raquettes/starvie-triton-balance-plus-2026/"
-}
-},
-{
 "path": "/en/rackets/starvie-triton-balance-plus-2027/",
 "alt": {
 "it": "/it/racchette/starvie-triton-balance-plus-2027/",
@@ -14622,15 +13236,6 @@
 "en": "/en/rackets/tecnifibre-curva-power-2026/",
 "es": "/es/palas/tecnifibre-curva-power-2026/",
 "fr": "/fr/raquettes/tecnifibre-curva-power-2026/"
-}
-},
-{
-"path": "/en/rackets/tecnifibre-curva-soft-2026/",
-"alt": {
-"it": "/it/racchette/tecnifibre-curva-soft-2026/",
-"en": "/en/rackets/tecnifibre-curva-soft-2026/",
-"es": "/es/palas/tecnifibre-curva-soft-2026/",
-"fr": "/fr/raquettes/tecnifibre-curva-soft-2026/"
 }
 },
 {
@@ -15129,15 +13734,6 @@
 }
 },
 {
-"path": "/en/rackets/vibor-a-yarara-pro-2025/",
-"alt": {
-"it": "/it/racchette/vibor-a-yarara-pro-2025/",
-"en": "/en/rackets/vibor-a-yarara-pro-2025/",
-"es": "/es/palas/vibor-a-yarara-pro-2025/",
-"fr": "/fr/raquettes/vibor-a-yarara-pro-2025/"
-}
-},
-{
 "path": "/en/rackets/vibor-a-yarara-pro-2026/",
 "alt": {
 "it": "/it/racchette/vibor-a-yarara-pro-2026/",
@@ -15480,15 +14076,6 @@
 }
 },
 {
-"path": "/es/palas/adidas-arrow-hit-light-2026/",
-"alt": {
-"it": "/it/racchette/adidas-arrow-hit-light-2026/",
-"en": "/en/rackets/adidas-arrow-hit-light-2026/",
-"es": "/es/palas/adidas-arrow-hit-light-2026/",
-"fr": "/fr/raquettes/adidas-arrow-hit-light-2026/"
-}
-},
-{
 "path": "/es/palas/adidas-arrow-hit-light-2027/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-light-2027/",
@@ -15786,15 +14373,6 @@
 }
 },
 {
-"path": "/es/palas/adidas-metalbone-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-2026/",
-"en": "/en/rackets/adidas-metalbone-2026/",
-"es": "/es/palas/adidas-metalbone-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-2026/"
-}
-},
-{
 "path": "/es/palas/adidas-metalbone-2027/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-2027/",
@@ -15891,15 +14469,6 @@
 "en": "/en/rackets/adidas-metalbone-ctrl-3-4-2025/",
 "es": "/es/palas/adidas-metalbone-ctrl-3-4-2025/",
 "fr": "/fr/raquettes/adidas-metalbone-ctrl-3-4-2025/"
-}
-},
-{
-"path": "/es/palas/adidas-metalbone-hrd-plus-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-hrd-plus-2026/",
-"en": "/en/rackets/adidas-metalbone-hrd-plus-2026/",
-"es": "/es/palas/adidas-metalbone-hrd-plus-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2026/"
 }
 },
 {
@@ -16164,15 +14733,6 @@
 }
 },
 {
-"path": "/es/palas/alkemia-ignis-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-ignis-2025/",
-"en": "/en/rackets/alkemia-ignis-2025/",
-"es": "/es/palas/alkemia-ignis-2025/",
-"fr": "/fr/raquettes/alkemia-ignis-2025/"
-}
-},
-{
 "path": "/es/palas/alkemia-ignis-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-ignis-2026/",
@@ -16182,30 +14742,12 @@
 }
 },
 {
-"path": "/es/palas/alkemia-tenebris-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-tenebris-2025/",
-"en": "/en/rackets/alkemia-tenebris-2025/",
-"es": "/es/palas/alkemia-tenebris-2025/",
-"fr": "/fr/raquettes/alkemia-tenebris-2025/"
-}
-},
-{
 "path": "/es/palas/alkemia-tenebris-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-tenebris-2026/",
 "en": "/en/rackets/alkemia-tenebris-2026/",
 "es": "/es/palas/alkemia-tenebris-2026/",
 "fr": "/fr/raquettes/alkemia-tenebris-2026/"
-}
-},
-{
-"path": "/es/palas/alkemia-terra-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-terra-2025/",
-"en": "/en/rackets/alkemia-terra-2025/",
-"es": "/es/palas/alkemia-terra-2025/",
-"fr": "/fr/raquettes/alkemia-terra-2025/"
 }
 },
 {
@@ -16224,15 +14766,6 @@
 "en": "/en/rackets/alkemia-thunder-2025/",
 "es": "/es/palas/alkemia-thunder-2025/",
 "fr": "/fr/raquettes/alkemia-thunder-2025/"
-}
-},
-{
-"path": "/es/palas/alkemia-vento-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-vento-2025/",
-"en": "/en/rackets/alkemia-vento-2025/",
-"es": "/es/palas/alkemia-vento-2025/",
-"fr": "/fr/raquettes/alkemia-vento-2025/"
 }
 },
 {
@@ -16368,15 +14901,6 @@
 "en": "/en/rackets/babolat-counter-x-crest-2026/",
 "es": "/es/palas/babolat-counter-x-crest-2026/",
 "fr": "/fr/raquettes/babolat-counter-x-crest-2026/"
-}
-},
-{
-"path": "/es/palas/babolat-lamborghini-bl-002-2025/",
-"alt": {
-"it": "/it/racchette/babolat-lamborghini-bl-002-2025/",
-"en": "/en/rackets/babolat-lamborghini-bl-002-2025/",
-"es": "/es/palas/babolat-lamborghini-bl-002-2025/",
-"fr": "/fr/raquettes/babolat-lamborghini-bl-002-2025/"
 }
 },
 {
@@ -16560,15 +15084,6 @@
 }
 },
 {
-"path": "/es/palas/black-crown-hurricane-comfort-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-comfort-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-comfort-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-comfort-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-comfort-4-0-2026/"
-}
-},
-{
 "path": "/es/palas/black-crown-hurricane-comfort-4-0-2027/",
 "alt": {
 "it": "/it/racchette/black-crown-hurricane-comfort-4-0-2027/",
@@ -16584,15 +15099,6 @@
 "en": "/en/rackets/black-crown-hurricane-pro-3-0-2025/",
 "es": "/es/palas/black-crown-hurricane-pro-3-0-2025/",
 "fr": "/fr/raquettes/black-crown-hurricane-pro-3-0-2025/"
-}
-},
-{
-"path": "/es/palas/black-crown-hurricane-pro-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-pro-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-pro-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-pro-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-pro-4-0-2026/"
 }
 },
 {
@@ -16803,15 +15309,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-flow-legend-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-flow-legend-2026/",
-"en": "/en/rackets/bullpadel-flow-legend-2026/",
-"es": "/es/palas/bullpadel-flow-legend-2026/",
-"fr": "/fr/raquettes/bullpadel-flow-legend-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-flow-legend-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-flow-legend-2027/",
@@ -16848,15 +15345,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-hack-04-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-2025/",
-"en": "/en/rackets/bullpadel-hack-04-2025/",
-"es": "/es/palas/bullpadel-hack-04-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-2025/"
-}
-},
-{
 "path": "/es/palas/bullpadel-hack-04-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-04-2026/",
@@ -16872,15 +15360,6 @@
 "en": "/en/rackets/bullpadel-hack-04-comfort-2026/",
 "es": "/es/palas/bullpadel-hack-04-comfort-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-04-comfort-2026/"
-}
-},
-{
-"path": "/es/palas/bullpadel-hack-04-hybrid-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-hybrid-2025/",
-"en": "/en/rackets/bullpadel-hack-04-hybrid-2025/",
-"es": "/es/palas/bullpadel-hack-04-hybrid-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-hybrid-2025/"
 }
 },
 {
@@ -16947,39 +15426,12 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-hack-junior-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-junior-2025/",
-"en": "/en/rackets/bullpadel-hack-junior-2025/",
-"es": "/es/palas/bullpadel-hack-junior-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-junior-2025/"
-}
-},
-{
 "path": "/es/palas/bullpadel-hack-junior-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-junior-2026/",
 "en": "/en/rackets/bullpadel-hack-junior-2026/",
 "es": "/es/palas/bullpadel-hack-junior-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-junior-2026/"
-}
-},
-{
-"path": "/es/palas/bullpadel-icon-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2025/",
-"en": "/en/rackets/bullpadel-icon-2025/",
-"es": "/es/palas/bullpadel-icon-2025/",
-"fr": "/fr/raquettes/bullpadel-icon-2025/"
-}
-},
-{
-"path": "/es/palas/bullpadel-icon-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2026/",
-"en": "/en/rackets/bullpadel-icon-2026/",
-"es": "/es/palas/bullpadel-icon-2026/",
-"fr": "/fr/raquettes/bullpadel-icon-2026/"
 }
 },
 {
@@ -17010,15 +15462,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-indiga-boy-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-boy-2026/",
-"en": "/en/rackets/bullpadel-indiga-boy-2026/",
-"es": "/es/palas/bullpadel-indiga-boy-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-boy-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-indiga-boy-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-boy-2027/",
@@ -17037,30 +15480,12 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-indiga-ctr-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-ctr-2025/",
-"en": "/en/rackets/bullpadel-indiga-ctr-2025/",
-"es": "/es/palas/bullpadel-indiga-ctr-2025/",
-"fr": "/fr/raquettes/bullpadel-indiga-ctr-2025/"
-}
-},
-{
 "path": "/es/palas/bullpadel-indiga-ctr-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-ctr-2026/",
 "en": "/en/rackets/bullpadel-indiga-ctr-2026/",
 "es": "/es/palas/bullpadel-indiga-ctr-2026/",
 "fr": "/fr/raquettes/bullpadel-indiga-ctr-2026/"
-}
-},
-{
-"path": "/es/palas/bullpadel-indiga-girl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-girl-2026/",
-"en": "/en/rackets/bullpadel-indiga-girl-2026/",
-"es": "/es/palas/bullpadel-indiga-girl-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-girl-2026/"
 }
 },
 {
@@ -17109,15 +15534,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-ionic-control-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-control-2025/",
-"en": "/en/rackets/bullpadel-ionic-control-2025/",
-"es": "/es/palas/bullpadel-ionic-control-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-control-2025/"
-}
-},
-{
 "path": "/es/palas/bullpadel-ionic-control-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-control-2026/",
@@ -17127,30 +15543,12 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-ionic-light-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-light-2025/",
-"en": "/en/rackets/bullpadel-ionic-light-2025/",
-"es": "/es/palas/bullpadel-ionic-light-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-light-2025/"
-}
-},
-{
 "path": "/es/palas/bullpadel-ionic-light-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-light-2026/",
 "en": "/en/rackets/bullpadel-ionic-light-2026/",
 "es": "/es/palas/bullpadel-ionic-light-2026/",
 "fr": "/fr/raquettes/bullpadel-ionic-light-2026/"
-}
-},
-{
-"path": "/es/palas/bullpadel-ionic-power-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-power-2025/",
-"en": "/en/rackets/bullpadel-ionic-power-2025/",
-"es": "/es/palas/bullpadel-ionic-power-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-power-2025/"
 }
 },
 {
@@ -17172,15 +15570,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-neuron-02-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-2026/",
-"es": "/es/palas/bullpadel-neuron-02-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-neuron-02-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-neuron-02-2027/",
@@ -17196,15 +15585,6 @@
 "en": "/en/rackets/bullpadel-neuron-02-cloud-2026/",
 "es": "/es/palas/bullpadel-neuron-02-cloud-2026/",
 "fr": "/fr/raquettes/bullpadel-neuron-02-cloud-2026/"
-}
-},
-{
-"path": "/es/palas/bullpadel-neuron-02-edge-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-edge-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-edge-2026/",
-"es": "/es/palas/bullpadel-neuron-02-edge-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-edge-2026/"
 }
 },
 {
@@ -17262,15 +15642,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-pearl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-pearl-2026/",
-"en": "/en/rackets/bullpadel-pearl-2026/",
-"es": "/es/palas/bullpadel-pearl-2026/",
-"fr": "/fr/raquettes/bullpadel-pearl-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-pearl-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-pearl-2027/",
@@ -17325,15 +15696,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-vertex-05-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-2026/",
-"es": "/es/palas/bullpadel-vertex-05-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-vertex-05-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-2027/",
@@ -17352,15 +15714,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-vertex-05-geo-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-geo-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-geo-2026/",
-"es": "/es/palas/bullpadel-vertex-05-geo-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-geo-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-vertex-05-geo-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-geo-2027/",
@@ -17370,30 +15723,12 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-vertex-05-hybrid-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-hybrid-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-hybrid-2026/",
-"es": "/es/palas/bullpadel-vertex-05-hybrid-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-vertex-05-hybrid-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-hybrid-2027/",
 "en": "/en/rackets/bullpadel-vertex-05-hybrid-2027/",
 "es": "/es/palas/bullpadel-vertex-05-hybrid-2027/",
 "fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2027/"
-}
-},
-{
-"path": "/es/palas/bullpadel-vertex-05-w-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-w-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-w-2026/",
-"es": "/es/palas/bullpadel-vertex-05-w-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-w-2026/"
 }
 },
 {
@@ -17451,15 +15786,6 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-wonder-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-wonder-2026/",
-"en": "/en/rackets/bullpadel-wonder-2026/",
-"es": "/es/palas/bullpadel-wonder-2026/",
-"fr": "/fr/raquettes/bullpadel-wonder-2026/"
-}
-},
-{
 "path": "/es/palas/bullpadel-wonder-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-wonder-2027/",
@@ -17487,30 +15813,12 @@
 }
 },
 {
-"path": "/es/palas/bullpadel-xplo-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-2025/",
-"en": "/en/rackets/bullpadel-xplo-2025/",
-"es": "/es/palas/bullpadel-xplo-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-2025/"
-}
-},
-{
 "path": "/es/palas/bullpadel-xplo-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-xplo-2026/",
 "en": "/en/rackets/bullpadel-xplo-2026/",
 "es": "/es/palas/bullpadel-xplo-2026/",
 "fr": "/fr/raquettes/bullpadel-xplo-2026/"
-}
-},
-{
-"path": "/es/palas/bullpadel-xplo-comfort-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-comfort-2025/",
-"en": "/en/rackets/bullpadel-xplo-comfort-2025/",
-"es": "/es/palas/bullpadel-xplo-comfort-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-comfort-2025/"
 }
 },
 {
@@ -18279,30 +16587,12 @@
 }
 },
 {
-"path": "/es/palas/head-bolt-2025/",
-"alt": {
-"it": "/it/racchette/head-bolt-2025/",
-"en": "/en/rackets/head-bolt-2025/",
-"es": "/es/palas/head-bolt-2025/",
-"fr": "/fr/raquettes/head-bolt-2025/"
-}
-},
-{
 "path": "/es/palas/head-bolt-2026/",
 "alt": {
 "it": "/it/racchette/head-bolt-2026/",
 "en": "/en/rackets/head-bolt-2026/",
 "es": "/es/palas/head-bolt-2026/",
 "fr": "/fr/raquettes/head-bolt-2026/"
-}
-},
-{
-"path": "/es/palas/head-coello-junior-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-junior-2025/",
-"en": "/en/rackets/head-coello-junior-2025/",
-"es": "/es/palas/head-coello-junior-2025/",
-"fr": "/fr/raquettes/head-coello-junior-2025/"
 }
 },
 {
@@ -18315,30 +16605,12 @@
 }
 },
 {
-"path": "/es/palas/head-coello-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-motion-2025/",
-"en": "/en/rackets/head-coello-motion-2025/",
-"es": "/es/palas/head-coello-motion-2025/",
-"fr": "/fr/raquettes/head-coello-motion-2025/"
-}
-},
-{
 "path": "/es/palas/head-coello-motion-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-motion-2026/",
 "en": "/en/rackets/head-coello-motion-2026/",
 "es": "/es/palas/head-coello-motion-2026/",
 "fr": "/fr/raquettes/head-coello-motion-2026/"
-}
-},
-{
-"path": "/es/palas/head-coello-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-pro-2025/",
-"en": "/en/rackets/head-coello-pro-2025/",
-"es": "/es/palas/head-coello-pro-2025/",
-"fr": "/fr/raquettes/head-coello-pro-2025/"
 }
 },
 {
@@ -18351,30 +16623,12 @@
 }
 },
 {
-"path": "/es/palas/head-coello-team-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-team-2025/",
-"en": "/en/rackets/head-coello-team-2025/",
-"es": "/es/palas/head-coello-team-2025/",
-"fr": "/fr/raquettes/head-coello-team-2025/"
-}
-},
-{
 "path": "/es/palas/head-coello-team-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-team-2026/",
 "en": "/en/rackets/head-coello-team-2026/",
 "es": "/es/palas/head-coello-team-2026/",
 "fr": "/fr/raquettes/head-coello-team-2026/"
-}
-},
-{
-"path": "/es/palas/head-coello-vibe-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-vibe-2025/",
-"en": "/en/rackets/head-coello-vibe-2025/",
-"es": "/es/palas/head-coello-vibe-2025/",
-"fr": "/fr/raquettes/head-coello-vibe-2025/"
 }
 },
 {
@@ -18414,15 +16668,6 @@
 }
 },
 {
-"path": "/es/palas/head-extreme-motion-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-motion-2026/",
-"en": "/en/rackets/head-extreme-motion-2026/",
-"es": "/es/palas/head-extreme-motion-2026/",
-"fr": "/fr/raquettes/head-extreme-motion-2026/"
-}
-},
-{
 "path": "/es/palas/head-extreme-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-extreme-motion-2027/",
@@ -18447,15 +16692,6 @@
 "en": "/en/rackets/head-extreme-one-x-2026/",
 "es": "/es/palas/head-extreme-one-x-2026/",
 "fr": "/fr/raquettes/head-extreme-one-x-2026/"
-}
-},
-{
-"path": "/es/palas/head-extreme-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-pro-2026/",
-"en": "/en/rackets/head-extreme-pro-2026/",
-"es": "/es/palas/head-extreme-pro-2026/",
-"fr": "/fr/raquettes/head-extreme-pro-2026/"
 }
 },
 {
@@ -18501,15 +16737,6 @@
 "en": "/en/rackets/head-gravity-motion-2027/",
 "es": "/es/palas/head-gravity-motion-2027/",
 "fr": "/fr/raquettes/head-gravity-motion-2027/"
-}
-},
-{
-"path": "/es/palas/head-gravity-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-gravity-pro-2026/",
-"en": "/en/rackets/head-gravity-pro-2026/",
-"es": "/es/palas/head-gravity-pro-2026/",
-"fr": "/fr/raquettes/head-gravity-pro-2026/"
 }
 },
 {
@@ -18621,15 +16848,6 @@
 }
 },
 {
-"path": "/es/palas/head-speed-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-motion-2025/",
-"en": "/en/rackets/head-speed-motion-2025/",
-"es": "/es/palas/head-speed-motion-2025/",
-"fr": "/fr/raquettes/head-speed-motion-2025/"
-}
-},
-{
 "path": "/es/palas/head-speed-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-motion-2027/",
@@ -18657,15 +16875,6 @@
 }
 },
 {
-"path": "/es/palas/head-speed-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-2025/",
-"en": "/en/rackets/head-speed-pro-2025/",
-"es": "/es/palas/head-speed-pro-2025/",
-"fr": "/fr/raquettes/head-speed-pro-2025/"
-}
-},
-{
 "path": "/es/palas/head-speed-pro-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-2027/",
@@ -18675,39 +16884,12 @@
 }
 },
 {
-"path": "/es/palas/head-speed-pro-x-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-x-2025/",
-"en": "/en/rackets/head-speed-pro-x-2025/",
-"es": "/es/palas/head-speed-pro-x-2025/",
-"fr": "/fr/raquettes/head-speed-pro-x-2025/"
-}
-},
-{
 "path": "/es/palas/head-speed-pro-x-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-x-2027/",
 "en": "/en/rackets/head-speed-pro-x-2027/",
 "es": "/es/palas/head-speed-pro-x-2027/",
 "fr": "/fr/raquettes/head-speed-pro-x-2027/"
-}
-},
-{
-"path": "/es/palas/head-speed-team-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2025/",
-"en": "/en/rackets/head-speed-team-2025/",
-"es": "/es/palas/head-speed-team-2025/",
-"fr": "/fr/raquettes/head-speed-team-2025/"
-}
-},
-{
-"path": "/es/palas/head-speed-team-2026/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2026/",
-"en": "/en/rackets/head-speed-team-2026/",
-"es": "/es/palas/head-speed-team-2026/",
-"fr": "/fr/raquettes/head-speed-team-2026/"
 }
 },
 {
@@ -18780,15 +16962,6 @@
 "en": "/en/rackets/joma-blast-pro-sft-2026/",
 "es": "/es/palas/joma-blast-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-blast-pro-sft-2026/"
-}
-},
-{
-"path": "/es/palas/joma-blast-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-blast-pro-soft-2026/",
-"en": "/en/rackets/joma-blast-pro-soft-2026/",
-"es": "/es/palas/joma-blast-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-blast-pro-soft-2026/"
 }
 },
 {
@@ -18909,15 +17082,6 @@
 }
 },
 {
-"path": "/es/palas/joma-slam-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-slam-pro-iconic-2026/",
-"en": "/en/rackets/joma-slam-pro-iconic-2026/",
-"es": "/es/palas/joma-slam-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-slam-pro-iconic-2026/"
-}
-},
-{
 "path": "/es/palas/joma-slam-pro-iconic-2027/",
 "alt": {
 "it": "/it/racchette/joma-slam-pro-iconic-2027/",
@@ -18951,15 +17115,6 @@
 "en": "/en/rackets/joma-tournament-flex-2025/",
 "es": "/es/palas/joma-tournament-flex-2025/",
 "fr": "/fr/raquettes/joma-tournament-flex-2025/"
-}
-},
-{
-"path": "/es/palas/joma-tournament-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-tournament-pro-iconic-2026/",
-"en": "/en/rackets/joma-tournament-pro-iconic-2026/",
-"es": "/es/palas/joma-tournament-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-tournament-pro-iconic-2026/"
 }
 },
 {
@@ -19014,15 +17169,6 @@
 "en": "/en/rackets/joma-valkiria-pro-sft-2026/",
 "es": "/es/palas/joma-valkiria-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-valkiria-pro-sft-2026/"
-}
-},
-{
-"path": "/es/palas/joma-valkiria-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-valkiria-pro-soft-2026/",
-"en": "/en/rackets/joma-valkiria-pro-soft-2026/",
-"es": "/es/palas/joma-valkiria-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-valkiria-pro-soft-2026/"
 }
 },
 {
@@ -19512,15 +17658,6 @@
 }
 },
 {
-"path": "/es/palas/nox-at10-genius-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-18k-alum-2025/"
-}
-},
-{
 "path": "/es/palas/nox-at10-genius-18k-alum-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-genius-18k-alum-2026/",
@@ -19545,15 +17682,6 @@
 "en": "/en/rackets/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "es": "/es/palas/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "fr": "/fr/raquettes/nox-at10-genius-attack-12k-alum-xtrem-2026/"
-}
-},
-{
-"path": "/es/palas/nox-at10-genius-attack-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-attack-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-attack-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-attack-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-attack-18k-alum-2025/"
 }
 },
 {
@@ -19629,15 +17757,6 @@
 }
 },
 {
-"path": "/es/palas/nox-at10-pro-cup-hard-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-pro-cup-hard-2025/",
-"en": "/en/rackets/nox-at10-pro-cup-hard-2025/",
-"es": "/es/palas/nox-at10-pro-cup-hard-2025/",
-"fr": "/fr/raquettes/nox-at10-pro-cup-hard-2025/"
-}
-},
-{
 "path": "/es/palas/nox-at10-pro-cup-hard-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-pro-cup-hard-2026/",
@@ -19692,15 +17811,6 @@
 }
 },
 {
-"path": "/es/palas/nox-equation-hard-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-hard-advanced-2026/",
-"en": "/en/rackets/nox-equation-hard-advanced-2026/",
-"es": "/es/palas/nox-equation-hard-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-hard-advanced-2026/"
-}
-},
-{
 "path": "/es/palas/nox-equation-hard-advanced-2027/",
 "alt": {
 "it": "/it/racchette/nox-equation-hard-advanced-2027/",
@@ -19716,15 +17826,6 @@
 "en": "/en/rackets/nox-equation-light-woman-2025/",
 "es": "/es/palas/nox-equation-light-woman-2025/",
 "fr": "/fr/raquettes/nox-equation-light-woman-2025/"
-}
-},
-{
-"path": "/es/palas/nox-equation-soft-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-soft-advanced-2026/",
-"en": "/en/rackets/nox-equation-soft-advanced-2026/",
-"es": "/es/palas/nox-equation-soft-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-soft-advanced-2026/"
 }
 },
 {
@@ -19998,15 +18099,6 @@
 }
 },
 {
-"path": "/es/palas/nox-ventus-hybrid-12k-lite-2026/",
-"alt": {
-"it": "/it/racchette/nox-ventus-hybrid-12k-lite-2026/",
-"en": "/en/rackets/nox-ventus-hybrid-12k-lite-2026/",
-"es": "/es/palas/nox-ventus-hybrid-12k-lite-2026/",
-"fr": "/fr/raquettes/nox-ventus-hybrid-12k-lite-2026/"
-}
-},
-{
 "path": "/es/palas/nox-ventus-hybrid-12k-lite-2027/",
 "alt": {
 "it": "/it/racchette/nox-ventus-hybrid-12k-lite-2027/",
@@ -20070,30 +18162,12 @@
 }
 },
 {
-"path": "/es/palas/nox-x-one-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-2025/",
-"en": "/en/rackets/nox-x-one-2025/",
-"es": "/es/palas/nox-x-one-2025/",
-"fr": "/fr/raquettes/nox-x-one-2025/"
-}
-},
-{
 "path": "/es/palas/nox-x-one-2026/",
 "alt": {
 "it": "/it/racchette/nox-x-one-2026/",
 "en": "/en/rackets/nox-x-one-2026/",
 "es": "/es/palas/nox-x-one-2026/",
 "fr": "/fr/raquettes/nox-x-one-2026/"
-}
-},
-{
-"path": "/es/palas/nox-x-one-silhouette-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-silhouette-2025/",
-"en": "/en/rackets/nox-x-one-silhouette-2025/",
-"es": "/es/palas/nox-x-one-silhouette-2025/",
-"fr": "/fr/raquettes/nox-x-one-silhouette-2025/"
 }
 },
 {
@@ -20295,15 +18369,6 @@
 }
 },
 {
-"path": "/es/palas/oxdog-ultimate-court-2025/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-court-2025/",
-"en": "/en/rackets/oxdog-ultimate-court-2025/",
-"es": "/es/palas/oxdog-ultimate-court-2025/",
-"fr": "/fr/raquettes/oxdog-ultimate-court-2025/"
-}
-},
-{
 "path": "/es/palas/oxdog-ultimate-court-2026/",
 "alt": {
 "it": "/it/racchette/oxdog-ultimate-court-2026/",
@@ -20337,15 +18402,6 @@
 "en": "/en/rackets/oxdog-ultimate-pro-2026/",
 "es": "/es/palas/oxdog-ultimate-pro-2026/",
 "fr": "/fr/raquettes/oxdog-ultimate-pro-2026/"
-}
-},
-{
-"path": "/es/palas/oxdog-ultimate-pro-light-2026/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-pro-light-2026/",
-"en": "/en/rackets/oxdog-ultimate-pro-light-2026/",
-"es": "/es/palas/oxdog-ultimate-pro-light-2026/",
-"fr": "/fr/raquettes/oxdog-ultimate-pro-light-2026/"
 }
 },
 {
@@ -20772,15 +18828,6 @@
 }
 },
 {
-"path": "/es/palas/royal-padel-fury-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-fury-2025/",
-"en": "/en/rackets/royal-padel-fury-2025/",
-"es": "/es/palas/royal-padel-fury-2025/",
-"fr": "/fr/raquettes/royal-padel-fury-2025/"
-}
-},
-{
 "path": "/es/palas/royal-padel-fury-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-fury-2026/",
@@ -20835,30 +18882,12 @@
 }
 },
 {
-"path": "/es/palas/royal-padel-r-ace-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-2025/",
-"en": "/en/rackets/royal-padel-r-ace-2025/",
-"es": "/es/palas/royal-padel-r-ace-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-2025/"
-}
-},
-{
 "path": "/es/palas/royal-padel-r-ace-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-r-ace-2026/",
 "en": "/en/rackets/royal-padel-r-ace-2026/",
 "es": "/es/palas/royal-padel-r-ace-2026/",
 "fr": "/fr/raquettes/royal-padel-r-ace-2026/"
-}
-},
-{
-"path": "/es/palas/royal-padel-r-ace-light-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-light-2025/",
-"en": "/en/rackets/royal-padel-r-ace-light-2025/",
-"es": "/es/palas/royal-padel-r-ace-light-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-light-2025/"
 }
 },
 {
@@ -20907,15 +18936,6 @@
 }
 },
 {
-"path": "/es/palas/royal-padel-whip-extreme-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-extreme-2025/",
-"en": "/en/rackets/royal-padel-whip-extreme-2025/",
-"es": "/es/palas/royal-padel-whip-extreme-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-extreme-2025/"
-}
-},
-{
 "path": "/es/palas/royal-padel-whip-extreme-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-whip-extreme-2026/",
@@ -20940,15 +18960,6 @@
 "en": "/en/rackets/royal-padel-whip-light-2026/",
 "es": "/es/palas/royal-padel-whip-light-2026/",
 "fr": "/fr/raquettes/royal-padel-whip-light-2026/"
-}
-},
-{
-"path": "/es/palas/royal-padel-whip-polietileno-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-polietileno-2025/",
-"en": "/en/rackets/royal-padel-whip-polietileno-2025/",
-"es": "/es/palas/royal-padel-whip-polietileno-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-polietileno-2025/"
 }
 },
 {
@@ -21285,15 +19296,6 @@
 }
 },
 {
-"path": "/es/palas/siux-diablo-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-diablo-pro-2026/",
-"en": "/en/rackets/siux-diablo-pro-2026/",
-"es": "/es/palas/siux-diablo-pro-2026/",
-"fr": "/fr/raquettes/siux-diablo-pro-2026/"
-}
-},
-{
 "path": "/es/palas/siux-diablo-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-diablo-pro-2027/",
@@ -21330,15 +19332,6 @@
 }
 },
 {
-"path": "/es/palas/siux-electra-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-elite-2026/",
-"en": "/en/rackets/siux-electra-elite-2026/",
-"es": "/es/palas/siux-electra-elite-2026/",
-"fr": "/fr/raquettes/siux-electra-elite-2026/"
-}
-},
-{
 "path": "/es/palas/siux-electra-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-electra-elite-2027/",
@@ -21363,15 +19356,6 @@
 "en": "/en/rackets/siux-electra-go-2025/",
 "es": "/es/palas/siux-electra-go-2025/",
 "fr": "/fr/raquettes/siux-electra-go-2025/"
-}
-},
-{
-"path": "/es/palas/siux-electra-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-pro-2026/",
-"en": "/en/rackets/siux-electra-pro-2026/",
-"es": "/es/palas/siux-electra-pro-2026/",
-"fr": "/fr/raquettes/siux-electra-pro-2026/"
 }
 },
 {
@@ -21420,15 +19404,6 @@
 }
 },
 {
-"path": "/es/palas/siux-fenix-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-elite-2026/",
-"en": "/en/rackets/siux-fenix-elite-2026/",
-"es": "/es/palas/siux-fenix-elite-2026/",
-"fr": "/fr/raquettes/siux-fenix-elite-2026/"
-}
-},
-{
 "path": "/es/palas/siux-fenix-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-fenix-elite-2027/",
@@ -21444,15 +19419,6 @@
 "en": "/en/rackets/siux-fenix-elite-5-2025/",
 "es": "/es/palas/siux-fenix-elite-5-2025/",
 "fr": "/fr/raquettes/siux-fenix-elite-5-2025/"
-}
-},
-{
-"path": "/es/palas/siux-fenix-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-pro-2026/",
-"en": "/en/rackets/siux-fenix-pro-2026/",
-"es": "/es/palas/siux-fenix-pro-2026/",
-"fr": "/fr/raquettes/siux-fenix-pro-2026/"
 }
 },
 {
@@ -21546,15 +19512,6 @@
 }
 },
 {
-"path": "/es/palas/siux-pegasus-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-pegasus-pro-2026/",
-"en": "/en/rackets/siux-pegasus-pro-2026/",
-"es": "/es/palas/siux-pegasus-pro-2026/",
-"fr": "/fr/raquettes/siux-pegasus-pro-2026/"
-}
-},
-{
 "path": "/es/palas/siux-pegasus-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-pegasus-pro-2027/",
@@ -21645,15 +19602,6 @@
 }
 },
 {
-"path": "/es/palas/siux-valkiria-elite-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-elite-2025/",
-"en": "/en/rackets/siux-valkiria-elite-2025/",
-"es": "/es/palas/siux-valkiria-elite-2025/",
-"fr": "/fr/raquettes/siux-valkiria-elite-2025/"
-}
-},
-{
 "path": "/es/palas/siux-valkiria-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-valkiria-elite-2027/",
@@ -21669,24 +19617,6 @@
 "en": "/en/rackets/siux-valkiria-go-2025/",
 "es": "/es/palas/siux-valkiria-go-2025/",
 "fr": "/fr/raquettes/siux-valkiria-go-2025/"
-}
-},
-{
-"path": "/es/palas/siux-valkiria-pro-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2025/",
-"en": "/en/rackets/siux-valkiria-pro-2025/",
-"es": "/es/palas/siux-valkiria-pro-2025/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2025/"
-}
-},
-{
-"path": "/es/palas/siux-valkiria-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2026/",
-"en": "/en/rackets/siux-valkiria-pro-2026/",
-"es": "/es/palas/siux-valkiria-pro-2026/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2026/"
 }
 },
 {
@@ -21876,15 +19806,6 @@
 "en": "/en/rackets/starvie-basalto-soft-2025/",
 "es": "/es/palas/starvie-basalto-soft-2025/",
 "fr": "/fr/raquettes/starvie-basalto-soft-2025/"
-}
-},
-{
-"path": "/es/palas/starvie-black-titan-2026/",
-"alt": {
-"it": "/it/racchette/starvie-black-titan-2026/",
-"en": "/en/rackets/starvie-black-titan-2026/",
-"es": "/es/palas/starvie-black-titan-2026/",
-"fr": "/fr/raquettes/starvie-black-titan-2026/"
 }
 },
 {
@@ -22122,15 +20043,6 @@
 }
 },
 {
-"path": "/es/palas/starvie-triton-balance-plus-2026/",
-"alt": {
-"it": "/it/racchette/starvie-triton-balance-plus-2026/",
-"en": "/en/rackets/starvie-triton-balance-plus-2026/",
-"es": "/es/palas/starvie-triton-balance-plus-2026/",
-"fr": "/fr/raquettes/starvie-triton-balance-plus-2026/"
-}
-},
-{
 "path": "/es/palas/starvie-triton-balance-plus-2027/",
 "alt": {
 "it": "/it/racchette/starvie-triton-balance-plus-2027/",
@@ -22317,15 +20229,6 @@
 "en": "/en/rackets/tecnifibre-curva-power-2026/",
 "es": "/es/palas/tecnifibre-curva-power-2026/",
 "fr": "/fr/raquettes/tecnifibre-curva-power-2026/"
-}
-},
-{
-"path": "/es/palas/tecnifibre-curva-soft-2026/",
-"alt": {
-"it": "/it/racchette/tecnifibre-curva-soft-2026/",
-"en": "/en/rackets/tecnifibre-curva-soft-2026/",
-"es": "/es/palas/tecnifibre-curva-soft-2026/",
-"fr": "/fr/raquettes/tecnifibre-curva-soft-2026/"
 }
 },
 {
@@ -22824,15 +20727,6 @@
 }
 },
 {
-"path": "/es/palas/vibor-a-yarara-pro-2025/",
-"alt": {
-"it": "/it/racchette/vibor-a-yarara-pro-2025/",
-"en": "/en/rackets/vibor-a-yarara-pro-2025/",
-"es": "/es/palas/vibor-a-yarara-pro-2025/",
-"fr": "/fr/raquettes/vibor-a-yarara-pro-2025/"
-}
-},
-{
 "path": "/es/palas/vibor-a-yarara-pro-2026/",
 "alt": {
 "it": "/it/racchette/vibor-a-yarara-pro-2026/",
@@ -23175,15 +21069,6 @@
 }
 },
 {
-"path": "/fr/raquettes/adidas-arrow-hit-light-2026/",
-"alt": {
-"it": "/it/racchette/adidas-arrow-hit-light-2026/",
-"en": "/en/rackets/adidas-arrow-hit-light-2026/",
-"es": "/es/palas/adidas-arrow-hit-light-2026/",
-"fr": "/fr/raquettes/adidas-arrow-hit-light-2026/"
-}
-},
-{
 "path": "/fr/raquettes/adidas-arrow-hit-light-2027/",
 "alt": {
 "it": "/it/racchette/adidas-arrow-hit-light-2027/",
@@ -23481,15 +21366,6 @@
 }
 },
 {
-"path": "/fr/raquettes/adidas-metalbone-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-2026/",
-"en": "/en/rackets/adidas-metalbone-2026/",
-"es": "/es/palas/adidas-metalbone-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-2026/"
-}
-},
-{
 "path": "/fr/raquettes/adidas-metalbone-2027/",
 "alt": {
 "it": "/it/racchette/adidas-metalbone-2027/",
@@ -23586,15 +21462,6 @@
 "en": "/en/rackets/adidas-metalbone-ctrl-3-4-2025/",
 "es": "/es/palas/adidas-metalbone-ctrl-3-4-2025/",
 "fr": "/fr/raquettes/adidas-metalbone-ctrl-3-4-2025/"
-}
-},
-{
-"path": "/fr/raquettes/adidas-metalbone-hrd-plus-2026/",
-"alt": {
-"it": "/it/racchette/adidas-metalbone-hrd-plus-2026/",
-"en": "/en/rackets/adidas-metalbone-hrd-plus-2026/",
-"es": "/es/palas/adidas-metalbone-hrd-plus-2026/",
-"fr": "/fr/raquettes/adidas-metalbone-hrd-plus-2026/"
 }
 },
 {
@@ -23859,15 +21726,6 @@
 }
 },
 {
-"path": "/fr/raquettes/alkemia-ignis-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-ignis-2025/",
-"en": "/en/rackets/alkemia-ignis-2025/",
-"es": "/es/palas/alkemia-ignis-2025/",
-"fr": "/fr/raquettes/alkemia-ignis-2025/"
-}
-},
-{
 "path": "/fr/raquettes/alkemia-ignis-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-ignis-2026/",
@@ -23877,30 +21735,12 @@
 }
 },
 {
-"path": "/fr/raquettes/alkemia-tenebris-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-tenebris-2025/",
-"en": "/en/rackets/alkemia-tenebris-2025/",
-"es": "/es/palas/alkemia-tenebris-2025/",
-"fr": "/fr/raquettes/alkemia-tenebris-2025/"
-}
-},
-{
 "path": "/fr/raquettes/alkemia-tenebris-2026/",
 "alt": {
 "it": "/it/racchette/alkemia-tenebris-2026/",
 "en": "/en/rackets/alkemia-tenebris-2026/",
 "es": "/es/palas/alkemia-tenebris-2026/",
 "fr": "/fr/raquettes/alkemia-tenebris-2026/"
-}
-},
-{
-"path": "/fr/raquettes/alkemia-terra-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-terra-2025/",
-"en": "/en/rackets/alkemia-terra-2025/",
-"es": "/es/palas/alkemia-terra-2025/",
-"fr": "/fr/raquettes/alkemia-terra-2025/"
 }
 },
 {
@@ -23919,15 +21759,6 @@
 "en": "/en/rackets/alkemia-thunder-2025/",
 "es": "/es/palas/alkemia-thunder-2025/",
 "fr": "/fr/raquettes/alkemia-thunder-2025/"
-}
-},
-{
-"path": "/fr/raquettes/alkemia-vento-2025/",
-"alt": {
-"it": "/it/racchette/alkemia-vento-2025/",
-"en": "/en/rackets/alkemia-vento-2025/",
-"es": "/es/palas/alkemia-vento-2025/",
-"fr": "/fr/raquettes/alkemia-vento-2025/"
 }
 },
 {
@@ -24063,15 +21894,6 @@
 "en": "/en/rackets/babolat-counter-x-crest-2026/",
 "es": "/es/palas/babolat-counter-x-crest-2026/",
 "fr": "/fr/raquettes/babolat-counter-x-crest-2026/"
-}
-},
-{
-"path": "/fr/raquettes/babolat-lamborghini-bl-002-2025/",
-"alt": {
-"it": "/it/racchette/babolat-lamborghini-bl-002-2025/",
-"en": "/en/rackets/babolat-lamborghini-bl-002-2025/",
-"es": "/es/palas/babolat-lamborghini-bl-002-2025/",
-"fr": "/fr/raquettes/babolat-lamborghini-bl-002-2025/"
 }
 },
 {
@@ -24255,15 +22077,6 @@
 }
 },
 {
-"path": "/fr/raquettes/black-crown-hurricane-comfort-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-comfort-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-comfort-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-comfort-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-comfort-4-0-2026/"
-}
-},
-{
 "path": "/fr/raquettes/black-crown-hurricane-comfort-4-0-2027/",
 "alt": {
 "it": "/it/racchette/black-crown-hurricane-comfort-4-0-2027/",
@@ -24279,15 +22092,6 @@
 "en": "/en/rackets/black-crown-hurricane-pro-3-0-2025/",
 "es": "/es/palas/black-crown-hurricane-pro-3-0-2025/",
 "fr": "/fr/raquettes/black-crown-hurricane-pro-3-0-2025/"
-}
-},
-{
-"path": "/fr/raquettes/black-crown-hurricane-pro-4-0-2026/",
-"alt": {
-"it": "/it/racchette/black-crown-hurricane-pro-4-0-2026/",
-"en": "/en/rackets/black-crown-hurricane-pro-4-0-2026/",
-"es": "/es/palas/black-crown-hurricane-pro-4-0-2026/",
-"fr": "/fr/raquettes/black-crown-hurricane-pro-4-0-2026/"
 }
 },
 {
@@ -24498,15 +22302,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-flow-legend-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-flow-legend-2026/",
-"en": "/en/rackets/bullpadel-flow-legend-2026/",
-"es": "/es/palas/bullpadel-flow-legend-2026/",
-"fr": "/fr/raquettes/bullpadel-flow-legend-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-flow-legend-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-flow-legend-2027/",
@@ -24543,15 +22338,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-hack-04-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-2025/",
-"en": "/en/rackets/bullpadel-hack-04-2025/",
-"es": "/es/palas/bullpadel-hack-04-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-2025/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-hack-04-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-04-2026/",
@@ -24567,15 +22353,6 @@
 "en": "/en/rackets/bullpadel-hack-04-comfort-2026/",
 "es": "/es/palas/bullpadel-hack-04-comfort-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-04-comfort-2026/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-hack-04-hybrid-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-04-hybrid-2025/",
-"en": "/en/rackets/bullpadel-hack-04-hybrid-2025/",
-"es": "/es/palas/bullpadel-hack-04-hybrid-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-04-hybrid-2025/"
 }
 },
 {
@@ -24642,39 +22419,12 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-hack-junior-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-hack-junior-2025/",
-"en": "/en/rackets/bullpadel-hack-junior-2025/",
-"es": "/es/palas/bullpadel-hack-junior-2025/",
-"fr": "/fr/raquettes/bullpadel-hack-junior-2025/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-hack-junior-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-hack-junior-2026/",
 "en": "/en/rackets/bullpadel-hack-junior-2026/",
 "es": "/es/palas/bullpadel-hack-junior-2026/",
 "fr": "/fr/raquettes/bullpadel-hack-junior-2026/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-icon-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2025/",
-"en": "/en/rackets/bullpadel-icon-2025/",
-"es": "/es/palas/bullpadel-icon-2025/",
-"fr": "/fr/raquettes/bullpadel-icon-2025/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-icon-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-icon-2026/",
-"en": "/en/rackets/bullpadel-icon-2026/",
-"es": "/es/palas/bullpadel-icon-2026/",
-"fr": "/fr/raquettes/bullpadel-icon-2026/"
 }
 },
 {
@@ -24705,15 +22455,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-indiga-boy-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-boy-2026/",
-"en": "/en/rackets/bullpadel-indiga-boy-2026/",
-"es": "/es/palas/bullpadel-indiga-boy-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-boy-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-indiga-boy-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-boy-2027/",
@@ -24732,30 +22473,12 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-indiga-ctr-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-ctr-2025/",
-"en": "/en/rackets/bullpadel-indiga-ctr-2025/",
-"es": "/es/palas/bullpadel-indiga-ctr-2025/",
-"fr": "/fr/raquettes/bullpadel-indiga-ctr-2025/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-indiga-ctr-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-indiga-ctr-2026/",
 "en": "/en/rackets/bullpadel-indiga-ctr-2026/",
 "es": "/es/palas/bullpadel-indiga-ctr-2026/",
 "fr": "/fr/raquettes/bullpadel-indiga-ctr-2026/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-indiga-girl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-indiga-girl-2026/",
-"en": "/en/rackets/bullpadel-indiga-girl-2026/",
-"es": "/es/palas/bullpadel-indiga-girl-2026/",
-"fr": "/fr/raquettes/bullpadel-indiga-girl-2026/"
 }
 },
 {
@@ -24804,15 +22527,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-ionic-control-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-control-2025/",
-"en": "/en/rackets/bullpadel-ionic-control-2025/",
-"es": "/es/palas/bullpadel-ionic-control-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-control-2025/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-ionic-control-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-control-2026/",
@@ -24822,30 +22536,12 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-ionic-light-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-light-2025/",
-"en": "/en/rackets/bullpadel-ionic-light-2025/",
-"es": "/es/palas/bullpadel-ionic-light-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-light-2025/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-ionic-light-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-ionic-light-2026/",
 "en": "/en/rackets/bullpadel-ionic-light-2026/",
 "es": "/es/palas/bullpadel-ionic-light-2026/",
 "fr": "/fr/raquettes/bullpadel-ionic-light-2026/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-ionic-power-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-ionic-power-2025/",
-"en": "/en/rackets/bullpadel-ionic-power-2025/",
-"es": "/es/palas/bullpadel-ionic-power-2025/",
-"fr": "/fr/raquettes/bullpadel-ionic-power-2025/"
 }
 },
 {
@@ -24867,15 +22563,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-neuron-02-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-2026/",
-"es": "/es/palas/bullpadel-neuron-02-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-neuron-02-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-neuron-02-2027/",
@@ -24891,15 +22578,6 @@
 "en": "/en/rackets/bullpadel-neuron-02-cloud-2026/",
 "es": "/es/palas/bullpadel-neuron-02-cloud-2026/",
 "fr": "/fr/raquettes/bullpadel-neuron-02-cloud-2026/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-neuron-02-edge-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-neuron-02-edge-2026/",
-"en": "/en/rackets/bullpadel-neuron-02-edge-2026/",
-"es": "/es/palas/bullpadel-neuron-02-edge-2026/",
-"fr": "/fr/raquettes/bullpadel-neuron-02-edge-2026/"
 }
 },
 {
@@ -24957,15 +22635,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-pearl-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-pearl-2026/",
-"en": "/en/rackets/bullpadel-pearl-2026/",
-"es": "/es/palas/bullpadel-pearl-2026/",
-"fr": "/fr/raquettes/bullpadel-pearl-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-pearl-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-pearl-2027/",
@@ -25020,15 +22689,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-vertex-05-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-2026/",
-"es": "/es/palas/bullpadel-vertex-05-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-vertex-05-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-2027/",
@@ -25047,15 +22707,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-vertex-05-geo-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-geo-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-geo-2026/",
-"es": "/es/palas/bullpadel-vertex-05-geo-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-geo-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-vertex-05-geo-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-geo-2027/",
@@ -25065,30 +22716,12 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-vertex-05-hybrid-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-hybrid-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-hybrid-2026/",
-"es": "/es/palas/bullpadel-vertex-05-hybrid-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-vertex-05-hybrid-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-vertex-05-hybrid-2027/",
 "en": "/en/rackets/bullpadel-vertex-05-hybrid-2027/",
 "es": "/es/palas/bullpadel-vertex-05-hybrid-2027/",
 "fr": "/fr/raquettes/bullpadel-vertex-05-hybrid-2027/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-vertex-05-w-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-vertex-05-w-2026/",
-"en": "/en/rackets/bullpadel-vertex-05-w-2026/",
-"es": "/es/palas/bullpadel-vertex-05-w-2026/",
-"fr": "/fr/raquettes/bullpadel-vertex-05-w-2026/"
 }
 },
 {
@@ -25146,15 +22779,6 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-wonder-2026/",
-"alt": {
-"it": "/it/racchette/bullpadel-wonder-2026/",
-"en": "/en/rackets/bullpadel-wonder-2026/",
-"es": "/es/palas/bullpadel-wonder-2026/",
-"fr": "/fr/raquettes/bullpadel-wonder-2026/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-wonder-2027/",
 "alt": {
 "it": "/it/racchette/bullpadel-wonder-2027/",
@@ -25182,30 +22806,12 @@
 }
 },
 {
-"path": "/fr/raquettes/bullpadel-xplo-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-2025/",
-"en": "/en/rackets/bullpadel-xplo-2025/",
-"es": "/es/palas/bullpadel-xplo-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-2025/"
-}
-},
-{
 "path": "/fr/raquettes/bullpadel-xplo-2026/",
 "alt": {
 "it": "/it/racchette/bullpadel-xplo-2026/",
 "en": "/en/rackets/bullpadel-xplo-2026/",
 "es": "/es/palas/bullpadel-xplo-2026/",
 "fr": "/fr/raquettes/bullpadel-xplo-2026/"
-}
-},
-{
-"path": "/fr/raquettes/bullpadel-xplo-comfort-2025/",
-"alt": {
-"it": "/it/racchette/bullpadel-xplo-comfort-2025/",
-"en": "/en/rackets/bullpadel-xplo-comfort-2025/",
-"es": "/es/palas/bullpadel-xplo-comfort-2025/",
-"fr": "/fr/raquettes/bullpadel-xplo-comfort-2025/"
 }
 },
 {
@@ -25974,30 +23580,12 @@
 }
 },
 {
-"path": "/fr/raquettes/head-bolt-2025/",
-"alt": {
-"it": "/it/racchette/head-bolt-2025/",
-"en": "/en/rackets/head-bolt-2025/",
-"es": "/es/palas/head-bolt-2025/",
-"fr": "/fr/raquettes/head-bolt-2025/"
-}
-},
-{
 "path": "/fr/raquettes/head-bolt-2026/",
 "alt": {
 "it": "/it/racchette/head-bolt-2026/",
 "en": "/en/rackets/head-bolt-2026/",
 "es": "/es/palas/head-bolt-2026/",
 "fr": "/fr/raquettes/head-bolt-2026/"
-}
-},
-{
-"path": "/fr/raquettes/head-coello-junior-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-junior-2025/",
-"en": "/en/rackets/head-coello-junior-2025/",
-"es": "/es/palas/head-coello-junior-2025/",
-"fr": "/fr/raquettes/head-coello-junior-2025/"
 }
 },
 {
@@ -26010,30 +23598,12 @@
 }
 },
 {
-"path": "/fr/raquettes/head-coello-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-motion-2025/",
-"en": "/en/rackets/head-coello-motion-2025/",
-"es": "/es/palas/head-coello-motion-2025/",
-"fr": "/fr/raquettes/head-coello-motion-2025/"
-}
-},
-{
 "path": "/fr/raquettes/head-coello-motion-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-motion-2026/",
 "en": "/en/rackets/head-coello-motion-2026/",
 "es": "/es/palas/head-coello-motion-2026/",
 "fr": "/fr/raquettes/head-coello-motion-2026/"
-}
-},
-{
-"path": "/fr/raquettes/head-coello-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-pro-2025/",
-"en": "/en/rackets/head-coello-pro-2025/",
-"es": "/es/palas/head-coello-pro-2025/",
-"fr": "/fr/raquettes/head-coello-pro-2025/"
 }
 },
 {
@@ -26046,30 +23616,12 @@
 }
 },
 {
-"path": "/fr/raquettes/head-coello-team-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-team-2025/",
-"en": "/en/rackets/head-coello-team-2025/",
-"es": "/es/palas/head-coello-team-2025/",
-"fr": "/fr/raquettes/head-coello-team-2025/"
-}
-},
-{
 "path": "/fr/raquettes/head-coello-team-2026/",
 "alt": {
 "it": "/it/racchette/head-coello-team-2026/",
 "en": "/en/rackets/head-coello-team-2026/",
 "es": "/es/palas/head-coello-team-2026/",
 "fr": "/fr/raquettes/head-coello-team-2026/"
-}
-},
-{
-"path": "/fr/raquettes/head-coello-vibe-2025/",
-"alt": {
-"it": "/it/racchette/head-coello-vibe-2025/",
-"en": "/en/rackets/head-coello-vibe-2025/",
-"es": "/es/palas/head-coello-vibe-2025/",
-"fr": "/fr/raquettes/head-coello-vibe-2025/"
 }
 },
 {
@@ -26109,15 +23661,6 @@
 }
 },
 {
-"path": "/fr/raquettes/head-extreme-motion-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-motion-2026/",
-"en": "/en/rackets/head-extreme-motion-2026/",
-"es": "/es/palas/head-extreme-motion-2026/",
-"fr": "/fr/raquettes/head-extreme-motion-2026/"
-}
-},
-{
 "path": "/fr/raquettes/head-extreme-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-extreme-motion-2027/",
@@ -26142,15 +23685,6 @@
 "en": "/en/rackets/head-extreme-one-x-2026/",
 "es": "/es/palas/head-extreme-one-x-2026/",
 "fr": "/fr/raquettes/head-extreme-one-x-2026/"
-}
-},
-{
-"path": "/fr/raquettes/head-extreme-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-extreme-pro-2026/",
-"en": "/en/rackets/head-extreme-pro-2026/",
-"es": "/es/palas/head-extreme-pro-2026/",
-"fr": "/fr/raquettes/head-extreme-pro-2026/"
 }
 },
 {
@@ -26196,15 +23730,6 @@
 "en": "/en/rackets/head-gravity-motion-2027/",
 "es": "/es/palas/head-gravity-motion-2027/",
 "fr": "/fr/raquettes/head-gravity-motion-2027/"
-}
-},
-{
-"path": "/fr/raquettes/head-gravity-pro-2026/",
-"alt": {
-"it": "/it/racchette/head-gravity-pro-2026/",
-"en": "/en/rackets/head-gravity-pro-2026/",
-"es": "/es/palas/head-gravity-pro-2026/",
-"fr": "/fr/raquettes/head-gravity-pro-2026/"
 }
 },
 {
@@ -26316,15 +23841,6 @@
 }
 },
 {
-"path": "/fr/raquettes/head-speed-motion-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-motion-2025/",
-"en": "/en/rackets/head-speed-motion-2025/",
-"es": "/es/palas/head-speed-motion-2025/",
-"fr": "/fr/raquettes/head-speed-motion-2025/"
-}
-},
-{
 "path": "/fr/raquettes/head-speed-motion-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-motion-2027/",
@@ -26352,15 +23868,6 @@
 }
 },
 {
-"path": "/fr/raquettes/head-speed-pro-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-2025/",
-"en": "/en/rackets/head-speed-pro-2025/",
-"es": "/es/palas/head-speed-pro-2025/",
-"fr": "/fr/raquettes/head-speed-pro-2025/"
-}
-},
-{
 "path": "/fr/raquettes/head-speed-pro-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-2027/",
@@ -26370,39 +23877,12 @@
 }
 },
 {
-"path": "/fr/raquettes/head-speed-pro-x-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-pro-x-2025/",
-"en": "/en/rackets/head-speed-pro-x-2025/",
-"es": "/es/palas/head-speed-pro-x-2025/",
-"fr": "/fr/raquettes/head-speed-pro-x-2025/"
-}
-},
-{
 "path": "/fr/raquettes/head-speed-pro-x-2027/",
 "alt": {
 "it": "/it/racchette/head-speed-pro-x-2027/",
 "en": "/en/rackets/head-speed-pro-x-2027/",
 "es": "/es/palas/head-speed-pro-x-2027/",
 "fr": "/fr/raquettes/head-speed-pro-x-2027/"
-}
-},
-{
-"path": "/fr/raquettes/head-speed-team-2025/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2025/",
-"en": "/en/rackets/head-speed-team-2025/",
-"es": "/es/palas/head-speed-team-2025/",
-"fr": "/fr/raquettes/head-speed-team-2025/"
-}
-},
-{
-"path": "/fr/raquettes/head-speed-team-2026/",
-"alt": {
-"it": "/it/racchette/head-speed-team-2026/",
-"en": "/en/rackets/head-speed-team-2026/",
-"es": "/es/palas/head-speed-team-2026/",
-"fr": "/fr/raquettes/head-speed-team-2026/"
 }
 },
 {
@@ -26475,15 +23955,6 @@
 "en": "/en/rackets/joma-blast-pro-sft-2026/",
 "es": "/es/palas/joma-blast-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-blast-pro-sft-2026/"
-}
-},
-{
-"path": "/fr/raquettes/joma-blast-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-blast-pro-soft-2026/",
-"en": "/en/rackets/joma-blast-pro-soft-2026/",
-"es": "/es/palas/joma-blast-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-blast-pro-soft-2026/"
 }
 },
 {
@@ -26604,15 +24075,6 @@
 }
 },
 {
-"path": "/fr/raquettes/joma-slam-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-slam-pro-iconic-2026/",
-"en": "/en/rackets/joma-slam-pro-iconic-2026/",
-"es": "/es/palas/joma-slam-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-slam-pro-iconic-2026/"
-}
-},
-{
 "path": "/fr/raquettes/joma-slam-pro-iconic-2027/",
 "alt": {
 "it": "/it/racchette/joma-slam-pro-iconic-2027/",
@@ -26646,15 +24108,6 @@
 "en": "/en/rackets/joma-tournament-flex-2025/",
 "es": "/es/palas/joma-tournament-flex-2025/",
 "fr": "/fr/raquettes/joma-tournament-flex-2025/"
-}
-},
-{
-"path": "/fr/raquettes/joma-tournament-pro-iconic-2026/",
-"alt": {
-"it": "/it/racchette/joma-tournament-pro-iconic-2026/",
-"en": "/en/rackets/joma-tournament-pro-iconic-2026/",
-"es": "/es/palas/joma-tournament-pro-iconic-2026/",
-"fr": "/fr/raquettes/joma-tournament-pro-iconic-2026/"
 }
 },
 {
@@ -26709,15 +24162,6 @@
 "en": "/en/rackets/joma-valkiria-pro-sft-2026/",
 "es": "/es/palas/joma-valkiria-pro-sft-2026/",
 "fr": "/fr/raquettes/joma-valkiria-pro-sft-2026/"
-}
-},
-{
-"path": "/fr/raquettes/joma-valkiria-pro-soft-2026/",
-"alt": {
-"it": "/it/racchette/joma-valkiria-pro-soft-2026/",
-"en": "/en/rackets/joma-valkiria-pro-soft-2026/",
-"es": "/es/palas/joma-valkiria-pro-soft-2026/",
-"fr": "/fr/raquettes/joma-valkiria-pro-soft-2026/"
 }
 },
 {
@@ -27207,15 +24651,6 @@
 }
 },
 {
-"path": "/fr/raquettes/nox-at10-genius-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-18k-alum-2025/"
-}
-},
-{
 "path": "/fr/raquettes/nox-at10-genius-18k-alum-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-genius-18k-alum-2026/",
@@ -27240,15 +24675,6 @@
 "en": "/en/rackets/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "es": "/es/palas/nox-at10-genius-attack-12k-alum-xtrem-2026/",
 "fr": "/fr/raquettes/nox-at10-genius-attack-12k-alum-xtrem-2026/"
-}
-},
-{
-"path": "/fr/raquettes/nox-at10-genius-attack-18k-alum-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-genius-attack-18k-alum-2025/",
-"en": "/en/rackets/nox-at10-genius-attack-18k-alum-2025/",
-"es": "/es/palas/nox-at10-genius-attack-18k-alum-2025/",
-"fr": "/fr/raquettes/nox-at10-genius-attack-18k-alum-2025/"
 }
 },
 {
@@ -27324,15 +24750,6 @@
 }
 },
 {
-"path": "/fr/raquettes/nox-at10-pro-cup-hard-2025/",
-"alt": {
-"it": "/it/racchette/nox-at10-pro-cup-hard-2025/",
-"en": "/en/rackets/nox-at10-pro-cup-hard-2025/",
-"es": "/es/palas/nox-at10-pro-cup-hard-2025/",
-"fr": "/fr/raquettes/nox-at10-pro-cup-hard-2025/"
-}
-},
-{
 "path": "/fr/raquettes/nox-at10-pro-cup-hard-2026/",
 "alt": {
 "it": "/it/racchette/nox-at10-pro-cup-hard-2026/",
@@ -27387,15 +24804,6 @@
 }
 },
 {
-"path": "/fr/raquettes/nox-equation-hard-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-hard-advanced-2026/",
-"en": "/en/rackets/nox-equation-hard-advanced-2026/",
-"es": "/es/palas/nox-equation-hard-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-hard-advanced-2026/"
-}
-},
-{
 "path": "/fr/raquettes/nox-equation-hard-advanced-2027/",
 "alt": {
 "it": "/it/racchette/nox-equation-hard-advanced-2027/",
@@ -27411,15 +24819,6 @@
 "en": "/en/rackets/nox-equation-light-woman-2025/",
 "es": "/es/palas/nox-equation-light-woman-2025/",
 "fr": "/fr/raquettes/nox-equation-light-woman-2025/"
-}
-},
-{
-"path": "/fr/raquettes/nox-equation-soft-advanced-2026/",
-"alt": {
-"it": "/it/racchette/nox-equation-soft-advanced-2026/",
-"en": "/en/rackets/nox-equation-soft-advanced-2026/",
-"es": "/es/palas/nox-equation-soft-advanced-2026/",
-"fr": "/fr/raquettes/nox-equation-soft-advanced-2026/"
 }
 },
 {
@@ -27693,15 +25092,6 @@
 }
 },
 {
-"path": "/fr/raquettes/nox-ventus-hybrid-12k-lite-2026/",
-"alt": {
-"it": "/it/racchette/nox-ventus-hybrid-12k-lite-2026/",
-"en": "/en/rackets/nox-ventus-hybrid-12k-lite-2026/",
-"es": "/es/palas/nox-ventus-hybrid-12k-lite-2026/",
-"fr": "/fr/raquettes/nox-ventus-hybrid-12k-lite-2026/"
-}
-},
-{
 "path": "/fr/raquettes/nox-ventus-hybrid-12k-lite-2027/",
 "alt": {
 "it": "/it/racchette/nox-ventus-hybrid-12k-lite-2027/",
@@ -27765,30 +25155,12 @@
 }
 },
 {
-"path": "/fr/raquettes/nox-x-one-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-2025/",
-"en": "/en/rackets/nox-x-one-2025/",
-"es": "/es/palas/nox-x-one-2025/",
-"fr": "/fr/raquettes/nox-x-one-2025/"
-}
-},
-{
 "path": "/fr/raquettes/nox-x-one-2026/",
 "alt": {
 "it": "/it/racchette/nox-x-one-2026/",
 "en": "/en/rackets/nox-x-one-2026/",
 "es": "/es/palas/nox-x-one-2026/",
 "fr": "/fr/raquettes/nox-x-one-2026/"
-}
-},
-{
-"path": "/fr/raquettes/nox-x-one-silhouette-2025/",
-"alt": {
-"it": "/it/racchette/nox-x-one-silhouette-2025/",
-"en": "/en/rackets/nox-x-one-silhouette-2025/",
-"es": "/es/palas/nox-x-one-silhouette-2025/",
-"fr": "/fr/raquettes/nox-x-one-silhouette-2025/"
 }
 },
 {
@@ -27990,15 +25362,6 @@
 }
 },
 {
-"path": "/fr/raquettes/oxdog-ultimate-court-2025/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-court-2025/",
-"en": "/en/rackets/oxdog-ultimate-court-2025/",
-"es": "/es/palas/oxdog-ultimate-court-2025/",
-"fr": "/fr/raquettes/oxdog-ultimate-court-2025/"
-}
-},
-{
 "path": "/fr/raquettes/oxdog-ultimate-court-2026/",
 "alt": {
 "it": "/it/racchette/oxdog-ultimate-court-2026/",
@@ -28032,15 +25395,6 @@
 "en": "/en/rackets/oxdog-ultimate-pro-2026/",
 "es": "/es/palas/oxdog-ultimate-pro-2026/",
 "fr": "/fr/raquettes/oxdog-ultimate-pro-2026/"
-}
-},
-{
-"path": "/fr/raquettes/oxdog-ultimate-pro-light-2026/",
-"alt": {
-"it": "/it/racchette/oxdog-ultimate-pro-light-2026/",
-"en": "/en/rackets/oxdog-ultimate-pro-light-2026/",
-"es": "/es/palas/oxdog-ultimate-pro-light-2026/",
-"fr": "/fr/raquettes/oxdog-ultimate-pro-light-2026/"
 }
 },
 {
@@ -28467,15 +25821,6 @@
 }
 },
 {
-"path": "/fr/raquettes/royal-padel-fury-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-fury-2025/",
-"en": "/en/rackets/royal-padel-fury-2025/",
-"es": "/es/palas/royal-padel-fury-2025/",
-"fr": "/fr/raquettes/royal-padel-fury-2025/"
-}
-},
-{
 "path": "/fr/raquettes/royal-padel-fury-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-fury-2026/",
@@ -28530,30 +25875,12 @@
 }
 },
 {
-"path": "/fr/raquettes/royal-padel-r-ace-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-2025/",
-"en": "/en/rackets/royal-padel-r-ace-2025/",
-"es": "/es/palas/royal-padel-r-ace-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-2025/"
-}
-},
-{
 "path": "/fr/raquettes/royal-padel-r-ace-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-r-ace-2026/",
 "en": "/en/rackets/royal-padel-r-ace-2026/",
 "es": "/es/palas/royal-padel-r-ace-2026/",
 "fr": "/fr/raquettes/royal-padel-r-ace-2026/"
-}
-},
-{
-"path": "/fr/raquettes/royal-padel-r-ace-light-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-r-ace-light-2025/",
-"en": "/en/rackets/royal-padel-r-ace-light-2025/",
-"es": "/es/palas/royal-padel-r-ace-light-2025/",
-"fr": "/fr/raquettes/royal-padel-r-ace-light-2025/"
 }
 },
 {
@@ -28602,15 +25929,6 @@
 }
 },
 {
-"path": "/fr/raquettes/royal-padel-whip-extreme-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-extreme-2025/",
-"en": "/en/rackets/royal-padel-whip-extreme-2025/",
-"es": "/es/palas/royal-padel-whip-extreme-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-extreme-2025/"
-}
-},
-{
 "path": "/fr/raquettes/royal-padel-whip-extreme-2026/",
 "alt": {
 "it": "/it/racchette/royal-padel-whip-extreme-2026/",
@@ -28635,15 +25953,6 @@
 "en": "/en/rackets/royal-padel-whip-light-2026/",
 "es": "/es/palas/royal-padel-whip-light-2026/",
 "fr": "/fr/raquettes/royal-padel-whip-light-2026/"
-}
-},
-{
-"path": "/fr/raquettes/royal-padel-whip-polietileno-2025/",
-"alt": {
-"it": "/it/racchette/royal-padel-whip-polietileno-2025/",
-"en": "/en/rackets/royal-padel-whip-polietileno-2025/",
-"es": "/es/palas/royal-padel-whip-polietileno-2025/",
-"fr": "/fr/raquettes/royal-padel-whip-polietileno-2025/"
 }
 },
 {
@@ -28980,15 +26289,6 @@
 }
 },
 {
-"path": "/fr/raquettes/siux-diablo-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-diablo-pro-2026/",
-"en": "/en/rackets/siux-diablo-pro-2026/",
-"es": "/es/palas/siux-diablo-pro-2026/",
-"fr": "/fr/raquettes/siux-diablo-pro-2026/"
-}
-},
-{
 "path": "/fr/raquettes/siux-diablo-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-diablo-pro-2027/",
@@ -29025,15 +26325,6 @@
 }
 },
 {
-"path": "/fr/raquettes/siux-electra-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-elite-2026/",
-"en": "/en/rackets/siux-electra-elite-2026/",
-"es": "/es/palas/siux-electra-elite-2026/",
-"fr": "/fr/raquettes/siux-electra-elite-2026/"
-}
-},
-{
 "path": "/fr/raquettes/siux-electra-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-electra-elite-2027/",
@@ -29058,15 +26349,6 @@
 "en": "/en/rackets/siux-electra-go-2025/",
 "es": "/es/palas/siux-electra-go-2025/",
 "fr": "/fr/raquettes/siux-electra-go-2025/"
-}
-},
-{
-"path": "/fr/raquettes/siux-electra-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-electra-pro-2026/",
-"en": "/en/rackets/siux-electra-pro-2026/",
-"es": "/es/palas/siux-electra-pro-2026/",
-"fr": "/fr/raquettes/siux-electra-pro-2026/"
 }
 },
 {
@@ -29115,15 +26397,6 @@
 }
 },
 {
-"path": "/fr/raquettes/siux-fenix-elite-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-elite-2026/",
-"en": "/en/rackets/siux-fenix-elite-2026/",
-"es": "/es/palas/siux-fenix-elite-2026/",
-"fr": "/fr/raquettes/siux-fenix-elite-2026/"
-}
-},
-{
 "path": "/fr/raquettes/siux-fenix-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-fenix-elite-2027/",
@@ -29139,15 +26412,6 @@
 "en": "/en/rackets/siux-fenix-elite-5-2025/",
 "es": "/es/palas/siux-fenix-elite-5-2025/",
 "fr": "/fr/raquettes/siux-fenix-elite-5-2025/"
-}
-},
-{
-"path": "/fr/raquettes/siux-fenix-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-fenix-pro-2026/",
-"en": "/en/rackets/siux-fenix-pro-2026/",
-"es": "/es/palas/siux-fenix-pro-2026/",
-"fr": "/fr/raquettes/siux-fenix-pro-2026/"
 }
 },
 {
@@ -29241,15 +26505,6 @@
 }
 },
 {
-"path": "/fr/raquettes/siux-pegasus-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-pegasus-pro-2026/",
-"en": "/en/rackets/siux-pegasus-pro-2026/",
-"es": "/es/palas/siux-pegasus-pro-2026/",
-"fr": "/fr/raquettes/siux-pegasus-pro-2026/"
-}
-},
-{
 "path": "/fr/raquettes/siux-pegasus-pro-2027/",
 "alt": {
 "it": "/it/racchette/siux-pegasus-pro-2027/",
@@ -29340,15 +26595,6 @@
 }
 },
 {
-"path": "/fr/raquettes/siux-valkiria-elite-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-elite-2025/",
-"en": "/en/rackets/siux-valkiria-elite-2025/",
-"es": "/es/palas/siux-valkiria-elite-2025/",
-"fr": "/fr/raquettes/siux-valkiria-elite-2025/"
-}
-},
-{
 "path": "/fr/raquettes/siux-valkiria-elite-2027/",
 "alt": {
 "it": "/it/racchette/siux-valkiria-elite-2027/",
@@ -29364,24 +26610,6 @@
 "en": "/en/rackets/siux-valkiria-go-2025/",
 "es": "/es/palas/siux-valkiria-go-2025/",
 "fr": "/fr/raquettes/siux-valkiria-go-2025/"
-}
-},
-{
-"path": "/fr/raquettes/siux-valkiria-pro-2025/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2025/",
-"en": "/en/rackets/siux-valkiria-pro-2025/",
-"es": "/es/palas/siux-valkiria-pro-2025/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2025/"
-}
-},
-{
-"path": "/fr/raquettes/siux-valkiria-pro-2026/",
-"alt": {
-"it": "/it/racchette/siux-valkiria-pro-2026/",
-"en": "/en/rackets/siux-valkiria-pro-2026/",
-"es": "/es/palas/siux-valkiria-pro-2026/",
-"fr": "/fr/raquettes/siux-valkiria-pro-2026/"
 }
 },
 {
@@ -29571,15 +26799,6 @@
 "en": "/en/rackets/starvie-basalto-soft-2025/",
 "es": "/es/palas/starvie-basalto-soft-2025/",
 "fr": "/fr/raquettes/starvie-basalto-soft-2025/"
-}
-},
-{
-"path": "/fr/raquettes/starvie-black-titan-2026/",
-"alt": {
-"it": "/it/racchette/starvie-black-titan-2026/",
-"en": "/en/rackets/starvie-black-titan-2026/",
-"es": "/es/palas/starvie-black-titan-2026/",
-"fr": "/fr/raquettes/starvie-black-titan-2026/"
 }
 },
 {
@@ -29817,15 +27036,6 @@
 }
 },
 {
-"path": "/fr/raquettes/starvie-triton-balance-plus-2026/",
-"alt": {
-"it": "/it/racchette/starvie-triton-balance-plus-2026/",
-"en": "/en/rackets/starvie-triton-balance-plus-2026/",
-"es": "/es/palas/starvie-triton-balance-plus-2026/",
-"fr": "/fr/raquettes/starvie-triton-balance-plus-2026/"
-}
-},
-{
 "path": "/fr/raquettes/starvie-triton-balance-plus-2027/",
 "alt": {
 "it": "/it/racchette/starvie-triton-balance-plus-2027/",
@@ -30012,15 +27222,6 @@
 "en": "/en/rackets/tecnifibre-curva-power-2026/",
 "es": "/es/palas/tecnifibre-curva-power-2026/",
 "fr": "/fr/raquettes/tecnifibre-curva-power-2026/"
-}
-},
-{
-"path": "/fr/raquettes/tecnifibre-curva-soft-2026/",
-"alt": {
-"it": "/it/racchette/tecnifibre-curva-soft-2026/",
-"en": "/en/rackets/tecnifibre-curva-soft-2026/",
-"es": "/es/palas/tecnifibre-curva-soft-2026/",
-"fr": "/fr/raquettes/tecnifibre-curva-soft-2026/"
 }
 },
 {
@@ -30516,15 +27717,6 @@
 "en": "/en/rackets/vibor-a-yarara-evo-pro-2027/",
 "es": "/es/palas/vibor-a-yarara-evo-pro-2027/",
 "fr": "/fr/raquettes/vibor-a-yarara-evo-pro-2027/"
-}
-},
-{
-"path": "/fr/raquettes/vibor-a-yarara-pro-2025/",
-"alt": {
-"it": "/it/racchette/vibor-a-yarara-pro-2025/",
-"en": "/en/rackets/vibor-a-yarara-pro-2025/",
-"es": "/es/palas/vibor-a-yarara-pro-2025/",
-"fr": "/fr/raquettes/vibor-a-yarara-pro-2025/"
 }
 },
 {

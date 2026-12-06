@@ -161,27 +161,12 @@ def faq(d, n, db):
                    L(f"Ha forma {fo}. ", f"It has a {fo} shape. ", f"Tiene forma {fo}. ", f"Elle a une forme {fo}. ") + spieg))
     altre = [o for o in db if o["marca"] == n["marca"] and o["modello"] == n["modello"] and o["anno"] != n["anno"]]
     if altre:
-        o = altre[0]
-        diffs = []
-        for k, lab in (("peso", L("peso", "weight", "peso", "poids")), ("forma", L("forma", "shape", "forma", "forme")),
-                       ("superficie", L("superficie", "face", "cara", "surface")), ("nucleo", L("nucleo", "core", "núcleo", "noyau"))):
-            a, b = n.get(k), o.get(k)
-            if a and b and str(a).lower() != str(b).lower():
-                if k == "forma":
-                    a, b = FORMA(a), FORMA(b)
-                else:
-                    a, b = tr(a), tr(b)
-                diffs.append(L(f"{lab} {b} nella {o['anno']} contro {a} nella {n['anno']}",
-                               f"{lab} {b} on the {o['anno']} versus {a} on the {n['anno']}",
-                               f"{lab} {b} en la {o['anno']} frente a {a} en la {n['anno']}", f"{lab} {b} sur la {o['anno']} contre {a} sur la {n['anno']}"))
-        txt = (L("Differenze dichiarate: ", "Declared differences: ", "Diferencias declaradas: ", "Différences déclarées : ") + "; ".join(diffs) + ".") if diffs else \
-            L("Sulla carta i dati che abbiamo coincidono; le differenze sono nei dettagli costruttivi e nel design.",
-              "On paper the data we have are the same; the differences are in construction details and design.",
-              "Sobre el papel los datos que tenemos coinciden; las diferencias están en los detalles de construcción y en el diseño.", "Sur le papier, les données dont nous disposons sont identiques ; les différences tiennent aux détails de construction et au design.")
+        o = sorted(altre, key=lambda x: -x["anno"])[0]
+        txt = differenze(n, o)
         qa.append((L(f"Che differenza c'è tra la {sh} e la {o['modello']} {o['anno']}?",
                      f"What is the difference between the {sh} and the {o['modello']} {o['anno']}?",
                      f"¿Qué diferencia hay entre la {sh} y la {o['modello']} {o['anno']}?", f"Quelle différence entre la {sh} et la {o['modello']} {o['anno']} ?"),
-                   txt + L(" Confronto completo nella pagina dedicata.", " Full comparison on the dedicated page.", " Comparación completa en la página dedicada.", " Comparaison complète sur la page dédiée.")))
+                   txt + L(" Le trovi una sotto l'altra in questa pagina.", " You will find both on this page.", " Encontrarás las dos en esta página.", " Vous trouverez les deux sur cette page.")))
     fq = A.faq(d["slug"], sh)
     if fq:
         qa.insert(min(2, len(qa)), fq)
@@ -192,6 +177,65 @@ def faq(d, n, db):
                      f"The indicative list price is {pr}; online shops often sell it at a discount.",
                      f"El precio de lista orientativo es {pr}; en las tiendas online suele encontrarse rebajada.", f"Le prix public indicatif est de {pr} ; les boutiques en ligne la proposent souvent en promotion.")))
     return qa[:6]
+
+
+def differenze(n, o):
+    """Frase con le differenze dichiarate tra due anni dello stesso modello."""
+    diffs = []
+    for k, lab in (("peso", L("peso", "weight", "peso", "poids")), ("forma", L("forma", "shape", "forma", "forme")),
+                   ("superficie", L("superficie", "face", "cara", "surface")), ("nucleo", L("nucleo", "core", "núcleo", "noyau"))):
+        a, b = n.get(k), o.get(k)
+        if a and b and str(a).lower() != str(b).lower():
+            if k == "forma":
+                a, b = FORMA(a), FORMA(b)
+            else:
+                a, b = tr(a), tr(b)
+            diffs.append(L(f"{lab} {b} nella {o['anno']} contro {a} nella {n['anno']}",
+                           f"{lab} {b} on the {o['anno']} versus {a} on the {n['anno']}",
+                           f"{lab} {b} en la {o['anno']} frente a {a} en la {n['anno']}", f"{lab} {b} sur la {o['anno']} contre {a} sur la {n['anno']}"))
+    if diffs:
+        return L("Differenze dichiarate: ", "Declared differences: ", "Diferencias declaradas: ", "Différences déclarées : ") + "; ".join(diffs) + "."
+    return L("Sulla carta i dati che abbiamo coincidono; le differenze sono nei dettagli costruttivi e nel design.",
+             "On paper the data we have are the same; the differences are in construction details and design.",
+             "Sobre el papel los datos que tenemos coinciden; las diferencias están en los detalles de construcción y en el diseño.",
+             "Sur le papier, les données dont nous disposons sont identiques ; les différences tiennent aux détails de construction et au design.")
+
+
+def versioni(n, db):
+    """Sezione con gli anni precedenti dello stesso modello (pagina unica per modello)."""
+    membri = S.modelli().get(n["slug"])
+    if not membri:
+        return "", []
+    per = {x["slug"]: x for x in db}
+    vecchi = [per[m] for m in membri[1:] if m in per]
+    blocchi = []
+    for o in vecchi:
+        od, op = o["d"], o["d"]["pagina"]
+        sho = short_of(od)
+        r = A.tutti().get(o["slug"])
+        pm = ""
+        if r:
+            pm = (f'<p><b>{L("Punteggio PadelMetrix", "PadelMetrix score", "Puntuación PadelMetrix", "Note PadelMetrix")}: {numero(r["indice"])}/10</b> · '
+                  + " · ".join(f"{A.voce_min(i)} {numero(v)}" for i, v in enumerate(r["voci"]))
+                  + (f' ({L("stimato", "estimated", "estimado", "estimé")})' if r["tipo"] == "stimato" else "") + "</p>")
+        negozi = [x for x in op.get("negozi", []) if isinstance(x, dict) and x.get("amazon")]
+        blocchi.append(f'''<div class="card" id="v{o["anno"]}" style="margin-top:14px">
+<h3 style="font-size:19px">{e(op["titolo"])}</h3>
+<p>{e(in_breve(od, o))} {e(differenze(n, o))}</p>
+{pm}
+<dl class="specs">
+{specs(op["specifiche"])}
+</dl>
+{"<div class='stores'>" + chr(10).join(store(x) for x in negozi) + "</div>" if negozi else ""}
+</div>''')
+    sh = short_of(n["d"])
+    anni = ", ".join(str(o["anno"]) for o in vecchi)
+    intro = L(f"Questa pagina riunisce tutte le versioni della {n['modello']}: sopra la {n['anno']}, qui sotto la {anni} con dati, punteggio e differenze.",
+              f"This page brings together every version of the {n['modello']}: the {n['anno']} above, the {anni} below with specs, score and differences.",
+              f"Esta página reúne todas las versiones de la {n['modello']}: arriba la {n['anno']}, aquí abajo la {anni} con datos, puntuación y diferencias.",
+              f"Cette page réunit toutes les versions de la {n['modello']} : la {n['anno']} au-dessus, la {anni} ci-dessous avec caractéristiques, note et différences.")
+    tit = L(f"{n['modello']}: le versioni precedenti", f"{n['modello']}: previous versions", f"{n['modello']}: versiones anteriores", f"{n['modello']} : versions précédentes")
+    return (f'<section class="block" id="confronto"><h2>{e(tit)}</h2><p>{e(intro)}</p>' + "".join(blocchi) + "</section>"), vecchi
 
 
 def frase_liv(k):
@@ -271,6 +315,13 @@ def render(d, n, db, pair_set):
     if len(title) > 70:
         title = L(f"{nome_completo}: scheda e opinioni", f"{nome_completo}: specs and reviews", f"{nome_completo}: ficha y opiniones", f"{nome_completo} : fiche et avis")
     qa = faq(d, n, db)
+    sez_versioni, vecchi = versioni(n, db)
+    if vecchi:
+        anni = L(" e ", " and ", " y ", " et ").join(str(o["anno"]) for o in vecchi)
+        t3 = L(f"{nome_completo} e {anni}: scheda, differenze e prezzo", f"{nome_completo} and {anni}: specs, differences, price",
+               f"{nome_completo} y {anni}: ficha, diferencias y precio", f"{nome_completo} et {anni} : fiche, différences et prix")
+        if len(t3) <= 72:
+            title = t3
     cr_html, cr_ld = crumbs([S.home_crumb(), (L("Racchette", "Rackets", "Palas", "Raquettes"), P("racchette")), (d["marca"], P("marche", n["marca_slug"])), (p["breadcrumb"], None)])
     breve = in_breve(d, n)
     prod = {"@context": "https://schema.org", "@type": "Product", "name": nome_completo, "model": d["modello"],
@@ -344,6 +395,10 @@ def render(d, n, db, pair_set):
     if n.get("tatto") and not any(str(k).lower() in ("tatto", "sensazione") for k, _ in p["specifiche"]):
         stima = L(" (stimato dalla gomma)", " (estimated from the core)", " (estimado por la goma)", " (estimé d'après la gomme)") if n.get("tatto_stima") else ""
         tatto_row = f'\n<div><dt>{L("Tatto", "Feel", "Tacto", "Toucher")}</dt><dd>{e(S.TATTI()[n["tatto"]] + stima)}</dd></div>'
+    nota_versioni = ""
+    if vecchi:
+        lk = ", ".join(f'<a href="#v{o["anno"]}">{e(short_of(o["d"]))}</a>' for o in vecchi)
+        nota_versioni = f'<p class="note" style="margin:0">{L("In questa pagina anche", "Also on this page", "En esta página también", "Aussi sur cette page")}: {lk}</p>'
     sintesi_txt = tr(p["sintesi"])
     if generata(p["sintesi"]):
         sintesi_txt = A.testo(slug, sh) or sintesi_txt
@@ -359,6 +414,7 @@ def render(d, n, db, pair_set):
 <p class="note" style="margin-top:6px">{L("Aggiornata il", "Updated on", "Actualizada el", "Mis à jour le")} {e(agg)} · {L("dati con fonti citate", "data with cited sources", "datos con fuentes citadas", "données avec sources citées")} · <a href="{P("chi-siamo")}">{L("metodo", "method", "método", "méthode")}</a></p>
 </div>
 <p class="lead" style="font-weight:600;color:var(--ink)">{e(breve)}</p>
+{nota_versioni}
 <div class="chips">{chips(p["chips"])}</div>
 <p class="lead">{e(tr(p["lead"]))}</p>
 {avviso}
@@ -412,13 +468,37 @@ def render(d, n, db, pair_set):
 {leggi}
 </section>
 
+{sez_versioni}
 {faq_html}
 <p class="note" style="padding-bottom:24px">{L("Scheda aggiornata il", "Page updated on", "Ficha actualizada el", "Page mise à jour le")} {e(agg)}.</p>
 {buybar}"""
     meta = breve + L(" Dati tecnici, opinioni e confronti.", " Specs, reviews and comparisons.", " Datos técnicos, opiniones y comparaciones.", " Fiches, avis et comparaisons.")
+    if vecchi:
+        meta = breve + L(f" Con la versione {anni} e le differenze.", f" Including the {anni} version and the differences.", f" Con la versión {anni} y las diferencias.", f" Avec la version {anni} et les différences.")
     if len(meta) > 165:
         meta = breve
     return pagina(f"{title} | PadelMetrix", meta, path, corpo, on="racchette", ld=ld, alt=alt, og=f"/og/r/{slug}.jpg")
+
+
+def redirect_modelli(db):
+    """301 dagli anni precedenti (e dai vecchi confronti anno su anno) alla pagina unica del modello; cancella le vecchie pagine."""
+    import shutil
+    from sito import confronto_slug
+    red = {}
+    for c, membri in S.modelli().items():
+        for o in membri[1:]:
+            for l in LINGUE:
+                red[P("racchette", o, l)] = P("racchette", c, l)
+        for i, a in enumerate(membri):
+            for b in membri[i + 1:]:
+                for l in LINGUE:
+                    red[P("confronta", confronto_slug(a, b), l)] = P("racchette", c, l)
+    for vecchio in red:
+        cart = ROOT / vecchio.strip("/")
+        if cart.is_dir() and (cart / "index.html").exists():
+            shutil.rmtree(cart)
+    (ROOT / "data" / "redirect_modelli.json").write_text(json.dumps(red, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
+    print(len(red), "redirect verso la pagina unica del modello")
 
 
 def main():
@@ -427,8 +507,11 @@ def main():
     for l in LINGUE:
         set_lang(l)
         for n in db:
+            if S.assorbita(n["slug"]):
+                continue
             S.scrivi(P("racchette", n["slug"]), render(n["d"], n, db, pair_set), alt=ALT("racchette", n["slug"]))
     set_lang("it")
+    redirect_modelli(db)
     (ROOT / "scripts" / "pagine_schede.json").write_text(json.dumps(S.PAGINE, indent=0), encoding="utf-8")
     print(len(db), "schede x", len(LINGUE), "lingue,", len(pair_set), "coppie di confronto")
     for l in ("en", "es"):

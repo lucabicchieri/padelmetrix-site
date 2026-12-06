@@ -379,22 +379,112 @@ def carica():
     return _DB
 
 
+# ---------------------------------------------------------------- pagina unica per modello (6 dicembre 2026)
+# Le racchette dello stesso marchio e modello in anni diversi hanno una sola pagina: quella dell'anno più recente,
+# con una sezione per ogni anno precedente (id "v<anno>"). I vecchi indirizzi vanno in 301 (worker.js + data/redirect_modelli.json).
+_MOD = {}
+
+
+def modelli():
+    """{slug_canonico: [slug più recente, slug anni precedenti...]} solo per i modelli con più anni."""
+    if _MOD:
+        return _MOD
+    gruppi = {}
+    for f in sorted(DATA.glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        if "pagina" in d:
+            gruppi.setdefault((d["marca"], d["modello"]), []).append((int(d["anno"]), d["slug"]))
+    for v in gruppi.values():
+        if len(v) > 1 and len({a for a, _ in v}) == len(v):
+            v.sort(reverse=True)
+            _MOD[v[0][1]] = [x for _, x in v]
+    return _MOD
+
+
+def canonico(slug):
+    """Slug della pagina che ospita questa racchetta (sé stessa se non è un anno precedente)."""
+    for c, membri in modelli().items():
+        if slug in membri:
+            return c
+    return slug
+
+
+def assorbita(slug):
+    """True per gli anni precedenti, che non hanno più una pagina propria."""
+    return canonico(slug) != slug
+
+
+_RX_SCHEDA = None
+
+
+def _mappa_link():
+    """{percorso vecchio: percorso nuovo con ancora} per tutte le lingue."""
+    if _MAPPA:
+        return _MAPPA
+    m = _MAPPA
+    for c, membri in modelli().items():
+        for o in membri[1:]:
+            anno = o.rsplit("-", 1)[-1]
+            for l in LINGUE:
+                m[P("racchette", o, l)] = (P("racchette", c, l), f"#v{anno}")
+        for i, a in enumerate(membri):
+            for b in membri[i + 1:]:
+                for l in LINGUE:
+                    m[P("confronta", confronto_slug(a, b), l)] = (P("racchette", c, l), "#confronto")
+    return m
+
+
+_MAPPA = {}
+
+
+def riscrivi_tutto():
+    """Applica riscrivi_link a tutte le pagine già scritte (anche quelle dei generatori che non passano da scrivi)."""
+    n = 0
+    for f in list(ROOT.glob("*/**/index.html")) + [ROOT / "index.html"]:
+        if f.parts[len(ROOT.parts)] not in LINGUE and f != ROOT / "index.html":
+            continue
+        t = f.read_text(encoding="utf-8")
+        t2 = riscrivi_link(t)
+        if t2 != t:
+            f.write_text(t2, encoding="utf-8")
+            n += 1
+    return n
+
+
+def riscrivi_link(html_txt):
+    """Porta i link alle schede degli anni precedenti sulla pagina unica del modello (con l'ancora dell'anno)."""
+    global _RX_SCHEDA
+    m = _mappa_link()
+    if not m:
+        return html_txt
+    if _RX_SCHEDA is None:
+        _RX_SCHEDA = re.compile(r'(?P<pre>' + re.escape(SITO) + r')?(?P<path>/(?:it/racchette|en/rackets|es/palas|fr/raquettes|it/confronta|en/compare|es/comparar|fr/comparer)/[a-z0-9-]+/)(?P<post>#[\w-]+)?')
+
+    def sost(x):
+        nuovo = m.get(x.group("path"))
+        if not nuovo:
+            return x.group(0)
+        if x.group("pre"):  # URL assoluto (dati strutturati, canonical): niente ancora
+            return x.group("pre") + nuovo[0]
+        return nuovo[0] + (x.group("post") or nuovo[1])
+    return _RX_SCHEDA.sub(sost, html_txt)
+
+
 def url_r(n):
     return P("racchette", n["slug"])
 
 
 def coppie(db):
-    """Coppie di confronto da pubblicare come pagine: stesso modello in anni diversi + primo simile interno."""
+    """Coppie di confronto da pubblicare come pagine: primo simile interno (gli anni dello stesso modello stanno nella pagina unica)."""
     per_slug = {n["slug"]: n for n in db}
     ks = set()
     for n in db:
-        for o in db:
-            if o is not n and o["marca"] == n["marca"] and o["modello"] == n["modello"]:
-                ks.add(tuple(sorted((n["slug"], o["slug"]))))
         for s in n["d"]["pagina"].get("simili", []):
             u = s["url"]
             if u.startswith("/racchette/"):
                 t = u.strip("/").split("/")[-1]
+                if t in per_slug and canonico(t) == canonico(n["slug"]):
+                    break  # stesso modello in un altro anno: è già nella pagina unica (niente nuovi confronti)
                 if t in per_slug:
                     ks.add(tuple(sorted((n["slug"], t))))
                     break
@@ -660,6 +750,7 @@ def tipo_fr(html_txt):
 
 def scrivi(path, html_txt, alt=None):
     import indice
+    html_txt = riscrivi_link(html_txt)
     html_txt = indice.applica(html_txt, path, alt)
     if path.startswith("/fr/"):
         html_txt = tipo_fr(html_txt)

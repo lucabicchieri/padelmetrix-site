@@ -48,3 +48,16 @@ Dopo aver aggiunto o modificato schede:
     python3 scripts/raccogli_testi.py en   # elenca i testi senza traduzione (anche: es)
 
 e aggiungi le frasi mancanti in un nuovo file `tm_pair_NN.json`. Un testo non tradotto resta in italiano.
+
+## Pagina unica per modello (dicembre 2026)
+
+Le racchette dello stesso marchio e modello in anni diversi hanno una sola pagina, quella dell'anno più recente,
+con una sezione per ogni anno precedente (ancore `#v2026`, `#v2025`, `#confronto`). Gli indirizzi dei vecchi anni e dei
+confronti anno su anno rispondono con un 301 tramite `worker.js`, che legge `data/redirect_modelli.json`
+(generato da `genera_schede.py`). I link interni vengono riscritti da `sito.riscrivi_link` (anche in `genera_sitemap.py`,
+che va lanciato per ultimo).
+
+## Punteggio PadelMetrix
+
+`python3 scripts/punteggio.py fit` ricalibra il modello (serve numpy) dopo aver aggiunto nuovi test esterni;
+i testi di analisi delle schede sono in `scripts/analisi.py`, la pagina del metodo in `genera_geo.py`.

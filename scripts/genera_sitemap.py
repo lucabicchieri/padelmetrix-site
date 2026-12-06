@@ -13,6 +13,8 @@ OGGI = "2026-10-24"
 
 
 def main():
+    import sito
+    print(sito.riscrivi_tutto(), "pagine con link portati sulla pagina unica del modello")
     voci = [{"path": f"/{l}/", "alt": {x: f"/{x}/" for x in ("it", "en", "es", "fr")}} for l in ("it", "en", "es", "fr")]
     for nome in ("pagine_schede.json", "pagine_sezioni.json", "pagine_geo.json", "pagine_legale.json", "pagine_pickleball.json", "pagine_selettore.json", "pagine_articoli.json", "pagine_offerte.json"):
         f = ROOT / "scripts" / nome

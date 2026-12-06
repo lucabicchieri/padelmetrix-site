@@ -57,8 +57,14 @@ def indicizzabile(path, alt=None):
     percorsi = {path, *((alt or {}).values())}
     con_impressioni = bool(percorsi & d["imp"])
     if sez in SEZ_SCHEDE:
-        recente = ultimo.endswith(("-2026", "-2027"))
-        return d["schede"].get(ultimo, False) or (recente and ultimo in d["amazon"]) or con_impressioni
+        import sito
+        membri = sito.modelli().get(ultimo, [ultimo])  # pagina unica: basta che un anno del modello meriti l'indice
+        for m in membri:
+            recente = m.endswith(("-2026", "-2027"))
+            vecchi = {sito.P("racchette", m, l) for l in sito.LINGUE}
+            if d["schede"].get(m, False) or (recente and m in d["amazon"]) or con_impressioni or (vecchi & d["imp"]):
+                return True
+        return False
     if sez in SEZ_CONFRONTI:
         if "-vs-" in ultimo:
             a, b = ultimo.split("-vs-", 1)
