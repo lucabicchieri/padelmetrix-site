@@ -83,6 +83,7 @@ def riga_prezzo(s):
         pz = f'<span class="pz" data-amz="{e(s["asin"])}"></span>'
     else:
         pz = '<span class="pz pz-na">' + L("prezzo sul sito", "price on site", "precio en la web", "prix sur le site") + "</span>"
+    html = html.replace('class="btn lime"', 'class="btn"')
     return html.replace('</small></div><a ', f'</small></div>{pz}<a ', 1)
 
 
@@ -103,7 +104,7 @@ CONFRONTO_JS = ("<script>(function(){var b=document.getElementById('dove');if(!b
     "Promise.all(J).then(function(){var box=b.querySelector('.stores'),rows=[].slice.call(box.querySelectorAll('.store')),min=null;"
     "rows.forEach(function(r){var el=r.querySelector('[data-euro]');r._e=el?+el.getAttribute('data-euro'):Infinity;if(el)el.textContent=fmt(r._e);if(el&&(min===null||r._e<min))min=r._e});"
     "rows.sort(function(a,c){return a._e-c._e});rows.forEach(function(r){box.appendChild(r)});"
-    "if(min!==null){var n=rows.filter(function(r){return r._e<Infinity}).length;if(n>1){var t=rows[0].querySelector('.pz');t.classList.add('best');t.insertAdjacentHTML('beforeend','<em>PLACEHOLDER_BEST</em>')}"
+    "if(min!==null){var n=rows.filter(function(r){return r._e<Infinity}).length;if(n>1){var t=rows[0].querySelector('.pz');t.classList.add('best');var a=rows[0].querySelector('a.btn');if(a)a.classList.add('lime');t.insertAdjacentHTML('beforeend','<em>PLACEHOLDER_BEST</em>')}"
     "var m=document.querySelector('[data-pzmin]');if(m)m.innerHTML='<small>" + "PLACEHOLDER_DA" + "</small> <b>'+fmt(min)+'</b>'}})})();</script>")
 
 
