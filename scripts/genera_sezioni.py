@@ -671,35 +671,147 @@ document.querySelectorAll('.gcard').forEach(function(g){g.hidden=!!c&&g.getAttri
 # ---------------------------------------------------------------- Bambini
 
 def bambini(db):
+    import re as _re
     items = [n for n in db if n["categoria"] == "junior"]
-    qa = [(L("Che racchetta da padel per un bambino di 8 anni?", "What padel racket for an 8-year-old?", "¿Qué pala de pádel para un niño de 8 años?", "Quelle raquette de padel pour un enfant de 8 ans ?"),
-           L("Indicativamente una racchetta junior rotonda tra 280 e 310 grammi, più corta di quella da adulto. Conta più l'altezza del bambino che l'età.",
-             "Roughly a round junior racket between 280 and 310 grams, shorter than an adult one. The child's height matters more than their age.",
-             "Orientativamente una pala junior redonda de entre 280 y 310 gramos, más corta que la de adulto. Cuenta más la altura del niño que la edad.", "En gros, une raquette junior ronde entre 280 et 310 grammes, plus courte qu'une raquette adulte. La taille de l'enfant compte plus que son âge.")),
+
+    def grammi(n):
+        m = _re.search(r"\d{3}", str(n.get("peso") or ""))
+        return int(m.group()) if m else None
+
+    def eta(g):
+        if g is None:
+            return "–"
+        if g < 295:
+            return L("5–8 anni", "5–8 years", "5–8 años", "5–8 ans")
+        if g < 318:
+            return L("7–10 anni", "7–10 years", "7–10 años", "7–10 ans")
+        if g < 336:
+            return L("9–12 anni", "9–12 years", "9–12 años", "9–12 ans")
+        return L("11–14 anni", "11–14 years", "11–14 años", "11–14 ans")
+
+    recenti = sorted([n for n in items if str(n["anno"]) in ("2026", "2027")], key=lambda n: (-int(n["anno"]), grammi(n) or 999, n["nome"]))
+    righe_j = "\n".join(
+        f'<tr><td><a href="{url_r(n)}">{e(n["marca"])} {e(n["nome"])}</a></td><td>{eta(grammi(n))}</td><td class="n">{e(n["peso"] or "–")}</td>'
+        f'<td class="n">{f"<span class=pzb data-pzb={e(n["asin"])}>{L("su Amazon", "on Amazon", "en Amazon", "sur Amazon")}</span>" if n.get("asin") else "–"}</td><td>{e(FORMA(n["forma"]) or "–")}</td></tr>'
+        for n in recenti)
+    tab_j = (f'<table class="tab"><thead><tr><th>{L("Modello", "Model", "Modelo", "Modèle")}</th><th>{L("Età", "Age", "Edad", "Âge")}</th><th class="n">{L("Peso", "Weight", "Peso", "Poids")}</th>'
+             f'<th class="n">{L("Prezzo", "Price", "Precio", "Prix")}</th><th>{L("Forma", "Shape", "Forma", "Forme")}</th></tr></thead><tbody>\n{righe_j}</tbody></table>')
+    con_prezzo = sum(1 for n in recenti if n.get("asin"))
+
+    rows = [(L("3–5 anni", "3–5 years", "3–5 años", "3–5 ans"), L("sotto 1,10 m", "under 1.10 m", "menos de 1,10 m", "moins de 1,10 m"), L("sotto 40 cm", "under 40 cm", "menos de 40 cm", "moins de 40 cm"), L("sotto 280 g", "under 280 g", "menos de 280 g", "moins de 280 g"), L("Rotonda", "Round", "Redonda", "Ronde"), L("Mini junior", "Mini junior", "Mini junior", "Mini junior")),
+            (L("6–8 anni", "6–8 years", "6–8 años", "6–8 ans"), "1,10–1,30 m", "40–42 cm", "280–300 g", L("Rotonda", "Round", "Redonda", "Ronde"), "Junior"),
+            (L("9–11 anni", "9–11 years", "9–11 años", "9–11 ans"), "1,30–1,45 m", "42–44 cm", "300–320 g", L("Rotonda", "Round", "Redonda", "Ronde"), "Junior"),
+            (L("12–13 anni", "12–13 years", "12–13 años", "12–13 ans"), "1,45–1,60 m", "44–45,5 cm", "320–340 g", L("Rotonda o goccia", "Round or teardrop", "Redonda o lágrima", "Ronde ou goutte d'eau"), L("Junior grande o adulto leggera", "Large junior or light adult", "Junior grande o adulto ligera", "Grande junior ou adulte légère")),
+            (L("14 anni e oltre", "14 and over", "14 años o más", "14 ans et plus"), L("oltre 1,60 m", "over 1.60 m", "más de 1,60 m", "plus de 1,60 m"), "45,5 cm", "340–360 g", L("Rotonda o goccia", "Round or teardrop", "Redonda o lágrima", "Ronde ou goutte d'eau"), L("Adulto per principianti", "Adult beginner's racket", "Adulto para principiantes", "Adulte pour débutants"))]
+    rows = [(a, b.replace(",", ".") if S.lang() == "en" else b, c.replace(",", ".") if S.lang() == "en" else c, d, f, g) for a, b, c, d, f, g in rows]
+    tab = (f'<table class="tab"><thead><tr><th>{L("Età", "Age", "Edad", "Âge")}</th><th>{L("Altezza", "Height", "Altura", "Taille")}</th><th>{L("Lunghezza", "Length", "Longitud", "Longueur")}</th>'
+           f'<th>{L("Peso", "Weight", "Peso", "Poids")}</th><th>{L("Forma", "Shape", "Forma", "Forme")}</th><th>{L("Tipo", "Type", "Tipo", "Type")}</th></tr></thead><tbody>\n'
+           + "\n".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td><td>{f}</td><td>{g}</td></tr>" for a, b, c, d, f, g in rows) + "</tbody></table>")
+
+    passi = [L("Misura il bambino: l'altezza conta più dell'età. Se è molto più alto o più basso dei coetanei, scegli la fascia successiva o precedente.",
+               "Measure your child: height matters more than age. If they are much taller or shorter than their peers, go up or down one band.",
+               "Mide al niño: la altura cuenta más que la edad. Si es mucho más alto o más bajo que sus compañeros, elige la franja siguiente o la anterior.",
+               "Mesurez l'enfant : la taille compte plus que l'âge. S'il est bien plus grand ou plus petit que les enfants de son âge, prenez la tranche au-dessus ou en dessous."),
+             L("Scegli peso e lunghezza dalla tabella: una racchetta troppo pesante affatica polso e spalla, una troppo piccola rallenta i progressi.",
+               "Pick weight and length from the table: a racket that is too heavy strains wrist and shoulder, one that is too small slows progress.",
+               "Elige peso y longitud con la tabla: una pala demasiado pesada carga muñeca y hombro, una demasiado pequeña frena el progreso.",
+               "Choisissez poids et longueur avec le tableau : une raquette trop lourde fatigue poignet et épaule, une trop petite freine les progrès."),
+             L("Preferisci la forma rotonda: il punto dolce è più grande e basso, quindi la palla esce bene anche se il colpo non è centrato.",
+               "Go for a round shape: the sweet spot is larger and lower, so the ball comes off well even on off-centre hits.",
+               "Elige forma redonda: el punto dulce es más grande y bajo, así que la bola sale bien aunque el golpe no sea centrado.",
+               "Préférez la forme ronde : le sweet spot est plus grand et plus bas, la balle part bien même sur un coup décentré."),
+             L("Cerca un nucleo morbido e fibra di vetro: perdonano gli errori e trasmettono meno vibrazioni del carbonio rigido.",
+               "Look for a soft core and fibreglass: they forgive mistakes and transmit fewer vibrations than stiff carbon.",
+               "Busca núcleo blando y fibra de vidrio: perdonan los errores y transmiten menos vibraciones que el carbono rígido.",
+               "Cherchez un noyau souple et de la fibre de verre : ils pardonnent les erreurs et transmettent moins de vibrations que le carbone rigide.")]
+    errori = [L("Dare al bambino la racchetta di un genitore: pesa 360–375 g ed è lunga 45,5 cm, troppo per chi è sotto 1,50 m.",
+                "Handing a child a parent's racket: it weighs 360–375 g and is 45.5 cm long, too much for anyone under 1.50 m.",
+                "Darle al niño la pala de un padre: pesa 360–375 g y mide 45,5 cm, demasiado para quien mide menos de 1,50 m.",
+                "Donner à l'enfant la raquette d'un parent : elle pèse 360–375 g et mesure 45,5 cm, trop pour un enfant de moins de 1,50 m."),
+              L("Comprare una racchetta più grande \"così dura di più\": il bambino compensa con movimenti sbagliati che poi è difficile correggere.",
+                "Buying a bigger racket \"so it lasts longer\": the child compensates with wrong movements that are hard to fix later.",
+                "Comprar una pala más grande \"para que dure más\": el niño compensa con movimientos incorrectos que luego cuesta corregir.",
+                "Acheter une raquette plus grande « pour qu'elle dure plus » : l'enfant compense avec de mauvais gestes, difficiles à corriger ensuite."),
+              L("Scegliere una diamante da attacco perché è quella del campione preferito: ha il peso alto e un punto dolce piccolo, poco adatti a chi impara.",
+                "Choosing an attacking diamond because their favourite pro uses one: the weight sits high and the sweet spot is small, not ideal for learners.",
+                "Elegir una diamante de ataque porque es la de su ídolo: tiene el peso arriba y un punto dulce pequeño, poco adecuados para aprender.",
+                "Choisir une diamant d'attaque parce que c'est celle de son joueur préféré : le poids est haut et le sweet spot petit, peu adaptés à l'apprentissage.")]
+
+    qa = [(L("Da che età un bambino può giocare a padel?", "At what age can a child play padel?", "¿A qué edad puede un niño jugar al pádel?", "À partir de quel âge un enfant peut-il jouer au padel ?"),
+           L("Appena riesce a tenere la racchetta: HEAD indica che i primi colpi si possono fare già dai 3 anni. Tra i 5 e i 7 anni molti circoli propongono i primi corsi.",
+             "As soon as they can hold the racket: HEAD says first strokes are possible from about age 3. Many clubs start courses between 5 and 7.",
+             "En cuanto puede sujetar la pala: HEAD indica que los primeros golpes se pueden dar desde los 3 años. Muchos clubes empiezan los cursos entre los 5 y los 7.",
+             "Dès qu'il peut tenir la raquette : HEAD indique que les premiers coups sont possibles dès 3 ans. Beaucoup de clubs proposent des cours entre 5 et 7 ans.")),
+          (L("Che racchetta da padel per un bambino di 8 anni?", "What padel racket for an 8-year-old?", "¿Qué pala de pádel para un niño de 8 años?", "Quelle raquette de padel pour un enfant de 8 ans ?"),
+           L("Una junior rotonda tra 280 e 300 grammi, lunga 40–42 cm. Se è alto più di 1,30 m va bene anche una junior da 300–310 g.",
+             "A round junior between 280 and 300 grams, 40–42 cm long. If they are taller than 1.30 m, a 300–310 g junior also works.",
+             "Una junior redonda de entre 280 y 300 gramos, de 40–42 cm. Si mide más de 1,30 m también sirve una junior de 300–310 g.",
+             "Une junior ronde entre 280 et 300 grammes, longue de 40–42 cm. S'il mesure plus de 1,30 m, une junior de 300–310 g convient aussi.")),
+          (L("Che racchetta per un ragazzo di 10–11 anni?", "What racket for a 10–11-year-old?", "¿Qué pala para un chico de 10–11 años?", "Quelle raquette pour un enfant de 10–11 ans ?"),
+           L("Una junior da 300–320 grammi e 42–44 cm, rotonda o a goccia. È la fascia con più modelli: Bullpadel, HEAD, Nox, Wilson e adidas hanno tutti una junior in questo peso.",
+             "A 300–320 g junior, 42–44 cm, round or teardrop. This is the band with the most models: Bullpadel, HEAD, Nox, Wilson and adidas all make a junior at this weight.",
+             "Una junior de 300–320 gramos y 42–44 cm, redonda o de lágrima. Es la franja con más modelos: Bullpadel, HEAD, Nox, Wilson y adidas tienen una junior con este peso.",
+             "Une junior de 300–320 g et 42–44 cm, ronde ou goutte d'eau. C'est la tranche avec le plus de modèles : Bullpadel, HEAD, Nox, Wilson et adidas ont tous une junior à ce poids.")),
           (L("Da che età si passa alla racchetta da adulto?", "At what age do you move to an adult racket?", "¿A qué edad se pasa a la pala de adulto?", "À quel âge passer à une raquette adulte ?"),
-           L("In genere verso i 13–15 anni, quando il ragazzo gestisce 330–360 grammi senza fatica; prima conviene restare su modelli junior o adulti molto leggeri.",
-             "Usually around 13–15, when the child can handle 330–360 grams without strain; before that it is better to stick to junior or very light adult models.",
-             "Normalmente hacia los 13–15 años, cuando el chico maneja 330–360 gramos sin esfuerzo; antes conviene seguir con modelos junior o de adulto muy ligeros.", "Généralement vers 13–15 ans, quand l'enfant peut manier 330–360 grammes sans effort ; avant, mieux vaut rester sur des modèles junior ou des adultes très légers.")),
+           L("In genere verso i 12–13 anni, quando il ragazzo controlla bene la junior e supera 1,50–1,55 m. Meglio una racchetta da adulto leggera, sotto 345 g, per non sentire troppo il salto di peso.",
+             "Usually around 12–13, when the child handles the junior well and is taller than 1.50–1.55 m. A light adult racket under 345 g is best, so the jump in weight is not too noticeable.",
+             "Normalmente hacia los 12–13 años, cuando el chico controla bien la junior y supera 1,50–1,55 m. Mejor una pala de adulto ligera, por debajo de 345 g, para no notar demasiado el salto de peso.",
+             "Généralement vers 12–13 ans, quand l'enfant maîtrise bien la junior et dépasse 1,50–1,55 m. Mieux vaut une raquette adulte légère, sous 345 g, pour ne pas trop sentir le saut de poids.")),
+          (L("Quanto spendere per una racchetta da padel per bambini?", "How much should you spend on a kids' padel racket?", "¿Cuánto gastar en una pala de pádel para niños?", "Combien dépenser pour une raquette de padel enfant ?"),
+           L("Le junior delle marche principali costano in genere tra 60 e 100 euro. Per un bambino che inizia non serve di più: crescendo cambierà misura ogni uno o due anni.",
+             "Juniors from the main brands usually cost between 60 and 100 euros. A child who is starting out needs nothing more: they will change size every year or two as they grow.",
+             "Las junior de las marcas principales suelen costar entre 60 y 100 euros. Para un niño que empieza no hace falta más: al crecer cambiará de medida cada uno o dos años.",
+             "Les junior des grandes marques coûtent en général entre 60 et 100 euros. Pour un enfant qui débute, inutile de dépenser plus : il changera de taille tous les un ou deux ans.")),
           (L("Meglio una racchetta junior o una da adulto leggera?", "Junior racket or light adult racket?", "¿Mejor una pala junior o una de adulto ligera?", "Raquette junior ou raquette adulte légère ?"),
-           L("Sotto i 12 anni una junior: è più corta e leggera. Dopo, una racchetta da adulto leggera (340–355 g) è spesso la scelta migliore.",
-             "Under 12, a junior: it is shorter and lighter. After that, a light adult racket (340–355 g) is often the best choice.",
-             "Por debajo de los 12 años, una junior: es más corta y ligera. Después, una pala de adulto ligera (340–355 g) suele ser la mejor opción.", "Avant 12 ans, une junior : elle est plus courte et plus légère. Ensuite, une raquette adulte légère (340–355 g) est souvent le meilleur choix."))]
-    rows = [(L("4–6 anni", "4–6 years", "4–6 años", "4–6 ans"), L("sotto 1,10 m", "under 1.10 m", "menos de 1,10 m", "moins de 1,10 m"), L("sotto 280 g", "under 280 g", "menos de 280 g", "moins de 280 g"), L("Rotonda", "Round", "Redonda", "Ronde")),
-            (L("7–9 anni", "7–9 years", "7–9 años", "7–9 ans"), L("1,10–1,35 m", "1.10–1.35 m", "1,10–1,35 m", "1,10–1,35 m"), "280–310 g", L("Rotonda", "Round", "Redonda", "Ronde")),
-            (L("10–12 anni", "10–12 years", "10–12 años", "10–12 ans"), L("1,35–1,55 m", "1.35–1.55 m", "1,35–1,55 m", "1,35–1,55 m"), "310–340 g", L("Rotonda o goccia", "Round or teardrop", "Redonda o lágrima", "Ronde ou goutte d'eau")),
-            (L("13–15 anni", "13–15 years", "13–15 años", "13–15 ans"), L("oltre 1,55 m", "over 1.55 m", "más de 1,55 m", "plus de 1,55 m"), "330–360 g", L("Rotonda o goccia", "Round or teardrop", "Redonda o lágrima", "Ronde ou goutte d'eau")),
-            (L("16 anni e oltre", "16 and over", "16 años o más", "16 ans et plus"), L("adulto", "adult", "adulto", "adulte"), L("come un adulto", "as an adult", "como un adulto", "comme un adulte"), L("come un adulto", "as an adult", "como un adulto", "comme un adulte"))]
-    tab = (f'<table class="tab"><thead><tr><th>{L("Età indicativa", "Approx. age", "Edad orientativa", "Âge indicatif")}</th><th>{L("Altezza", "Height", "Altura", "Taille")}</th><th>{L("Peso consigliato", "Recommended weight", "Peso recomendado", "Poids conseillé")}</th><th>{L("Forma", "Shape", "Forma", "Forme")}</th></tr></thead><tbody>\n'
-           + "\n".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td><td>{d}</td></tr>" for a, b, c, d in rows) + "</tbody></table>")
+           L("Sotto 1,45 m una junior, perché è più corta oltre che più leggera. Sopra 1,50 m, una racchetta da adulto leggera è spesso la scelta migliore e dura di più.",
+             "Under 1.45 m a junior, because it is shorter as well as lighter. Over 1.50 m, a light adult racket is often the best choice and lasts longer.",
+             "Por debajo de 1,45 m una junior, porque además de ligera es más corta. Por encima de 1,50 m, una pala de adulto ligera suele ser la mejor opción y dura más.",
+             "Sous 1,45 m une junior, car elle est plus courte en plus d'être plus légère. Au-dessus de 1,50 m, une raquette adulte légère est souvent le meilleur choix et dure plus longtemps.")),
+          (L("Un adulto può usare una racchetta junior?", "Can an adult use a junior racket?", "¿Un adulto puede usar una pala junior?", "Un adulte peut-il utiliser une raquette junior ?"),
+           L("È sconsigliato: le junior sono più corte e leggere e non reggono la forza di un adulto. Chi cerca leggerezza trova racchette da adulto da 340–350 g.",
+             "Not recommended: juniors are shorter and lighter and are not built for an adult's power. Anyone wanting a light racket can find adult models at 340–350 g.",
+             "No se recomienda: las junior son más cortas y ligeras y no están hechas para la fuerza de un adulto. Quien busque ligereza tiene palas de adulto de 340–350 g.",
+             "C'est déconseillé : les junior sont plus courtes et légères et ne sont pas faites pour la force d'un adulte. Pour la légèreté, il existe des raquettes adultes de 340–350 g."))]
+
+    fonti = (f'{L("Fasce indicative basate sulle guide di", "Indicative bands based on the guides by", "Franjas orientativas basadas en las guías de", "Tranches indicatives basées sur les guides de")} '
+             f'<a href="https://www.decathlon.it/c/htc/come-scegliere-la-racchetta-da-padel-modello-bambino_1f3bf60e-715b-46bf-8f52-a283d33bfa48" rel="nofollow noopener" target="_blank">Decathlon</a>, '
+             f'<a href="https://www.head.com/en/rs/stories/how-to-choose-a-padel-racquet-for-kids" rel="nofollow noopener" target="_blank">HEAD</a> {L("e", "and", "y", "et")} '
+             f'<a href="https://padelshop.com/en-it/collections/padel-racket-kids" rel="nofollow noopener" target="_blank">Padelshop</a>{L("; i pesi dei modelli sono quelli dichiarati dai marchi.", "; model weights are as stated by the brands.", "; los pesos de los modelos son los declarados por las marcas.", " ; les poids des modèles sont ceux annoncés par les marques.")}')
+    css = """<style>
+.kbreve{background:#EAF5EC;border-left:5px solid var(--green);border-radius:12px;padding:14px 18px;margin:0 0 22px}
+.kbreve b{display:block;margin-bottom:4px}
+.kpassi{counter-reset:p;list-style:none;padding:0;margin:0 0 10px}
+.kpassi li{counter-increment:p;position:relative;padding:0 0 12px 44px}
+.kpassi li::before{content:counter(p);position:absolute;left:0;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--green);color:#fff;font-weight:700;display:grid;place-items:center}
+.tab td.n,.tab th.n{text-align:right;white-space:nowrap}
+.pzb b{font-weight:700}.pzb s{opacity:.6;margin-right:4px}.pzb em{font-style:normal;color:#c8382f;margin-right:4px}
+</style>"""
     cr, ld = crumbs([H(), (L("Bambini", "Kids", "Niños", "Enfants"), None)])
-    corpo = f'''{cr}
-<div class="intro"><h1>{L("Racchette da padel per bambini e ragazzi", "Padel rackets for kids and teenagers", "Palas de pádel para niños y jóvenes", "Raquettes de padel pour enfants et ados")}</h1><p>{L("Una racchetta troppo pesante rovina la tecnica e affatica il braccio: per i più piccoli servono modelli junior, più corti e leggeri. Ecco come scegliere la misura giusta e i modelli junior in commercio, dalle collezioni più recenti a quelle precedenti ancora in vendita.",
-       "A racket that is too heavy ruins technique and tires the arm: young children need junior models, shorter and lighter. Here is how to choose the right size, plus the junior models on sale, from the latest collections to earlier ones still in shops.",
-       "Una pala demasiado pesada estropea la técnica y cansa el brazo: los más pequeños necesitan modelos junior, más cortos y ligeros. Así se elige la medida adecuada, y estos son los modelos junior a la venta, desde las colecciones más recientes hasta las anteriores que siguen en tienda.", "Une raquette trop lourde gâche la technique et fatigue le bras : les jeunes enfants ont besoin de modèles junior, plus courts et plus légers. Voici comment choisir la bonne taille, avec les modèles junior en vente, des collections les plus récentes aux précédentes encore en magasin.")}</p></div>
-<div class="prose"><h2>{L("Che misura scegliere", "Which size to choose", "Qué medida elegir", "Quelle taille choisir")}</h2><div class="tablebox">{tab}</div>
-<p class="note">{L("Indicazioni orientative tratte dalla", "Indicative guidance from", "Indicaciones orientativas tomadas de la", "Indications tirées du")} <a href="https://padelshop.com/en-it/collections/padel-racket-kids" rel="nofollow noopener" target="_blank">{L("guida taglie di Padelshop", "Padelshop's size guide", "guía de tallas de Padelshop", "guide des tailles de Padelshop")}</a>{L("; l'altezza conta più dell'età.", "; height matters more than age.", "; la altura cuenta más que la edad.", " ; la taille compte plus que l'âge.")}</p>
+    corpo = f'''{css}{cr}
+<div class="intro"><h1>{L("Racchetta da padel per bambini: come sceglierla per età e altezza", "Padel racket for kids: how to choose by age and height", "Pala de pádel para niños: cómo elegirla según edad y altura", "Raquette de padel enfant : comment la choisir selon l'âge et la taille")}</h1>
+<p>{L("Una racchetta troppo pesante o troppo lunga rovina la tecnica e affatica il braccio. Qui trovi la misura giusta per ogni fascia di età e altezza, le racchette junior 2026 e 2027 con il prezzo e le risposte alle domande più frequenti dei genitori.",
+       "A racket that is too heavy or too long ruins technique and tires the arm. Here is the right size for each age and height band, the 2026 and 2027 junior rackets with prices, and answers to parents' most common questions.",
+       "Una pala demasiado pesada o larga estropea la técnica y cansa el brazo. Aquí tienes la medida adecuada para cada franja de edad y altura, las palas junior 2026 y 2027 con su precio y las respuestas a las preguntas más frecuentes de los padres.",
+       "Une raquette trop lourde ou trop longue gâche la technique et fatigue le bras. Voici la bonne taille pour chaque tranche d'âge et de taille, les raquettes junior 2026 et 2027 avec leur prix, et les réponses aux questions les plus fréquentes des parents.")}</p></div>
+<div class="prose">
+<div class="kbreve"><b>{L("In breve", "In short", "En resumen", "En bref")}</b>{L("Sotto i 9 anni una junior rotonda sotto 300 g e sotto 42 cm; tra 9 e 11 anni una junior da 300–320 g; dai 12–13 anni, sopra 1,50 m, una racchetta da adulto leggera. Conta più l'altezza dell'età.",
+   "Under 9, a round junior under 300 g and under 42 cm; from 9 to 11, a 300–320 g junior; from 12–13, above 1.50 m, a light adult racket. Height matters more than age.",
+   "Por debajo de los 9 años, una junior redonda de menos de 300 g y menos de 42 cm; entre 9 y 11 años, una junior de 300–320 g; desde los 12–13 años, por encima de 1,50 m, una pala de adulto ligera. Cuenta más la altura que la edad.",
+   "Avant 9 ans, une junior ronde de moins de 300 g et moins de 42 cm ; de 9 à 11 ans, une junior de 300–320 g ; dès 12–13 ans, au-dessus de 1,50 m, une raquette adulte légère. La taille compte plus que l'âge.")}</div>
+<h2>{L("La misura giusta per età e altezza", "The right size by age and height", "La medida adecuada según edad y altura", "La bonne taille selon l'âge et la taille")}</h2><div class="tablebox">{tab}</div>
+<p class="note">{fonti}</p>
+<h2>{L("Le racchette junior 2026 e 2027", "The 2026 and 2027 junior rackets", "Las palas junior 2026 y 2027", "Les raquettes junior 2026 et 2027")}</h2>
+<p>{L(f"{len(recenti)} modelli junior delle ultime due collezioni, dal più leggero al più pesante; per {con_prezzo} c'è il prezzo su Amazon, aggiornato più volte al giorno. L'età indicativa è calcolata dal peso dichiarato.",
+       f"{len(recenti)} junior models from the last two collections, from lightest to heaviest; {con_prezzo} have an Amazon price, updated several times a day. The approximate age is worked out from the stated weight.",
+       f"{len(recenti)} modelos junior de las dos últimas colecciones, del más ligero al más pesado; {con_prezzo} tienen precio en Amazon, actualizado varias veces al día. La edad orientativa se calcula a partir del peso declarado.",
+       f"{len(recenti)} modèles junior des deux dernières collections, du plus léger au plus lourd ; {con_prezzo} ont un prix sur Amazon, mis à jour plusieurs fois par jour. L'âge indicatif est calculé à partir du poids annoncé.")}</p>
+<div class="tablebox">{tab_j}</div>
+<h2>{L("Come scegliere in 4 passi", "How to choose in 4 steps", "Cómo elegir en 4 pasos", "Comment choisir en 4 étapes")}</h2>
+<ol class="kpassi">{"".join(f"<li>{p}</li>" for p in passi)}</ol>
+<h2>{L("Gli errori da evitare", "Mistakes to avoid", "Los errores que hay que evitar", "Les erreurs à éviter")}</h2>
+<ul>{"".join(f"<li>{x}</li>" for x in errori)}</ul>
 {faq_html(qa)}</div>
-<section class="block"><h2>{L("Racchette junior nel database", "Junior rackets in the database", "Palas junior en la base de datos", "Raquettes junior dans la base")} ({len(items)})</h2>{griglia(ordina(items))}
+<section class="block"><h2>{L("Tutte le racchette junior nel database", "All junior rackets in the database", "Todas las palas junior de la base de datos", "Toutes les raquettes junior de la base")} ({len(items)})</h2>{griglia(ordina(items))}
 <p class="note">{L(f"Per i ragazzi che passano alla racchetta da adulto vedi la <a href=\"{P('guide', 'racchetta-padel-principianti')}\">guida per principianti</a> e le <a href=\"{P('guide', 'racchette-padel-donna')}\">racchette leggere femminili</a>.",
                    f"For teenagers moving to an adult racket see the <a href=\"{P('guide', 'racchetta-padel-principianti')}\">beginner's guide</a> and the <a href=\"{P('guide', 'racchette-padel-donna')}\">light women's rackets</a>.",
                    f"Para los chicos que pasan a la pala de adulto mira la <a href=\"{P('guide', 'racchetta-padel-principianti')}\">guía para principiantes</a> y las <a href=\"{P('guide', 'racchette-padel-donna')}\">palas ligeras femeninas</a>.", f"Pour les ados qui passent à une raquette adulte, voir le <a href=\"{P('guide', 'racchetta-padel-principianti')}\">guide pour débutants</a> et les <a href=\"{P('guide', 'racchette-padel-donna')}\">raquettes femme légères</a>.")}</p>
@@ -708,11 +820,12 @@ def bambini(db):
        f"¿Buscas un regalo? Mira los <a href=\"{P('articoli', 'regali-padel-bambini-ragazzi')}\">regalos de pádel para niños y jóvenes</a> y todas las <a href=\"{P('articoli', 'idee-regalo-natale-padel')}\">ideas de regalo para quien juega al pádel</a>.",
        f"Vous cherchez un cadeau ? Voir les <a href=\"{P('articoli', 'regali-padel-bambini-ragazzi')}\">cadeaux padel pour enfants et ados</a> et toutes nos <a href=\"{P('articoli', 'idee-regalo-natale-padel')}\">idées cadeaux pour les joueurs de padel</a>.")}</p></section>'''
     path = P("bambini")
-    scrivi(path, pagina(L("Racchetta da padel per bambini: quale scegliere in base all'età | PadelMetrix", "Padel racket for kids: which one to choose by age | PadelMetrix",
-                          "Pala de pádel para niños: cuál elegir según la edad | PadelMetrix", "Raquette de padel enfant : laquelle choisir selon l'âge | PadelMetrix"),
-                        L("Come scegliere la racchetta da padel per bambini e ragazzi: peso e misura per età e altezza, e i modelli junior 2026 e 2027.",
-                          "How to choose a padel racket for kids and teenagers: weight and size by age and height, plus the 2026 and 2027 junior models.",
-                          "Cómo elegir la pala de pádel para niños y jóvenes: peso y medida según edad y altura, y los modelos junior 2026 y 2027.", "Comment choisir une raquette de padel pour enfants et ados : poids et taille selon l'âge et la taille, avec les modèles junior 2026 et 2027."),
+    scrivi(path, pagina(L("Racchetta da padel per bambini: misura per età e altezza | PadelMetrix", "Padel racket for kids: size by age and height | PadelMetrix",
+                          "Pala de pádel para niños: medida según edad y altura | PadelMetrix", "Raquette de padel enfant : taille selon l'âge | PadelMetrix"),
+                        L("Che racchetta da padel per un bambino? Tabella di peso e lunghezza per età e altezza, le junior 2026 e 2027 con prezzo e le risposte alle domande dei genitori.",
+                          "Which padel racket for a child? Weight and length chart by age and height, the 2026 and 2027 juniors with prices, and answers to parents' questions.",
+                          "¿Qué pala de pádel para un niño? Tabla de peso y longitud por edad y altura, las junior 2026 y 2027 con precio y respuestas a las preguntas de los padres.",
+                          "Quelle raquette de padel pour un enfant ? Tableau poids et longueur selon l'âge et la taille, les junior 2026 et 2027 avec prix, et réponses aux questions des parents."),
                         path, corpo, on="bambini", ld=[ld, faq_ld(qa)], alt=ALT("bambini")), ALT("bambini"))
 
 
