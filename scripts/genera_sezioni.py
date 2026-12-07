@@ -351,6 +351,9 @@ sel.forEach(function(x){x.addEventListener('change',run);});run();})();
 
 # ---------------------------------------------------------------- Guide
 
+GUIDA_DATA = {"racchetta-padel-principianti": "2026-12-07", "racchette-padel-donna": "2026-12-07"}
+
+
 def guida(slug, title, desc, h1, crumb, intro_html, corpo_html, items, on="guide", ld_extra=()):
     path, alt = P("guide", slug), ALT("guide", slug)
     cr, ld = crumbs([H(), (L("Guide", "Guides", "Guías", "Guides"), P("guide")), (crumb, None)])
@@ -359,7 +362,7 @@ def guida(slug, title, desc, h1, crumb, intro_html, corpo_html, items, on="guide
     k = GUIDA_ILL.get(slug)
     banner = f'<div class="gbanner">{IL.ill(k)}</div>' if k else ""
     corpo = f'''{cr}
-{banner}<div class="intro"><h1>{e(h1)}</h1>{intro_html}{data_riga(femm=True)}</div>
+{banner}<div class="intro"><h1>{e(h1)}</h1>{intro_html}{data_riga(femm=True, iso=GUIDA_DATA.get(slug))}</div>
 <div class="prose">{corpo_html}</div>
 {lista}'''
     scrivi(path, pagina(title, desc, path, corpo, on=on, ld=[ld, *ld_extra], alt=alt), alt)
@@ -374,6 +377,42 @@ def faq_html(qa):
     return f'<h2>{L("Domande frequenti", "Frequently asked questions", "Preguntas frecuentes", "Questions fréquentes")}</h2><div class="faq">' + "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in qa) + "</div>"
 
 
+def _grammi(n):
+    import re as _re
+    m = _re.search(r"\d{3}", str(n.get("peso") or ""))
+    return int(m.group()) if m else None
+
+
+def tab_modelli(items, extra=None, limite=None):
+    """Tabella dei modelli 2026-2027: nome, (colonna extra), peso, forma, prezzo Amazon aggiornato via data-pzb."""
+    xs = sorted([n for n in items if str(n["anno"]) in ("2026", "2027")],
+                key=lambda n: (0 if n.get("asin") else 1, -int(n["anno"]), _grammi(n) or 999, n["marca"], n["nome"]))
+    if limite:
+        xs = xs[:limite]
+    th = f'<th>{extra[0]}</th>' if extra else ""
+    righe = "\n".join(
+        f'<tr><td><a href="{url_r(n)}">{e(n["marca"])} {e(n["nome"])}</a></td>' + (f'<td>{e(extra[1](n) or "–")}</td>' if extra else "")
+        + f'<td class="n">{e(n["peso"] or "–")}</td><td>{e(FORMA(n["forma"]) or "–")}</td>'
+        + f'<td class="n">{f"<span class=pzb data-pzb={e(n["asin"])}>{L("su Amazon", "on Amazon", "en Amazon", "sur Amazon")}</span>" if n.get("asin") else "–"}</td></tr>'
+        for n in xs)
+    return len(xs), sum(1 for n in xs if n.get("asin")), (
+        f'<div class="tablebox"><table class="tab"><thead><tr><th>{L("Modello", "Model", "Modelo", "Modèle")}</th>{th}<th class="n">{L("Peso", "Weight", "Peso", "Poids")}</th>'
+        f'<th>{L("Forma", "Shape", "Forma", "Forme")}</th><th class="n">{L("Prezzo", "Price", "Precio", "Prix")}</th></tr></thead><tbody>\n{righe}</tbody></table></div>')
+
+
+CSS_GUIDA = """<style>
+.kbreve{background:#EAF5EC;border-left:5px solid var(--green);border-radius:12px;padding:14px 18px;margin:0 0 22px}
+.kbreve b{display:block;margin-bottom:4px}
+.tab td.n,.tab th.n{text-align:right;white-space:nowrap}
+.pzb b{font-weight:700}.pzb s{opacity:.6;margin-right:4px}.pzb em{font-style:normal;color:#c8382f;margin-right:4px}
+</style>"""
+
+
+def tab_semplice(testa, righe):
+    return ('<div class="tablebox"><table class="tab"><thead><tr>' + "".join(f"<th>{h}</th>" for h in testa) + "</tr></thead><tbody>"
+            + "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in righe) + "</tbody></table></div>")
+
+
 def guide(db):
     adulti = [n for n in db if n["categoria"] != "junior"]
     G = []
@@ -381,6 +420,26 @@ def guide(db):
 
     # principianti
     items = [n for n in adulti if n["livello"] in ("principiante", "principiante-intermedio")]
+    nmod, nprezzo, tabm = tab_modelli(items, limite=40)
+    profili = tab_semplice(
+        [L("Chi sei", "Who you are", "Quién eres", "Votre profil"), L("Peso", "Weight", "Peso", "Poids"), L("Forma", "Shape", "Forma", "Forme"), L("Superficie", "Face", "Cara", "Surface"), L("Spesa", "Budget", "Presupuesto", "Budget")],
+        [(L("Adulto che inizia", "Adult beginner", "Adulto que empieza", "Adulte débutant"), "355–370 g", L("Rotonda o goccia", "Round or teardrop", "Redonda o lágrima", "Ronde ou goutte d'eau"), L("Fibra di vetro o carbonio morbido", "Fibreglass or soft carbon", "Fibra de vidrio o carbono blando", "Fibre de verre ou carbone souple"), "70–150 €"),
+         (L("Adulta che inizia o chi ha poca forza", "Adult woman beginner or less strength", "Adulta que empieza o con poca fuerza", "Débutante adulte ou peu de force"), "340–360 g", L("Rotonda", "Round", "Redonda", "Ronde"), L("Fibra di vetro", "Fibreglass", "Fibra de vidrio", "Fibre de verre"), "60–130 €"),
+         (L("Ragazzo o ragazza dai 13 anni", "Teenager from 13", "Chico o chica desde 13 años", "Ado dès 13 ans"), "335–355 g", L("Rotonda", "Round", "Redonda", "Ronde"), L("Fibra di vetro", "Fibreglass", "Fibra de vidrio", "Fibre de verre"), "60–110 €"),
+         (L("Chi viene dal tennis", "Coming from tennis", "Quien viene del tenis", "Venant du tennis"), "360–370 g", L("Goccia", "Teardrop", "Lágrima", "Goutte d'eau"), L("Carbonio morbido", "Soft carbon", "Carbono blando", "Carbone souple"), "100–180 €"),
+         (L("Chi ha fastidi al gomito", "With elbow problems", "Con molestias en el codo", "Soucis au coude"), "350–365 g", L("Rotonda", "Round", "Redonda", "Ronde"), L("Tatto morbido, EVA soft", "Soft feel, soft EVA", "Tacto blando, EVA soft", "Toucher souple, EVA souple"), "80–160 €")])
+    errori_p = [L("Comprare la racchetta del proprio campione preferito: le diamante da torneo sono rigide e pesanti in testa, e con una tecnica ancora incerta fanno più danni che punti.",
+                  "Buying your favourite pro's racket: tournament diamonds are stiff and head-heavy, and with uncertain technique they cost more points than they win.",
+                  "Comprar la pala de tu ídolo: las diamante de torneo son rígidas y pesadas en cabeza, y con una técnica todavía insegura hacen más daño que puntos.",
+                  "Acheter la raquette de son joueur préféré : les diamants de tournoi sont rigides et lourdes en tête, et avec une technique encore incertaine elles coûtent plus de points qu'elles n'en rapportent."),
+                L("Spendere troppo subito: oltre i 150 € si paga soprattutto carbonio e tecnologia che chi inizia non sfrutta ancora.",
+                  "Spending too much straight away: above €150 you mostly pay for carbon and technology a beginner can't use yet.",
+                  "Gastar demasiado de entrada: por encima de 150 € pagas sobre todo carbono y tecnología que quien empieza todavía no aprovecha.",
+                  "Dépenser trop d'emblée : au-delà de 150 €, on paie surtout du carbone et de la technologie qu'un débutant n'exploite pas encore."),
+                L("Scegliere solo in base al peso più leggero possibile: sotto i 340 g la racchetta vibra di più e trasmette più colpi al braccio.",
+                  "Going for the lightest possible racket: below 340 g it vibrates more and passes more shock to the arm.",
+                  "Elegir solo la pala más ligera posible: por debajo de 340 g vibra más y transmite más golpes al brazo.",
+                  "Choisir la raquette la plus légère possible : sous 340 g, elle vibre davantage et transmet plus de chocs au bras.")]
     qa = [(L("Che forma deve avere una racchetta da padel per principianti?", "What shape should a beginner padel racket be?", "¿Qué forma debe tener una pala de pádel para principiantes?", "Quelle forme choisir pour une raquette de padel débutant ?"),
            L("Meglio rotonda o a goccia: lo sweet spot è più centrato e la racchetta perdona di più i colpi decentrati.",
              "Round or teardrop is best: the sweet spot is more central and the racket forgives off-centre hits more.",
@@ -392,24 +451,51 @@ def guide(db):
           (L("Meglio fibra di vetro o carbonio per iniziare?", "Is fiberglass or carbon better for starting out?", "¿Mejor fibra de vidrio o carbono para empezar?", "Fibre de verre ou carbone pour débuter ?"),
            L("La fibra di vetro è più morbida ed economica e aiuta a far uscire la palla; il carbonio è più rigido e preciso, adatto quando la tecnica è più solida.",
              "Fiberglass is softer and cheaper and helps the ball come off the face; carbon is stiffer and more precise, suited to players whose technique is more solid.",
-             "La fibra de vidrio es más blanda y económica y ayuda a sacar la bola; el carbono es más rígido y preciso, adecuado cuando la técnica es más sólida.", "La fibre de verre est plus souple et moins chère et aide la balle à sortir ; le carbone est plus rigide et plus précis, pour ceux dont la technique est déjà solide."))]
+             "La fibra de vidrio es más blanda y económica y ayuda a sacar la bola; el carbono es más rígido y preciso, adecuado cuando la técnica es más sólida.", "La fibre de verre est plus souple et moins chère et aide la balle à sortir ; le carbone est plus rigide et plus précis, pour ceux dont la technique est déjà solide.")),
+          (L("Quanto spendere per la prima racchetta da padel?", "How much should you spend on your first padel racket?", "¿Cuánto gastar en la primera pala de pádel?", "Combien dépenser pour sa première raquette de padel ?"),
+           L("Tra 70 e 150 euro si trovano ottime racchette per iniziare. Online molti modelli costano il 20–40% in meno del prezzo di listino.",
+             "Between 70 and 150 euros you can find excellent rackets to start with. Online, many models cost 20–40% less than the list price.",
+             "Entre 70 y 150 euros hay palas excelentes para empezar. Online muchos modelos cuestan un 20–40% menos que el precio de lista.", "Entre 70 et 150 euros, on trouve d'excellentes raquettes pour débuter. En ligne, beaucoup de modèles coûtent 20 à 40 % de moins que le prix public.")),
+          (L("Un principiante può usare una racchetta da professionista?", "Can a beginner use a pro racket?", "¿Un principiante puede usar una pala de profesional?", "Un débutant peut-il utiliser une raquette de pro ?"),
+           L("Può, ma di solito non conviene: le racchette da torneo sono rigide, pesanti in testa e con uno sweet spot piccolo, quindi rendono l'apprendimento più lento e affaticano il braccio.",
+             "They can, but it usually isn't worth it: tournament rackets are stiff, head-heavy and have a small sweet spot, so they slow learning down and tire the arm.",
+             "Puede, pero normalmente no conviene: las palas de torneo son rígidas, pesadas en cabeza y con un punto dulce pequeño, así que frenan el aprendizaje y cansan el brazo.", "Oui, mais ce n'est généralement pas une bonne idée : les raquettes de tournoi sont rigides, lourdes en tête et ont un petit sweet spot, ce qui ralentit l'apprentissage et fatigue le bras.")),
+          (L("Quando passare a una racchetta di livello intermedio?", "When should you move to an intermediate racket?", "¿Cuándo pasar a una pala de nivel intermedio?", "Quand passer à une raquette intermédiaire ?"),
+           L("Di solito dopo uno o due anni di gioco regolare, quando colpisci la palla al centro con costanza e cerchi più potenza o precisione nei colpi a rete.",
+             "Usually after one or two years of regular play, when you hit the ball in the centre consistently and want more power or precision at the net.",
+             "Normalmente tras uno o dos años de juego regular, cuando golpeas la bola en el centro con constancia y buscas más potencia o precisión en la red.", "En général après un ou deux ans de jeu régulier, quand vous frappez la balle au centre avec constance et cherchez plus de puissance ou de précision au filet."))]
+    corpo_p = CSS_GUIDA + L(
+        f"""<h2>Quale racchetta per il tuo profilo</h2><p>Indicazioni generali: il peso giusto è quello che controlli fino alla fine della partita senza affaticare il braccio.</p>{profili}
+<h2>I quattro criteri</h2><ol><li><b>Forma rotonda o a goccia.</b> Lo sweet spot è al centro e più ampio.</li><li><b>Peso 350–365 g.</b> Abbastanza stabile, non affatica il braccio.</li><li><b>Bilanciamento basso o medio.</b> Più maneggevole nelle volée e in difesa.</li><li><b>Fibra di vetro o carbonio morbido.</b> Tatto più confortevole e uscita di palla facile.</li></ol>
+<h2>Le racchette per principianti 2026 e 2027</h2><p>{nmod} modelli delle ultime due collezioni pensati per chi inizia; per {nprezzo} c'è il prezzo su Amazon, aggiornato più volte al giorno. In cima quelli con il prezzo.</p>{tabm}
+<h2>Gli errori da evitare</h2><ul>{"".join(f"<li>{x}</li>" for x in errori_p)}</ul>
+<p>Vedi anche le <a href="{pg('racchette-padel-economiche')}">racchette economiche</a>, le <a href="{pg('forme-racchetta-padel')}">differenze tra le forme</a> e la guida per i <a href="{P('bambini')}">bambini</a>.</p>""",
+        f"""<h2>Which racket for your profile</h2><p>General guidance: the right weight is the one you can control until the end of the match without tiring your arm.</p>{profili}
+<h2>The four criteria</h2><ol><li><b>Round or teardrop shape.</b> The sweet spot is central and larger.</li><li><b>Weight 350–365 g.</b> Stable enough, without tiring the arm.</li><li><b>Low or medium balance.</b> Easier to handle on volleys and in defence.</li><li><b>Fiberglass or soft carbon.</b> A more comfortable feel and easy ball output.</li></ol>
+<h2>Beginner rackets 2026 and 2027</h2><p>{nmod} models from the last two collections designed for beginners; {nprezzo} have an Amazon price, updated several times a day. Those with a price come first.</p>{tabm}
+<h2>Mistakes to avoid</h2><ul>{"".join(f"<li>{x}</li>" for x in errori_p)}</ul>
+<p>See also the <a href="{pg('racchette-padel-economiche')}">cheap rackets</a>, the <a href="{pg('forme-racchetta-padel')}">differences between shapes</a> and the guide for <a href="{P('bambini')}">kids</a>.</p>""",
+        f"""<h2>Qué pala según tu perfil</h2><p>Indicaciones generales: el peso adecuado es el que controlas hasta el final del partido sin cansar el brazo.</p>{profili}
+<h2>Los cuatro criterios</h2><ol><li><b>Forma redonda o de lágrima.</b> El punto dulce está en el centro y es más amplio.</li><li><b>Peso 350–365 g.</b> Bastante estable, sin cansar el brazo.</li><li><b>Balance bajo o medio.</b> Más manejable en las voleas y en defensa.</li><li><b>Fibra de vidrio o carbono blando.</b> Tacto más cómodo y salida de bola fácil.</li></ol>
+<h2>Las palas para principiantes 2026 y 2027</h2><p>{nmod} modelos de las dos últimas colecciones pensados para quien empieza; {nprezzo} tienen precio en Amazon, actualizado varias veces al día. Primero los que tienen precio.</p>{tabm}
+<h2>Los errores que hay que evitar</h2><ul>{"".join(f"<li>{x}</li>" for x in errori_p)}</ul>
+<p>Mira también las <a href="{pg('racchette-padel-economiche')}">palas baratas</a>, las <a href="{pg('forme-racchetta-padel')}">diferencias entre formas</a> y la guía para <a href="{P('bambini')}">niños</a>.</p>""",
+        f"""<h2>Quelle raquette selon votre profil</h2><p>Repères généraux : le bon poids est celui que vous contrôlez jusqu'à la fin du match sans fatiguer le bras.</p>{profili}
+<h2>Les quatre critères</h2><ol><li><b>Forme ronde ou goutte d'eau.</b> Le sweet spot est central et plus grand.</li><li><b>Poids 350–365 g.</b> Assez stable, sans fatiguer le bras.</li><li><b>Équilibre bas ou moyen.</b> Plus maniable à la volée et en défense.</li><li><b>Fibre de verre ou carbone souple.</b> Un toucher plus confortable et une sortie de balle facile.</li></ol>
+<h2>Les raquettes pour débutants 2026 et 2027</h2><p>{nmod} modèles des deux dernières collections pensés pour débuter ; {nprezzo} ont un prix sur Amazon, mis à jour plusieurs fois par jour. Ceux avec un prix en premier.</p>{tabm}
+<h2>Les erreurs à éviter</h2><ul>{"".join(f"<li>{x}</li>" for x in errori_p)}</ul>
+<p>Voir aussi les <a href="{pg('racchette-padel-economiche')}">raquettes pas chères</a>, les <a href="{pg('forme-racchetta-padel')}">différences entre les formes</a> et le guide pour les <a href="{P('bambini')}">enfants</a>.</p>""") + faq_html(qa)
     guida("racchetta-padel-principianti",
-          L("Racchetta da padel per principianti: come sceglierla e i modelli 2026 | PadelMetrix", "Padel racket for beginners: how to choose one and the 2026 models | PadelMetrix",
-            "Pala de pádel para principiantes: cómo elegirla y los modelos 2026 | PadelMetrix", "Raquette de padel débutant : comment la choisir et les modèles 2026 | PadelMetrix"),
-          L("Come scegliere la prima racchetta da padel: forma, peso, materiali e prezzo. Più l'elenco dei modelli 2026 e 2027 adatti a chi inizia.",
-            "How to choose your first padel racket: shape, weight, materials and price. Plus the list of 2026 and 2027 models suited to beginners.",
-            "Cómo elegir la primera pala de pádel: forma, peso, materiales y precio. Más la lista de modelos 2026 y 2027 adecuados para quien empieza.", "Comment choisir sa première raquette de padel : forme, poids, matériaux et prix. Avec la liste des modèles 2026 et 2027 adaptés aux débutants."),
+          L("Racchetta da padel per principianti: come sceglierla e i modelli 2027 | PadelMetrix", "Padel racket for beginners: how to choose one and the 2027 models | PadelMetrix",
+            "Pala de pádel para principiantes: cómo elegirla y los modelos 2027 | PadelMetrix", "Raquette de padel débutant : comment la choisir et les modèles 2027 | PadelMetrix"),
+          L("Come scegliere la prima racchetta da padel: peso e forma per il tuo profilo, i modelli 2026 e 2027 per chi inizia con prezzo aggiornato, gli errori da evitare.",
+            "How to choose your first padel racket: weight and shape for your profile, the 2026 and 2027 beginner models with up-to-date prices, and mistakes to avoid.",
+            "Cómo elegir la primera pala de pádel: peso y forma según tu perfil, los modelos 2026 y 2027 para principiantes con precio actualizado y los errores que hay que evitar.", "Comment choisir sa première raquette de padel : poids et forme selon votre profil, les modèles débutants 2026 et 2027 avec prix à jour, et les erreurs à éviter."),
           L("Racchetta da padel per principianti", "Padel racket for beginners", "Pala de pádel para principiantes", "Raquette de padel pour débutant"), L("Principianti", "Beginners", "Principiantes", "Débutants"),
           L("<p><b>La racchetta giusta per un principiante è rotonda o a goccia, pesa 350–365 g, ha bilanciamento basso o medio e una superficie morbida in fibra di vetro o carbonio leggero; costa in genere 70–150 €.</b> Le racchette da professionisti, rigide e pesanti in testa, rendono l'apprendimento più faticoso.</p>",
             "<p><b>The right racket for a beginner is round or teardrop, weighs 350–365 g, has a low or medium balance and a soft fiberglass or light carbon face; it usually costs €70–150.</b> Pro rackets, stiff and head-heavy, make learning harder.</p>",
             "<p><b>La pala adecuada para un principiante es redonda o de lágrima, pesa 350–365 g, tiene balance bajo o medio y una cara blanda de fibra de vidrio o carbono ligero; suele costar 70–150 €.</b> Las palas de profesionales, rígidas y pesadas en cabeza, hacen el aprendizaje más difícil.</p>", "<p><b>La bonne raquette pour débuter est ronde ou en goutte d'eau, pèse 350–365 g, a un équilibre bas ou moyen et une surface souple en fibre de verre ou en carbone léger ; elle coûte en général 70–150 €.</b> Les raquettes de pro, rigides et lourdes en tête, rendent l'apprentissage plus difficile.</p>"),
-          L(f"""<h2>I quattro criteri</h2><ol><li><b>Forma rotonda o a goccia.</b> Lo sweet spot è al centro e più ampio.</li><li><b>Peso 350–365 g.</b> Abbastanza stabile, non affatica il braccio.</li><li><b>Bilanciamento basso o medio.</b> Più maneggevole nelle volée e in difesa.</li><li><b>Fibra di vetro o carbonio morbido.</b> Tatto più confortevole e uscita di palla facile.</li></ol>
-<p>Sul prezzo: per iniziare non serve spendere più di 100–150 €. Vedi anche le <a href="{pg('racchette-padel-economiche')}">racchette economiche</a> e le <a href="{pg('forme-racchetta-padel')}">differenze tra le forme</a>.</p>""",
-            f"""<h2>The four criteria</h2><ol><li><b>Round or teardrop shape.</b> The sweet spot is central and larger.</li><li><b>Weight 350–365 g.</b> Stable enough, without tiring the arm.</li><li><b>Low or medium balance.</b> Easier to handle on volleys and in defence.</li><li><b>Fiberglass or soft carbon.</b> A more comfortable feel and easy ball output.</li></ol>
-<p>On price: to start out you don't need to spend more than €100–150. See also the <a href="{pg('racchette-padel-economiche')}">cheap rackets</a> and the <a href="{pg('forme-racchetta-padel')}">differences between shapes</a>.</p>""",
-            f"""<h2>Los cuatro criterios</h2><ol><li><b>Forma redonda o de lágrima.</b> El punto dulce está en el centro y es más amplio.</li><li><b>Peso 350–365 g.</b> Bastante estable, sin cansar el brazo.</li><li><b>Balance bajo o medio.</b> Más manejable en las voleas y en defensa.</li><li><b>Fibra de vidrio o carbono blando.</b> Tacto más cómodo y salida de bola fácil.</li></ol>
-<p>Sobre el precio: para empezar no hace falta gastar más de 100–150 €. Mira también las <a href="{pg('racchette-padel-economiche')}">palas baratas</a> y las <a href="{pg('forme-racchetta-padel')}">diferencias entre formas</a>.</p>""", f"""<h2>Les quatre critères</h2><ol><li><b>Forme ronde ou goutte d'eau.</b> Le sweet spot est central et plus grand.</li><li><b>Poids 350–365 g.</b> Assez stable, sans fatiguer le bras.</li><li><b>Équilibre bas ou moyen.</b> Plus maniable à la volée et en défense.</li><li><b>Fibre de verre ou carbone souple.</b> Un toucher plus confortable et une sortie de balle facile.</li></ol>\n<p>Côté prix : pour débuter, inutile de dépenser plus de 100–150 €. Voir aussi les <a href="{pg('racchette-padel-economiche')}">raquettes pas chères</a> et les <a href="{pg('forme-racchetta-padel')}">différences entre les formes</a>.</p>""") + faq_html(qa),
-          items, ld_extra=[faq_ld(qa)])
+          corpo_p, items, ld_extra=[faq_ld(qa)])
     G.append(("racchetta-padel-principianti", L("Racchetta da padel per principianti", "Padel racket for beginners", "Pala de pádel para principiantes", "Raquette de padel pour débutant"), len(items)))
 
     # gomito
@@ -493,19 +579,71 @@ def guide(db):
 
     # donna
     items = [n for n in adulti if n["donna"]]
+    firmate = sorted([n for n in items if n.get("giocatore") and str(n["anno"]) in ("2026", "2027") and n["marca"] != "Kombat"],
+                     key=lambda n: (n["giocatore"], -int(n["anno"])))
+    visti, firm = set(), []
+    for n in firmate:
+        if n["giocatore"] not in visti:
+            visti.add(n["giocatore"]); firm.append(n)
+    tab_firm = tab_semplice([L("Giocatrice", "Player", "Jugadora", "Joueuse"), L("Racchetta", "Racket", "Pala", "Raquette"), L("Peso", "Weight", "Peso", "Poids"), L("Forma", "Shape", "Forma", "Forme")],
+                            [(e(n["giocatore"]), f'<a href="{url_r(n)}">{e(n["marca"])} {e(n["nome"])}</a>', e(n["peso"] or "–"), e(FORMA(n["forma"]) or "–")) for n in firm])
+    nmod, nprezzo, tabm = tab_modelli(items)
+    pesi = tab_semplice([L("Livello", "Level", "Nivel", "Niveau"), L("Peso", "Weight", "Peso", "Poids"), L("Forma", "Shape", "Forma", "Forme"), L("Tatto", "Feel", "Tacto", "Toucher")],
+                        [(L("Principiante", "Beginner", "Principiante", "Débutante"), "340–355 g", L("Rotonda", "Round", "Redonda", "Ronde"), L("Morbido", "Soft", "Blando", "Souple")),
+                         (L("Intermedia", "Intermediate", "Intermedia", "Intermédiaire"), "345–360 g", L("Rotonda o goccia", "Round or teardrop", "Redonda o lágrima", "Ronde ou goutte d'eau"), L("Morbido o medio", "Soft or medium", "Blando o medio", "Souple ou moyen")),
+                         (L("Avanzata", "Advanced", "Avanzada", "Confirmée"), "350–365 g", L("Goccia o diamante", "Teardrop or diamond", "Lágrima o diamante", "Goutte d'eau ou diamant"), L("Medio o duro", "Medium or hard", "Medio o duro", "Moyen ou dur"))])
+    qa = [(L("Le racchette da padel da donna sono diverse da quelle da uomo?", "Are women's padel rackets different from men's?", "¿Las palas de pádel de mujer son distintas de las de hombre?", "Les raquettes de padel femme sont-elles différentes de celles pour homme ?"),
+           L("Nella maggior parte dei casi cambiano soprattutto il peso, di solito 5–15 grammi in meno, e la grafica. Forma, materiali e tecnologie sono spesso gli stessi del modello maschile.",
+             "In most cases the main differences are weight, usually 5–15 grams less, and the graphics. Shape, materials and technology are often the same as the men's model.",
+             "En la mayoría de los casos cambian sobre todo el peso, normalmente 5–15 gramos menos, y el diseño. Forma, materiales y tecnologías suelen ser los mismos que en el modelo masculino.", "Dans la plupart des cas, ce sont surtout le poids, en général 5 à 15 grammes de moins, et le graphisme qui changent. Forme, matériaux et technologies sont souvent les mêmes que sur le modèle homme.")),
+          (L("Quanto deve pesare una racchetta da padel da donna?", "How much should a women's padel racket weigh?", "¿Cuánto debe pesar una pala de pádel de mujer?", "Combien doit peser une raquette de padel femme ?"),
+           L("Di solito tra 340 e 360 grammi. Chi inizia o ha fastidi al braccio resta verso i 340–355, le giocatrici avanzate arrivano anche a 360–365.",
+             "Usually between 340 and 360 grams. Beginners or players with arm problems stay around 340–355, advanced players go up to 360–365.",
+             "Normalmente entre 340 y 360 gramos. Quien empieza o tiene molestias en el brazo se queda en 340–355, las jugadoras avanzadas llegan a 360–365.", "En général entre 340 et 360 grammes. Les débutantes ou celles qui ont des soucis au bras restent vers 340–355, les joueuses confirmées montent jusqu'à 360–365.")),
+          (L("Una donna può usare una racchetta da uomo?", "Can a woman use a men's racket?", "¿Una mujer puede usar una pala de hombre?", "Une femme peut-elle utiliser une raquette homme ?"),
+           L("Sì: conta il peso che riesci a gestire senza affaticarti. Molte professioniste giocano con modelli non specifici per donna, scegliendo il peso giusto.",
+             "Yes: what matters is the weight you can handle without tiring. Many pros play with models that are not specific to women, choosing the right weight.",
+             "Sí: cuenta el peso que puedes manejar sin cansarte. Muchas profesionales juegan con modelos no específicos de mujer, eligiendo el peso adecuado.", "Oui : ce qui compte, c'est le poids que vous maniez sans vous fatiguer. Beaucoup de professionnelles jouent avec des modèles non spécifiques aux femmes, en choisissant le bon poids.")),
+          (L("Quale forma scegliere?", "Which shape should you choose?", "¿Qué forma elegir?", "Quelle forme choisir ?"),
+           L("Rotonda per controllo e tolleranza, a goccia per un buon equilibrio tra controllo e potenza, a diamante solo con una tecnica solida e un gioco d'attacco.",
+             "Round for control and forgiveness, teardrop for a good balance of control and power, diamond only with solid technique and an attacking game.",
+             "Redonda para control y tolerancia, de lágrima para un buen equilibrio entre control y potencia, diamante solo con técnica sólida y juego de ataque.", "Ronde pour le contrôle et la tolérance, goutte d'eau pour un bon équilibre entre contrôle et puissance, diamant seulement avec une technique solide et un jeu d'attaque.")),
+          (L("Con che racchetta giocano le professioniste?", "Which rackets do the pros play with?", "¿Con qué pala juegan las profesionales?", "Avec quelle raquette jouent les professionnelles ?"),
+           L("Nella tabella sopra trovi la racchetta firmata di ogni giocatrice nel nostro database, con peso e forma; la scheda di ogni modello ha tutti i dati tecnici.",
+             "The table above shows each player's signature racket in our database, with weight and shape; each model's page has the full specs.",
+             "En la tabla de arriba está la pala firmada de cada jugadora de nuestra base de datos, con peso y forma; la ficha de cada modelo tiene todos los datos técnicos.", "Le tableau ci-dessus présente la raquette signature de chaque joueuse de notre base, avec poids et forme ; la fiche de chaque modèle contient toutes les données techniques."))]
+    corpo_d = CSS_GUIDA + L(
+        f"""<div class="kbreve"><b>In breve</b>Per la maggior parte delle giocatrici va bene una racchetta tra 340 e 360 g. Le versioni da donna sono spesso il modello maschile alleggerito: conta il peso che controlli senza affaticare il braccio, non l'etichetta.</div>
+<h2>Peso e forma per livello</h2><p>Indicazioni generali, da adattare alla tua forza e al tuo gioco.</p>{pesi}
+<h2>Le racchette delle professioniste</h2><p>La racchetta firmata più recente di ogni giocatrice nel nostro database.</p>{tab_firm}
+<h2>Le racchette da donna 2026 e 2027</h2><p>{nmod} modelli femminili delle ultime due collezioni; per {nprezzo} c'è il prezzo su Amazon, aggiornato più volte al giorno. In cima quelli con il prezzo.</p>{tabm}
+<p>Se cerchi una racchetta leggera senza limitarti ai modelli femminili, usa i filtri della <a href="{P('racchette')}">pagina Racchette</a> o leggi la <a href="{pg('racchetta-padel-principianti')}">guida per principianti</a>.</p>""",
+        f"""<div class="kbreve"><b>In short</b>Most women players do well with a racket between 340 and 360 g. Women's versions are often the men's model made lighter: what matters is the weight you control without tiring your arm, not the label.</div>
+<h2>Weight and shape by level</h2><p>General guidance, to adapt to your strength and game.</p>{pesi}
+<h2>The pros' rackets</h2><p>The latest signature racket of each player in our database.</p>{tab_firm}
+<h2>Women's rackets 2026 and 2027</h2><p>{nmod} women's models from the last two collections; {nprezzo} have an Amazon price, updated several times a day. Those with a price come first.</p>{tabm}
+<p>If you want a light racket without limiting yourself to women's models, use the filters on the <a href="{P('racchette')}">Rackets page</a> or read the <a href="{pg('racchetta-padel-principianti')}">beginner's guide</a>.</p>""",
+        f"""<div class="kbreve"><b>En resumen</b>A la mayoría de las jugadoras les va bien una pala de entre 340 y 360 g. Las versiones de mujer suelen ser el modelo masculino aligerado: cuenta el peso que controlas sin cansar el brazo, no la etiqueta.</div>
+<h2>Peso y forma según el nivel</h2><p>Indicaciones generales, para adaptar a tu fuerza y a tu juego.</p>{pesi}
+<h2>Las palas de las profesionales</h2><p>La pala firmada más reciente de cada jugadora de nuestra base de datos.</p>{tab_firm}
+<h2>Las palas de mujer 2026 y 2027</h2><p>{nmod} modelos femeninos de las dos últimas colecciones; {nprezzo} tienen precio en Amazon, actualizado varias veces al día. Primero los que tienen precio.</p>{tabm}
+<p>Si buscas una pala ligera sin limitarte a los modelos femeninos, usa los filtros de la <a href="{P('racchette')}">página Palas</a> o lee la <a href="{pg('racchetta-padel-principianti')}">guía para principiantes</a>.</p>""",
+        f"""<div class="kbreve"><b>En bref</b>Pour la plupart des joueuses, une raquette entre 340 et 360 g convient. Les versions femme sont souvent le modèle homme allégé : ce qui compte, c'est le poids que vous contrôlez sans fatiguer le bras, pas l'étiquette.</div>
+<h2>Poids et forme selon le niveau</h2><p>Repères généraux, à adapter à votre force et à votre jeu.</p>{pesi}
+<h2>Les raquettes des professionnelles</h2><p>La raquette signature la plus récente de chaque joueuse de notre base.</p>{tab_firm}
+<h2>Les raquettes femme 2026 et 2027</h2><p>{nmod} modèles femme des deux dernières collections ; {nprezzo} ont un prix sur Amazon, mis à jour plusieurs fois par jour. Ceux avec un prix en premier.</p>{tabm}
+<p>Si vous voulez une raquette légère sans vous limiter aux modèles femme, utilisez les filtres de la <a href="{P('racchette')}">page Raquettes</a> ou lisez le <a href="{pg('racchetta-padel-principianti')}">guide pour débutants</a>.</p>""") + faq_html(qa)
     guida("racchette-padel-donna",
-          L("Racchette da padel da donna 2026 e 2027: i modelli femminili | PadelMetrix", "Women's padel rackets 2026 and 2027: the women's models | PadelMetrix",
-            "Palas de pádel de mujer 2026 y 2027: los modelos femeninos | PadelMetrix", "Raquettes de padel femme 2026 et 2027 : les modèles féminins | PadelMetrix"),
-          L("Le racchette da padel da donna delle collezioni 2026 e 2027: modelli delle giocatrici professioniste, pesi, forme e livelli.",
-            "Women's padel rackets from the 2026 and 2027 collections: pro players' models, weights, shapes and levels.",
-            "Las palas de pádel de mujer de las colecciones 2026 y 2027: modelos de las jugadoras profesionales, pesos, formas y niveles.", "Raquettes de padel femme des collections 2026 et 2027 : modèles des joueuses professionnelles, poids, formes et niveaux."),
+          L("Racchette da padel da donna 2027: peso, forma e modelli delle professioniste | PadelMetrix", "Women's padel rackets 2027: weight, shape and the pros' models | PadelMetrix",
+            "Palas de pádel de mujer 2027: peso, forma y modelos de las profesionales | PadelMetrix", "Raquettes de padel femme 2027 : poids, forme et modèles des pros | PadelMetrix"),
+          L("Che racchetta da padel per una donna? Peso e forma per livello, le racchette delle professioniste e i modelli femminili 2026 e 2027 con prezzo aggiornato.",
+            "Which padel racket for a woman? Weight and shape by level, the pros' rackets and the 2026 and 2027 women's models with up-to-date prices.",
+            "¿Qué pala de pádel para una mujer? Peso y forma según el nivel, las palas de las profesionales y los modelos femeninos 2026 y 2027 con precio actualizado.", "Quelle raquette de padel pour une femme ? Poids et forme selon le niveau, les raquettes des pros et les modèles femme 2026 et 2027 avec prix à jour."),
           L("Racchette da padel da donna", "Women's padel rackets", "Palas de pádel de mujer", "Raquettes de padel femme"), L("Racchette da donna", "Women's rackets", "Palas de mujer", "Raquettes femme"),
-          L("<p>Le racchette femminili sono in genere più leggere (spesso 340–360 g) e più maneggevoli, ma non sono obbligatorie: conta il peso che riesci a gestire senza affaticare il braccio. Qui trovi i modelli che i marchi presentano come femminili, molti firmati da giocatrici professioniste.</p>",
-            "<p>Women's rackets are generally lighter (often 340–360 g) and easier to handle, but they are not compulsory: what matters is the weight you can manage without tiring your arm. Here are the models the brands present as women's rackets, many signed by professional players.</p>",
-            "<p>Las palas femeninas suelen ser más ligeras (a menudo 340–360 g) y manejables, pero no son obligatorias: lo que cuenta es el peso que puedes manejar sin cansar el brazo. Aquí están los modelos que las marcas presentan como femeninos, muchos firmados por jugadoras profesionales.</p>", "<p>Les raquettes femme sont en général plus légères (souvent 340–360 g) et plus maniables, mais elles ne sont pas obligatoires : ce qui compte, c'est le poids que vous pouvez manier sans fatiguer le bras. Voici les modèles que les marques présentent comme féminins, beaucoup signés par des joueuses professionnelles.</p>"),
-          L(f"<p>Se cerchi una racchetta leggera senza limitarti ai modelli femminili, usa il filtro per livello e forma nella <a href=\"{P('racchette')}\">pagina Racchette</a>.</p>",
-            f"<p>If you want a light racket without limiting yourself to women's models, use the level and shape filters on the <a href=\"{P('racchette')}\">Rackets page</a>.</p>",
-            f"<p>Si buscas una pala ligera sin limitarte a los modelos femeninos, usa el filtro por nivel y forma en la <a href=\"{P('racchette')}\">página Palas</a>.</p>", f"<p>Si vous voulez une raquette légère sans vous limiter aux modèles femme, utilisez les filtres de niveau et de forme de la <a href=\"{P('racchette')}\">page Raquettes</a>.</p>"), items)
+          L("<p>Le racchette femminili sono in genere più leggere (spesso 340–360 g) e più maneggevoli, ma non sono obbligatorie: conta il peso che riesci a gestire senza affaticare il braccio. Qui trovi come scegliere, le racchette delle giocatrici professioniste e tutti i modelli femminili delle ultime collezioni.</p>",
+            "<p>Women's rackets are generally lighter (often 340–360 g) and easier to handle, but they are not compulsory: what matters is the weight you can manage without tiring your arm. Here is how to choose, the pro players' rackets and all the women's models from the latest collections.</p>",
+            "<p>Las palas femeninas suelen ser más ligeras (a menudo 340–360 g) y manejables, pero no son obligatorias: lo que cuenta es el peso que puedes manejar sin cansar el brazo. Aquí tienes cómo elegir, las palas de las jugadoras profesionales y todos los modelos femeninos de las últimas colecciones.</p>", "<p>Les raquettes femme sont en général plus légères (souvent 340–360 g) et plus maniables, mais elles ne sont pas obligatoires : ce qui compte, c'est le poids que vous pouvez manier sans fatiguer le bras. Voici comment choisir, les raquettes des joueuses professionnelles et tous les modèles femme des dernières collections.</p>"),
+          corpo_d, items, ld_extra=[faq_ld(qa)])
     G.append(("racchette-padel-donna", L("Racchette da padel da donna", "Women's padel rackets", "Palas de pádel de mujer", "Raquettes de padel femme"), len(items)))
 
     # economiche

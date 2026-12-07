@@ -725,10 +725,10 @@ def editore():
     return {"@type": "Organization", "name": "PadelMetrix", "url": SITO + P("home"), "sameAs": [u for _, u in SOCIAL]}
 
 
-def data_riga(femm=False):
+def data_riga(femm=False, iso=None):
     agg = L("Aggiornata" if femm else "Aggiornato", "Updated", "Actualizada" if femm else "Actualizado", "Mis à jour")
     by = L("a cura di", "by", "por", "par")
-    return f'<p class="note">{agg} {L("il ", "on ", "el ", "le ")}{data_txt()} · {by} <a href="{P("chi-siamo")}">Luca Bicchieri, PadelMetrix</a></p>'
+    return f'<p class="note">{agg} {L("il ", "on ", "el ", "le ")}{data_txt(iso) if iso else data_txt()} · {by} <a href="{P("chi-siamo")}">Luca Bicchieri, PadelMetrix</a></p>'
 
 
 PAGINE = []  # (percorso, {lingua: percorso}) per la sitemap
