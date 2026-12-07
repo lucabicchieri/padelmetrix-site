@@ -1,5 +1,14 @@
 [
 {
+"path": "/it/articoli/integratori-padel-cosa-serve-davvero/",
+"alt": {
+"it": "/it/articoli/integratori-padel-cosa-serve-davvero/",
+"en": "/en/articles/padel-supplements-what-actually-works/",
+"es": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
+"fr": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/"
+}
+},
+{
 "path": "/it/articoli/collezione-adidas-2027/",
 "alt": {
 "it": "/it/articoli/collezione-adidas-2027/",
@@ -474,6 +483,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/padel-supplements-what-actually-works/",
+"alt": {
+"it": "/it/articoli/integratori-padel-cosa-serve-davvero/",
+"en": "/en/articles/padel-supplements-what-actually-works/",
+"es": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
+"fr": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/"
 }
 },
 {
@@ -954,6 +972,15 @@
 }
 },
 {
+"path": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
+"alt": {
+"it": "/it/articoli/integratori-padel-cosa-serve-davvero/",
+"en": "/en/articles/padel-supplements-what-actually-works/",
+"es": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
+"fr": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/"
+}
+},
+{
 "path": "/es/articulos/coleccion-adidas-2027/",
 "alt": {
 "it": "/it/articoli/collezione-adidas-2027/",
@@ -1428,6 +1455,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/",
+"alt": {
+"it": "/it/articoli/integratori-padel-cosa-serve-davvero/",
+"en": "/en/articles/padel-supplements-what-actually-works/",
+"es": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
+"fr": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/"
 }
 },
 {
