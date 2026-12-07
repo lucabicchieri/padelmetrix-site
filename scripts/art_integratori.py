@@ -52,9 +52,10 @@ def art_integratori(db, fonte, faq, scrivi_articolo, tab):
     dq_box = ""
     if S.lang() == "it":
         dq_box = (f'<div class="box" style="border:2px solid #C6F432;border-radius:12px;padding:20px 24px;margin:28px 0;background:#F4FBE3"><b>Dove comprarli</b><br>'
-                  f'Sali minerali, creatina, caffeina in compresse, proteine e vitamina D si trovano in farmacia o nelle farmacie online, per esempio su '
-                  f'<a href="{DQ}" rel="sponsored nofollow noopener" target="_blank">DoctorQuality</a> (link di affiliazione: se acquisti, PadelMetrix riceve una piccola commissione, senza costi in più per te). '
-                  f'Prima di comprare, controlla in etichetta la dose per porzione e se il prodotto è adatto agli sportivi che fanno gare.</div>')
+                  f'Sali minerali, creatina, caffeina in compresse, proteine e vitamina D si trovano in farmacia o nelle farmacie online. '
+                  f'Prima di comprare, controlla in etichetta la dose per porzione e se il prodotto è adatto agli sportivi che fanno gare.'
+                  f'<br><a class="btn" style="margin-top:12px;display:inline-block" href="{DQ}" rel="sponsored nofollow noopener" target="_blank">Vedi gli integratori su DoctorQuality</a>'
+                  f' <span class="note" style="font-size:.8em;margin-left:6px">Link affiliato</span></div>')
 
     corpo = L(f'''<p><b>Per giocare a padel non serve nessun integratore: la base è mangiare in modo vario, bere e dormire bene. Pochi prodotti hanno prove scientifiche solide: la caffeina, la creatina e i sali minerali quando sudi molto. Per altri, come il magnesio contro i crampi, le prove sono scarse. Ecco cosa dicono gli studi, compresi i pochi fatti proprio sul padel.</b></p>
 <h2>Cosa usano i giocatori di padel</h2>
