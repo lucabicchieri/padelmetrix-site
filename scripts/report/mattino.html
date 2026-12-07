@@ -13,7 +13,7 @@
    COLOUR navy #14284b, bianco, giallo pallina #d9ef3a come accento, verde/rosso solo per le variazioni
    TYPE Barlow Condensed 700 per numeri e titoli + Barlow per il testo
    LAYOUT banda blu con titolo-verdetto e 4 punteggi (2x2 sul telefono), poi sezioni a tutta larghezza in una colonna di 980px */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1424);--ink:light-dark(#0f1a2b,#e9eef7);--soft:light-dark(#5b6678,#9aa7bb);--line:light-dark(#e3e8ef,#22304a);--panel:light-dark(#f4f7fb,#121d33);--court:#14284b;--court2:#1d3560;--ball:#d9ef3a;--su:light-dark(#1f8a4c,#4fd08a);--giu:light-dark(#c8382f,#ff7a70)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1424);--ink:light-dark(#0f1a2b,#e9eef7);--soft:light-dark(#5b6678,#9aa7bb);--line:light-dark(#e3e8ef,#22304a);--panel:light-dark(#f4f7fb,#121d33);--court:#14284b;--mark:light-dark(#14284b,#8fb6ff);--court2:#1d3560;--ball:#d9ef3a;--su:light-dark(#1f8a4c,#4fd08a);--giu:light-dark(#c8382f,#ff7a70)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
@@ -116,7 +116,7 @@ svg text{font:13px Barlow,sans-serif;fill:var(--soft)}
 .bars{display:grid;gap:8px}
 .bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 4.5em;gap:10px;align-items:center;font-size:15px}
 .bar .t{height:14px;background:var(--panel);border-radius:7px;overflow:hidden}
-.bar .t i{display:block;height:100%;background:var(--court);border-radius:7px}
+.bar .t i{display:block;height:100%;background:var(--mark);border-radius:7px}
 .bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .bar .v small{color:var(--soft)}
 </style>
@@ -207,13 +207,13 @@ const asse=(s,W,H,m,mx,fmt)=>{let t='';for(const v of [0,Math.round(mx/2),mx]){c
 const sA=$('s-amz'),sG=$('s-g');
 const draw=()=>{
   {const s=A.serie||[],W=sA.clientWidth,H=sA.clientHeight,m={l:30,r:8,t:12,b:24};if(W&&s.length){const mx=Math.max(4,...s.map(p=>p.v));const bw=(W-m.l-m.r)/s.length;
-    sA.innerHTML=asse(s,W,H,m,mx)+s.map((p,i)=>{const h=(p.v/mx)*(H-m.t-m.b);const ult=i===s.length-1;return `<rect x="${m.l+i*bw+1}" y="${H-m.b-h}" width="${Math.max(1,bw-2)}" height="${h}" rx="2" fill="${ult?'#d9ef3a':'var(--court)'}" stroke="${ult?'var(--court)':'none'}"><title>${gg(p.d)}: ${p.v} clic</title></rect>`}).join('')}}
+    sA.innerHTML=asse(s,W,H,m,mx)+s.map((p,i)=>{const h=(p.v/mx)*(H-m.t-m.b);const ult=i===s.length-1;return `<rect x="${m.l+i*bw+1}" y="${H-m.b-h}" width="${Math.max(1,bw-2)}" height="${h}" rx="2" fill="${ult?'#d9ef3a':'var(--mark)'}" stroke="${ult?'var(--mark)':'none'}"><title>${gg(p.d)}: ${p.v} clic</title></rect>`}).join('')}}
   {const s=G.imp||[],W=sG.clientWidth,H=sG.clientHeight,m={l:34,r:8,t:12,b:24};if(W&&s.length){const mx=Math.max(G.pre_max+20,...s.map(p=>p.v));const X=i=>m.l+(i+.5)*(W-m.l-m.r)/s.length,Y=v=>H-m.b-(v/mx)*(H-m.t-m.b);
     const band=`<rect x="${m.l}" y="${Y(G.pre_max)}" width="${W-m.l-m.r}" height="${Y(G.pre_min)-Y(G.pre_max)}" fill="var(--su)" opacity=".12"/><text x="${W-m.r-4}" y="${Y(G.pre_max)+16}" text-anchor="end">livello prima del crollo</text>`;
     const pts=s.map((p,i)=>`${X(i)},${Y(p.v)}`).join(' ');
     const i10=s.findIndex(p=>p.d==='2026-11-10');const mark=i10>=0?`<line x1="${X(i10)}" x2="${X(i10)}" y1="${m.t}" y2="${H-m.b}" stroke="var(--giu)" stroke-dasharray="3 3"/><text x="${X(i10)+4}" y="${m.t+10}">core update</text>`:'';
     const last=s[s.length-1];
-    sG.innerHTML=band+asse(s,W,H,m,mx)+mark+`<polyline points="${pts}" fill="none" stroke="var(--court)" stroke-width="2.5"/>`+s.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.v)}" r="${i===s.length-1?4.5:2.5}" fill="${i===s.length-1?'#d9ef3a':'var(--court)'}" stroke="var(--court)"><title>${gg(p.d)}: ${p.v} impressioni</title></circle>`).join('')+`<text x="${X(s.length-1)-6}" y="${Y(last.v)-10}" text-anchor="end">${last.v}</text>`}}
+    sG.innerHTML=band+asse(s,W,H,m,mx)+mark+`<polyline points="${pts}" fill="none" stroke="var(--mark)" stroke-width="2.5"/>`+s.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.v)}" r="${i===s.length-1?4.5:2.5}" fill="${i===s.length-1?'#d9ef3a':'var(--mark)'}" stroke="var(--mark)"><title>${gg(p.d)}: ${p.v} impressioni</title></circle>`).join('')+`<text x="${X(s.length-1)-6}" y="${Y(last.v)-10}" text-anchor="end">${last.v}</text>`}}
 };
 const ro=new ResizeObserver(draw);ro.observe(sA);ro.observe(sG);
 }

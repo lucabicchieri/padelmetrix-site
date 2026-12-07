@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PadelMetrix settimana</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: il resoconto della settimana, stesso tabellone del report del mattino
+   IDEA il tabellone segnapunti di un campo da padel: navy, numeri condensati, pallina gialla per ciò che conta
+   PICTURE quattro punteggi della settimana con 12 settimane di andamento, poi i tre grafici a 12 settimane
+   COLOUR navy #14284b, bianco, giallo pallina #d9ef3a come accento, verde/rosso solo per le variazioni
+   TYPE Barlow Condensed 700 per numeri e titoli + Barlow per il testo
+   LAYOUT banda navy con verdetto e 4 punteggi (2x2 sul telefono), poi i 2 suggerimenti e le sezioni in una colonna di 980px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0c1424);--ink:light-dark(#0f1a2b,#e9eef7);--soft:light-dark(#5b6678,#9aa7bb);--line:light-dark(#e3e8ef,#22304a);--panel:light-dark(#f4f7fb,#121d33);--court:#14284b;--mark:light-dark(#14284b,#8fb6ff);--court2:#1d3560;--ball:#d9ef3a;--su:light-dark(#1f8a4c,#4fd08a);--giu:light-dark(#c8382f,#ff7a70);--link:light-dark(#14284b,#8fb6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.num,.big{font-family:"Barlow Condensed",Barlow,sans-serif;letter-spacing:-.01em}
+h2{font-size:28px;line-height:1.1;margin:0 0 4px}
+.wrap{max-width:980px;margin:0 auto;padding:0 max(16px,4vw)}
+.sec{padding:28px 0;border-top:1px solid var(--line)}
+.sub{color:var(--soft);margin:0 0 14px;font-size:15px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid var(--line)}th{color:var(--soft);font-weight:500;font-size:13px}td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.p{overflow-wrap:anywhere}
+.su{color:var(--su)}.giu{color:var(--giu)}
+.due{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+@media(max-width:700px){.due{grid-template-columns:minmax(0,1fr)}}
+.fig{position:relative;height:200px}.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13px Barlow,sans-serif;fill:var(--soft)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--court);color:#fff;padding:22px 0 26px;background-image:linear-gradient(90deg,transparent calc(50% - 1px),rgba(255,255,255,.1) calc(50% - 1px),rgba(255,255,255,.1) calc(50% + 1px),transparent calc(50% + 1px))}
+.top .riga{font-size:14px;opacity:.85;margin:0 0 6px}
+.top h1{font-size:clamp(30px,6vw,46px);line-height:1.05;margin:0 0 10px;text-wrap:balance;max-width:26ch}
+.top p.sint{margin:0 0 20px;max-width:64ch;opacity:.95}
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.k{background:var(--court2);border-radius:10px;padding:12px 12px 8px;display:flex;flex-direction:column;gap:2px}
+.k .nome{font-size:14px;opacity:.85}
+.k .num{font-size:clamp(40px,7vw,56px);line-height:1;font-weight:700}
+.k .num.acc{color:var(--ball)}
+.k .d{font-size:13px;line-height:1.3}
+.k .d.su{color:#9ff0bd}.k .d.giu{color:#ffb3ad}
+.k .nota{font-size:13px;opacity:.7;line-height:1.3}
+.k svg{width:100%;height:34px;margin-top:4px}
+@media(max-width:700px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<header class="top"><div class="wrap">
+  <p class="riga" id="riga"></p>
+  <h1 id="titolo"></h1>
+  <p class="sint" id="sintesi"></p>
+  <div class="kpi" id="kpi"></div>
+</div></header>
+
+<style>
+.sug{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.s{border:1px solid var(--line);border-top:6px solid var(--ball);border-radius:10px;padding:14px;background:var(--panel)}
+.s .tipo{font-size:13px;color:var(--soft)}
+.s b{display:block;font-size:18px;line-height:1.25;margin:2px 0 6px}
+.s .imp{margin:0 0 8px}
+.s ol{margin:0;padding-left:20px}.s li{margin:3px 0}
+@media(max-width:700px){.sug{grid-template-columns:minmax(0,1fr)}}
+</style>
+<main class="wrap">
+<section class="sec">
+  <h2>Due mosse per la prossima settimana</h2>
+  <div class="sug" id="sug"></div>
+</section>
+
+<section class="sec">
+  <h2>Le ultime 12 settimane</h2>
+  <p class="sub">Settimana per settimana; in giallo l'ultima. La fascia verde è il livello di Google prima del crollo del 10 novembre.</p>
+  <div class="due" style="grid-template-columns:repeat(3,minmax(0,1fr))" id="tre">
+    <div><b>Visite</b><div class="fig"><svg id="t1" role="img" aria-label="Visite per settimana"></svg></div></div>
+    <div><b>Clic verso Amazon</b><div class="fig"><svg id="t2" role="img" aria-label="Clic verso Amazon per settimana"></svg></div></div>
+    <div><b>Impressioni Google</b><div class="fig"><svg id="t3" role="img" aria-label="Impressioni Google per settimana"></svg></div></div>
+  </div>
+  <style>@media(max-width:700px){#tre{grid-template-columns:minmax(0,1fr)!important}}</style>
+</section>
+
+<section class="sec">
+  <h2>Google</h2>
+  <p class="sub" id="g-sub"></p>
+  <p class="sub" style="margin-bottom:6px">Le ricerche di tendenza e dove siamo</p>
+  <div class="scroll"><table><thead><tr><th>Ricerca</th><th class="n">Posizione</th><th class="n">Impr.</th><th class="n">Clic</th><th>Nota</th></tr></thead><tbody id="kw"></tbody></table></div>
+  <div class="due" style="margin-top:20px">
+    <div><p class="sub" style="margin-bottom:6px">Query con più impressioni</p>
+      <div class="scroll"><table><thead><tr><th>Query</th><th class="n">Impr.</th><th class="n">Pos.</th></tr></thead><tbody id="q"></tbody></table></div></div>
+    <div><p class="sub" style="margin-bottom:6px">Pagine con più impressioni</p>
+      <div class="scroll"><table><thead><tr><th>Pagina</th><th class="n">Impr.</th><th class="n">Pos.</th></tr></thead><tbody id="pg"></tbody></table></div></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Visite per lingua</h2>
+  <p class="sub" id="comm-lingue"></p>
+  <div class="scroll"><table><thead><tr><th>Lingua</th><th class="n">Visite</th><th class="n">Var.</th><th class="n">Utenti</th><th class="n">Impr. Google</th><th class="n">Var.</th><th class="n">Clic</th></tr></thead><tbody id="lingue"></tbody></table></div>
+</section>
+
+<style>
+.bars{display:grid;gap:8px}
+.bar{display:grid;grid-template-columns:9.5em minmax(0,1fr) 5.5em;gap:10px;align-items:center;font-size:15px}
+.bar .t{height:14px;background:var(--panel);border-radius:7px;overflow:hidden;position:relative}
+.bar .t i{display:block;height:100%;background:var(--court);border-radius:7px}
+:root[data-theme=dark] .bar .t i{background:#8fb6ff}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .bar .t i{background:#8fb6ff}}
+.bar .v{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.bar .v small{color:var(--soft)}
+.lista{list-style:none;margin:0;padding:0}
+.lista li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:15px}
+.lista li span:first-child{overflow-wrap:anywhere}
+.lista li span:last-child{font-variant-numeric:tabular-nums;font-weight:600}
+.cifre{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
+.c{background:var(--panel);border-radius:10px;padding:10px 12px}
+.c .big{font-size:32px;font-weight:700;line-height:1}
+.c span{display:block;color:var(--soft);font-size:14px}
+@media(max-width:700px){.cifre{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="sec">
+  <h2>Analytics</h2>
+  <div class="cifre" id="cifre"></div>
+  <div class="due">
+    <div><p class="sub" style="margin-bottom:6px">Visite per canale (settimana prima in grigio)</p><div class="bars" id="canali"></div>
+      <p class="sub" style="margin:18px 0 6px">Siti di provenienza</p><ul class="lista" id="fonti"></ul></div>
+    <div><p class="sub" style="margin-bottom:6px">Pagine più viste</p>
+      <div class="scroll"><table><thead><tr><th>Pagina</th><th class="n">Viste</th><th class="n">Utenti</th></tr></thead><tbody id="pagine"></tbody></table></div>
+      <p class="sub" style="margin:18px 0 6px">Paesi (utenti)</p><ul class="lista" id="paesi"></ul></div>
+  </div>
+</section>
+
+<section class="sec">
+  <h2>Clic verso Amazon per pagina</h2>
+  <ul class="lista" id="amz"></ul>
+</section>
+
+<section class="sec"><p class="sub" id="note"></p></section>
+</main>
+
+<script id="dati" type="application/json">/*DATI*/{}</script>
+<script>
+{
+const R=JSON.parse(document.getElementById('dati').textContent||'{}');
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const nf=v=>Number(v).toLocaleString('it-IT',{maximumFractionDigits:1});
+const corto=p=>{const t=String(p).replace(/\/$/,'');const m=t.match(/^\/(it|en|es|fr)(?:\/(.*))?$/);return m?(m[2]?m[1]+' · '+m[2]:'home '+m[1]):(t||'home')};
+const pv=v=>v===null||v===undefined?'<span class="sub">–</span>':`<span class="${v>=0?'su':'giu'}">${v>=0?'+':''}${v}%</span>`;
+
+$('riga').textContent=`Report settimanale · ${R.periodo||''}`;
+$('titolo').textContent=R.titolo||'';
+$('sintesi').textContent=R.sintesi||'';
+
+const spark=(s,acc)=>{if(!s.length)return '';const W=200,H=34,mx=Math.max(1,...s),st=W/Math.max(1,s.length-1);
+  const pts=s.map((v,i)=>[i*st,H-3-(v/mx)*(H-8)]);const last=pts[pts.length-1];
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true"><polyline points="${pts.map(p=>p.join(',')).join(' ')}" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.6" vector-effect="non-scaling-stroke"/><circle cx="${last[0]}" cy="${last[1]}" r="3.2" fill="${acc?'#d9ef3a':'#fff'}"/></svg>`};
+$('kpi').innerHTML=(R.kpi||[]).map((k,i)=>{const t=k.var===null?'pari':k.var>=10?'su':k.var<=-10?'giu':'pari';const d=k.var===null?`settimana prima: ${k.prec}`:`${k.var>=0?'+':''}${k.var}% sulla settimana prima (${nf(k.prec)})`;
+  return `<div class="k"><span class="nome">${esc(k.nome)}</span><span class="num${i===1?' acc':''}">${nf(k.valore)}</span><span class="d ${t}">${esc(d)}</span><span class="nota">${esc(k.nota)}</span>${spark(k.serie||[],i===1)}</div>`}).join('');
+
+$('sug').innerHTML=(R.suggerimenti||[]).map(s=>`<div class="s"><span class="tipo">${esc(s.tipo)}</span><b>${esc(s.titolo)}</b><p class="imp">${esc(s.impatto)}</p><ol>${(s.passi||[]).map(p=>`<li>${esc(p)}</li>`).join('')}</ol></div>`).join('');
+
+const T=R.trend||{};
+$('g-sub').textContent=(R.periodo_gsc||'')+'.';
+$('kw').innerHTML=(R.keyword||[]).map(k=>`<tr><td>${esc(k.kw)}</td><td class="n">${k.pos===null||k.pos===undefined||k.pos===''?'–':esc(k.pos)}</td><td class="n">${esc(k.imp??0)}</td><td class="n">${esc(k.clic??0)}</td><td>${esc(k.nota||'')}</td></tr>`).join('');
+$('q').innerHTML=(R.query||[]).map(q=>`<tr><td class="p">${esc(q.q)}</td><td class="n">${q.imp}</td><td class="n">${q.pos}</td></tr>`).join('');
+$('pg').innerHTML=(R.pagine_g||[]).map(p=>`<tr><td class="p">${esc(corto(p.p))}</td><td class="n">${p.imp}</td><td class="n">${p.pos}</td></tr>`).join('');
+
+$('comm-lingue').textContent=R.commento_lingue||'';
+$('lingue').innerHTML=(R.lingue||[]).map(l=>`<tr><td>${esc(l.nome)}</td><td class="n">${l.s}</td><td class="n">${pv(l.sv)}</td><td class="n">${l.u}</td><td class="n">${l.i}</td><td class="n">${pv(l.iv)}</td><td class="n">${l.c} <span class="sub">(${l.cp})</span></td></tr>`).join('');
+
+const B=R.comportamento||{};
+$('cifre').innerHTML=[[nf(B.pag_sess),'pagine per visita'],[Math.floor((B.durata||0)/60)+':'+String((B.durata||0)%60).padStart(2,'0'),'durata media'],[(B.interazione||0)+'%',`interazione (prima ${B.interazione_prec||0}%)`],[(R.mobile||0)+'%','da cellulare']].map(c=>`<div class="c"><div class="big">${c[0]}</div><span>${esc(c[1])}</span></div>`).join('');
+const C=R.canali||[],mc=Math.max(1,...C.map(c=>Math.max(c.s,c.p)));
+$('canali').innerHTML=C.map(c=>`<div class="bar"><span>${esc(c.nome)}</span><span class="t"><i style="width:${c.s/mc*100}%"></i></span><span class="v">${c.s} <small>(${c.p})</small></span></div>`).join('');
+$('fonti').innerHTML=(R.fonti||[]).map(f=>`<li><span>${esc(f.nome)}</span><span>${f.s}</span></li>`).join('');
+$('pagine').innerHTML=(R.pagine||[]).map(p=>`<tr><td class="p">${esc(corto(p.p))}</td><td class="n">${p.v}</td><td class="n">${p.u}</td></tr>`).join('');
+$('paesi').innerHTML=(R.paesi||[]).map(p=>`<li><span>${esc(p.nome)}</span><span>${p.u}</span></li>`).join('');
+$('amz').innerHTML=(R.amazon_pagine||[]).map(p=>`<li><span>${esc(corto(p.p))}</span><span>${p.v}</span></li>`).join('')||'<li><span>Nessun clic questa settimana</span><span></span></li>';
+const note=[...(R.note||[]),...(R.errori||[]).map(e=>'Errore nei dati: '+e)];
+$('note').textContent=note.join(' ')||'Dati: Google Analytics 4 e Search Console.';
+
+const barre=(svg,s,band)=>{const W=svg.clientWidth,H=svg.clientHeight;if(!W||!s||!s.length)return;const m={l:34,r:6,t:14,b:22};
+  const mx=Math.max(4,band?band[1]*1.08:0,...s.map(p=>p.v));const bw=(W-m.l-m.r)/s.length;const Y=v=>H-m.b-(v/mx)*(H-m.t-m.b);
+  let t='';if(band)t+=`<rect x="${m.l}" y="${Y(band[1])}" width="${W-m.l-m.r}" height="${Y(band[0])-Y(band[1])}" fill="var(--su)" opacity=".13"/>`;
+  for(const v of [0,Math.round(mx/2),Math.round(mx)])t+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="var(--line)"/><text x="${m.l-5}" y="${Y(v)+4}" text-anchor="end">${v}</text>`;
+  s.forEach((p,i)=>{const ult=i===s.length-1;t+=`<rect x="${m.l+i*bw+1.5}" y="${Y(p.v)}" width="${Math.max(1,bw-3)}" height="${H-m.b-Y(p.v)}" rx="2" fill="${ult?'#d9ef3a':'var(--mark)'}" stroke="${ult?'var(--mark)':'none'}"><title>Settimana dal ${p.etichetta}: ${nf(p.v)}</title></rect>`;
+    if(i===0||ult)t+=`<text x="${m.l+(i+.5)*bw}" y="${H-5}" text-anchor="${i===0?'start':'end'}">${esc(p.etichetta)}</text>`});
+  const l=s[s.length-1];t+=`<text x="${W-m.r}" y="${Math.max(12,Y(l.v)-6)}" text-anchor="end" style="fill:var(--ink);font-weight:600">${nf(l.v)}</text>`;
+  svg.innerHTML=t};
+const s1=$('t1'),s2=$('t2'),s3=$('t3');
+const draw=()=>{barre(s1,T.sessioni);barre(s2,T.amazon);barre(s3,T.impressioni,[T.pre_min,T.pre_max])};
+const ro=new ResizeObserver(draw);ro.observe(s1);ro.observe(s2);ro.observe(s3);
+}
+</script>
+</body>
+</html>
