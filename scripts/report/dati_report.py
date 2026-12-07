@@ -88,6 +88,8 @@ def main():
         dati["gsc_pagine"] = gsc(s, sito, a, b, ["page"], 50)
         dati["gsc_paesi"] = gsc(s, sito, a, b, ["country"], 10)
         dati["gsc_dispositivi"] = gsc(s, sito, a, b, ["device"], 5)
+        # andamento lungo (12 settimane) per i grafici del report del venerdì
+        dati["gsc_giorni_84"] = gsc(s, sito, b - dt.timedelta(days=83), b, ["date"], 100)
         for k, (x, y) in (("gsc_lingue", (a, b)), ("gsc_lingue_prec", (pa, pb))):
             acc = {}
             for r in gsc(s, sito, x, y, ["page"], 25000):
@@ -124,6 +126,8 @@ def main():
             dati["ga_clic_amazon"] = ga(s, prop, a, b, ["eventName"], ["eventCount"], 5, filtro=amazon)
             dati["ga_clic_amazon_prec"] = ga(s, prop, pa, pb, ["eventName"], ["eventCount"], 5, filtro=amazon)
             dati["ga_clic_amazon_pagine"] = ga(s, prop, a, b, ["pagePath"], ["eventCount"], 15, filtro=amazon, ordina="eventCount")
+            dati["ga_giorni_84"] = ga(s, prop, b - dt.timedelta(days=83), b, ["date"], ["sessions", "activeUsers"], 100)
+            dati["ga_amazon_giorni_84"] = ga(s, prop, b - dt.timedelta(days=83), b, ["date"], ["eventCount"], 100, filtro=amazon)
         except Exception as ex:  # noqa: BLE001
             errori.append(str(ex))
     else:
