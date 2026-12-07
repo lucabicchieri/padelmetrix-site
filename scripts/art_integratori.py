@@ -9,7 +9,7 @@ IN_SLUG = "integratori-padel-cosa-serve-davvero"
 S.SLUG[IN_SLUG] = ("padel-supplements-what-actually-works", "suplementos-padel-que-funciona-de-verdad")
 S.SLUG_FR[IN_SLUG] = "complements-alimentaires-padel-ce-qui-marche-vraiment"
 
-DQ = "https://www.awin1.com/cread.php?awinmid=121176&amp;awinaffid=3179026"
+DQ = "https://www.awin1.com/cread.php?awinmid=121176&amp;awinaffid=3179026&amp;ued=https%3A%2F%2Fwww.doctorquality.it%2Fcategoria-prodotto%2Fintegratori-e-vitamine%2F"
 
 IF = {
     "caf26": ("Conejero et al., Padel Scientific Journal 2026", "https://revista-padel.unex.es/index.php/padel/article/download/2433/2171/8088"),
