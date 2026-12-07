@@ -48,6 +48,14 @@ def main():
     except Exception as e:  # noqa: BLE001
         out["errori"].append(f"GA4 referral: {e}")
     try:
+        # Clic in uscita verso Amazon: andamento 28 giorni e pagine di ieri
+        amazon = {"filter": {"fieldName": "linkDomain", "stringFilter": {"matchType": "CONTAINS", "value": "amazon"}}}
+        out["ga_amazon_giorni"] = sorted(ga(s, prop, g - dt.timedelta(days=27), g, ["date"], ["eventCount"], limite=100, filtro=amazon), key=lambda r: r["date"])
+        out["ga_amazon_pagine"] = ga(s, prop, g, g, ["pagePath"], ["eventCount"], limite=15, ordina="eventCount", filtro=amazon)
+        out["ga_amazon_pagine_7g"] = ga(s, prop, g - dt.timedelta(days=6), g, ["pagePath"], ["eventCount"], limite=15, ordina="eventCount", filtro=amazon)
+    except Exception as e:  # noqa: BLE001
+        out["errori"].append(f"GA4 Amazon: {e}")
+    try:
         out["gsc_giorni"] = gsc_all(s, g - dt.timedelta(days=27), oggi, ["date"], limite=100)
         out["gsc_query"] = gsc_all(s, g, g, ["query"], limite=40)
         out["gsc_pagine"] = gsc_all(s, g, g, ["page"], limite=30)
