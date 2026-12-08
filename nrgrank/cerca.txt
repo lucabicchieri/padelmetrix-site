@@ -1,0 +1,34 @@
+# slug<TAB>parole chiave (ricerca su amazon.it per NRGRank)
+ecoflow-delta-3-plus	EcoFlow DELTA 3 Plus
+ecoflow-delta-3-max	EcoFlow DELTA 3 Max
+bluetti-elite-100-v2	BLUETTI Elite 100 V2
+bluetti-elite-200-v2	BLUETTI Elite 200 V2
+jackery-explorer-1000-v2	Jackery Explorer 1000 v2
+jackery-explorer-1000-plus	Jackery Explorer 1000 Plus
+jackery-explorer-1500-ultra	Jackery Explorer 1500 Ultra
+anker-solix-c1000-gen-2	Anker SOLIX C1000 Gen 2
+anker-solix-c2000-gen-2	Anker SOLIX C2000 Gen 2
+dji-power-1000-v2	DJI Power 1000 V2
+dji-power-1000-mini	DJI Power 1000 Mini
+dji-power-2000	DJI Power 2000
+bal-anker-solarbank-3	Anker SOLIX Solarbank 3 E2700 Pro
+bal-ecoflow-stream-ultra	EcoFlow STREAM Ultra
+bal-zendure-solarflow-2400	Zendure SolarFlow 2400 Pro
+bal-marstek-venus-e	Marstek Venus E 3.0
+bal-bluetti-balco	BLUETTI Balco 500
+bal-jackery-navi-2000	Jackery Navi 2000
+tado-x-smart-radiator-thermostat	tado Termostato Smart per Radiatori X
+eve-thermo	Eve Thermo valvola termostatica Matter
+netatmo-smart-radiator-valves	Netatmo valvole termostatiche intelligenti
+shelly-blu-trv	Shelly BLU TRV
+fritz-smart-thermo-302	FRITZ!Smart Thermo 302
+homematic-ip-radiator-thermostat	Homematic IP termostato radiatore
+shelly-pro-3em	Shelly Pro 3EM
+shelly-em-gen3	Shelly EM Gen3
+shelly-plug-s-gen3	Shelly Plug S Gen3
+tapo-p110m	Tapo P110M
+fritz-smart-energy-200	FRITZ!Smart Energy 200
+ariston-nuos-plus-200	Ariston Nuos Plus 200 scaldabagno pompa di calore
+ariston-nuos-split-inverter-200	Ariston Nuos Split Inverter 200
+stiebel-eltron-wwk-i-300-plus	Stiebel Eltron WWK-I 300 Plus
+daikin-altherma-m-hw-260	Daikin Altherma M HW 260

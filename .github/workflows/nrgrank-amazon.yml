@@ -1,0 +1,43 @@
+name: NRGRank Amazon
+# Immagini e prezzi Amazon.it per nrgrank.com (stesso account Associates, tag nrgrank-21)
+on:
+  schedule:
+    - cron: "41 5,17 * * *"
+  workflow_dispatch:
+    inputs:
+      modo:
+        description: "cerca = candidati ASIN, immagini = aggiorna nrgrank/immagini.json"
+        default: "immagini"
+permissions:
+  contents: write
+concurrency:
+  group: nrgrank-amazon
+  cancel-in-progress: false
+jobs:
+  nrgrank:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Creators API
+        env:
+          CREATORS_CREDENTIAL_ID: ${{ secrets.CREATORS_CREDENTIAL_ID }}
+          CREATORS_CREDENTIAL_SECRET: ${{ secrets.CREATORS_CREDENTIAL_SECRET }}
+          CREATORS_VERSION: ${{ secrets.CREATORS_VERSION }}
+        run: python3 scripts/amazon/nrgrank.py ${{ github.event.inputs.modo || 'immagini' }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nrgrank-out
+          path: amazon-out/
+          if-no-files-found: ignore
+      - name: Salva se cambiato
+        if: ${{ (github.event.inputs.modo || 'immagini') == 'immagini' }}
+        run: |
+          git config user.name "padelmetrix-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add nrgrank/immagini.json
+          if git diff --cached --quiet; then echo "Nessuna novità"; exit 0; fi
+          git commit -m "NRGRank: aggiorna immagini Amazon"
+          git pull --rebase -q origin main
+          git push
