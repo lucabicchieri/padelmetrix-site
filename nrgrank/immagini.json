@@ -1,0 +1,203 @@
+{
+ "aggiornato": "2026-12-08T13:33Z",
+ "prodotti": {
+  "ecoflow-delta-3-plus": {
+   "asin": "B0DFPW2Y2C",
+   "img": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio",
+   "prezzo": "749,00 €",
+   "euro": 749.0
+  },
+  "ecoflow-delta-3-max": {
+   "asin": "B0FXDR9YC1",
+   "img": "https://m.media-amazon.com/images/I/313+gmJ6V5L._SL500_.jpg",
+   "w": 400,
+   "h": 500,
+   "titolo": "Power station portatile EF ECOFLOW DELTA 3 Max, batteria LiFePO₄ da 2048 Wh | Uscita X-Boost da 2400 W, ricarica ultrarapida 0–80% in 51 min, generatore solare per backup domestico, camper ed esterni",
+   "prezzo": "1.049,00 €",
+   "euro": 1049.0
+  },
+  "bluetti-elite-100-v2": {
+   "asin": "B0F9PKNWS1",
+   "img": "https://m.media-amazon.com/images/I/31P5ROa5O1L._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "BLUETTI Elite 100 V2 Centrale Elettrica Portatile, LFP Batteria da 1024Wh | 2 Uscite CA 1800W (3600W Picco), 35% Più Piccolo, Alimentazione per campeggio, Interruzioni, Backup UPS",
+   "prezzo": "499,00 €",
+   "euro": 499.0
+  },
+  "bluetti-elite-200-v2": {
+   "asin": "B0DRFZ8C31",
+   "img": "https://m.media-amazon.com/images/I/51-34lxNq7L._SL500_.jpg",
+   "w": 500,
+   "h": 411,
+   "titolo": "BLUETTI Elite 200 V2 Centrale Elettrica Portatile con Batteria LFP | Batteria LFP da 2073,6Wh, 2 Uscite AC 2600W (3900W Power Lifting), Durata 17 Anni, ideale per Campeggio, Off-grid, Emergenza",
+   "prezzo": "999,00 €",
+   "euro": 999.0
+  },
+  "jackery-explorer-1000-plus": {
+   "asin": "B0C27SX47T",
+   "img": "https://m.media-amazon.com/images/I/41ufBlkxoIL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Centrale elettrica portatile Jackery Explorer 1000 plus, con presa AC a onda sinusoidale pura, batteria al litio di riserva da 1264 Wh per esterni, picnic, pesca, viaggi, feste, campeggio",
+   "prezzo": "499,99 €",
+   "euro": 499.99
+  },
+  "anker-solix-c1000-gen-2": {
+   "asin": "B0FN7MSY4L",
+   "img": "https://m.media-amazon.com/images/I/41r7WZizTYL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Anker SOLIX C1000 Gen 2 Stazione di Energia Portatile, Generatore Solare da 2000 W (Picco di 3000 W),Ricarica Completa in 49 Minuti, Batteria LiFePO4 da 1024 Wh per Backup Domestico",
+   "prezzo": "699,99 €",
+   "euro": 699.99
+  },
+  "anker-solix-c2000-gen-2": {
+   "asin": "B0GXFYM98G",
+   "img": "https://m.media-amazon.com/images/I/31GpEgRGtrL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "ANKER SOLIX C2000 - Gen 2 - tragbares kraftwerk",
+   "prezzo": "1.186,99 €",
+   "euro": 1186.99
+  },
+  "dji-power-1000-v2": {
+   "asin": "B0FC67CQJH",
+   "img": "https://m.media-amazon.com/images/I/31D-HxW8qvL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "DJI Power 1000 V2 power station portatile, batteria LFP da 1024 Wh | Dimensioni compatte, uscita stabile da 2600 W, generatore elettrico per casa, campeggio, camper, off-grid",
+   "prezzo": "549,00 €",
+   "euro": 549.0
+  },
+  "dji-power-1000-mini": {
+   "asin": "B0GJC2M84T",
+   "img": "https://m.media-amazon.com/images/I/31pW1mHCc9L._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "DJI Power 1000 Mini power station portatile, batteria LFP 1008 Wh | Dimensioni compatte, potenza max di 1000 W, ricarica da 0% a 80% in 58 minuti, caricatore per auto integrato e MPPT",
+   "prezzo": "479,00 €",
+   "euro": 479.0
+  },
+  "dji-power-2000": {
+   "asin": "B0F2T77FCV",
+   "img": "https://m.media-amazon.com/images/I/41HZ09EZHXL._SL500_.jpg",
+   "w": 500,
+   "h": 411,
+   "titolo": "DJI Power 2000 stazione di alimentazione portatile, batteria LFP da 2048 Wh | Dimensioni compatte, uscita stabile da 3000 W, ricarica rapida, generatore elettrico per casa, campeggio e camper, off-grid",
+   "prezzo": "999,00 €",
+   "euro": 999.0
+  },
+  "tado-x-smart-radiator-thermostat": {
+   "asin": "B0CWPGN3YG",
+   "img": "https://m.media-amazon.com/images/I/41kxLSKZIAL._SL500_.jpg",
+   "w": 400,
+   "h": 500,
+   "titolo": "tado° Testa Termostatica Intelligente X | Controllo per app e Smart speaker (Alexa, Siri, Google Assistant), Controllo del riscaldamento, Installazione facile",
+   "prezzo": "69,99 €",
+   "euro": 69.99
+  },
+  "eve-thermo": {
+   "asin": "B0G44ZT6G3",
+   "img": "https://m.media-amazon.com/images/I/41alAv290jL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Eve Thermo (Matter, 5ª gen): valvola termostatica intelligente, nuovo design, controllo automatico della temperatura, richiede Amazon Alexa, Apple Home,necessario Thread Border Router",
+   "prezzo": "59,99 €",
+   "euro": 59.99
+  },
+  "netatmo-smart-radiator-valves": {
+   "asin": "B0H8DFL67W",
+   "img": "https://m.media-amazon.com/images/I/31VYUnzyBwL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Valvola Termostatica Smart Netatmo ORIGINAL - Radiatori ad Acqua Calda, Installazione Facile con Adattatori Inclusi, Controllo Stanza per Stanza, Risparmio Energetico, Compatibile con Matter - NVO",
+   "prezzo": "59,99 €",
+   "euro": 59.99
+  },
+  "shelly-blu-trv": {
+   "asin": "B0H8Y7KJT3",
+   "img": "https://m.media-amazon.com/images/I/41Oe6EPziAL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Shelly BLU TRV V2 - Valvola Termostatica Smart Zigbee e Bluetooth | Testa Termostatica per Termosifoni, Programmabile, Controllo App e Piattaforme, Modalità Boost, Gateway Richiesto",
+   "prezzo": "35,90 €",
+   "euro": 35.9
+  },
+  "fritz-smart-thermo-302": {
+   "asin": "B0DFWXY3VY",
+   "img": "https://m.media-amazon.com/images/I/31GhENxHFFL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "FRITZ! AVM DECT 302 Termostato Intelligente per un Riscaldamento Efficiente e Ottimale Comfort per la Tua Smart Home, Funziona con i Radaitori Più Comuni e Una FRITZ!Box con Base DECT Integrata",
+   "prezzo": "79,00 €",
+   "euro": 79.0
+  },
+  "homematic-ip-radiator-thermostat": {
+   "asin": "B00ZQG6OTO",
+   "img": "https://m.media-amazon.com/images/I/31bCelJYGAS._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Homematic IP Domotica Termostato per Radiatori, 140280A0",
+   "prezzo": "54,99 €",
+   "euro": 54.99
+  },
+  "shelly-pro-3em": {
+   "asin": "B0918NR3YC",
+   "img": "https://m.media-amazon.com/images/I/31xCL3VCz8L._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Shelly Pro 3EM contatore di energia intelligente Wi-Fi, (1pz) | Monitora in tempo reale energia, potenza e consumi elettrici, Misuratore Consumo di Corrente Trifase, scenari personalizzati.",
+   "prezzo": "69,90 €",
+   "euro": 69.9
+  },
+  "shelly-em-gen3": {
+   "asin": "B0DKFY2ZNV",
+   "img": "https://m.media-amazon.com/images/I/41nGFP63+hL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Shelly EM Gen3 contatore energetico smart + trasformatore di corrente 50A | Wi-Fi e bluetooth, monofase, 2 canali, fino a 80A, monitoraggio consumi. Controllo da app. Alexa, Google Home, Android, IOS",
+   "prezzo": "58,90 €",
+   "euro": 58.9
+  },
+  "shelly-plug-s-gen3": {
+   "asin": "B0DJFQXTY2",
+   "img": "https://m.media-amazon.com/images/I/41NxGtic2zL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Shelly Plug S Gen3 Nero - Presa Smart Matter 12 A (2500 W), Tipo F | Wi-Fi, Misurazione del consumo energetico, Controllo da remoto, Compatibile con Apple Homekit, Alexa, Google Home",
+   "prezzo": "19,90 €",
+   "euro": 19.9
+  },
+  "tapo-p110m": {
+   "asin": "B0CJ9R466Z",
+   "img": "https://m.media-amazon.com/images/I/41BksgzDVoL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Tapo P110M Presa Smart Matter WiFi Monitoraggio Energia Timer Alexa Google | Per Elettrodomestici e Lampade, Monitora i Consumi, Controllo da App, Programmazione Oraria, Timer e Controllo Remoto",
+   "prezzo": "12,99 €",
+   "euro": 12.99
+  },
+  "ariston-nuos-split-inverter-200": {
+   "asin": "B08PT7FTFN",
+   "img": "https://m.media-amazon.com/images/I/31G70sLw-vL._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Ariston NUOS Split Inverter Wi-Fi 200 (3069756)",
+   "prezzo": "2.319,40 €",
+   "euro": 2319.4
+  },
+  "stiebel-eltron-wwk-i-300-plus": {
+   "asin": "B0DK3XNPKC",
+   "img": "https://m.media-amazon.com/images/I/21Yk7XhXqML._SL500_.jpg",
+   "w": 500,
+   "h": 500,
+   "titolo": "Stiebel Eltron WWK-I 300 Plus, Pompa di Calore per Acqua Calda, 300 Litri",
+   "prezzo": "4.373,89 €",
+   "euro": 4373.89
+  }
+ }
+}
