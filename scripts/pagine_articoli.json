@@ -1,5 +1,14 @@
 [
 {
+"path": "/it/articoli/padel-all-estero-dove-giocare/",
+"alt": {
+"it": "/it/articoli/padel-all-estero-dove-giocare/",
+"en": "/en/articles/padel-abroad-where-to-play/",
+"es": "/es/articulos/jugar-padel-en-el-extranjero/",
+"fr": "/fr/articles/jouer-au-padel-a-l-etranger/"
+}
+},
+{
 "path": "/it/articoli/integratori-padel-cosa-serve-davvero/",
 "alt": {
 "it": "/it/articoli/integratori-padel-cosa-serve-davvero/",
@@ -483,6 +492,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/padel-abroad-where-to-play/",
+"alt": {
+"it": "/it/articoli/padel-all-estero-dove-giocare/",
+"en": "/en/articles/padel-abroad-where-to-play/",
+"es": "/es/articulos/jugar-padel-en-el-extranjero/",
+"fr": "/fr/articles/jouer-au-padel-a-l-etranger/"
 }
 },
 {
@@ -972,6 +990,15 @@
 }
 },
 {
+"path": "/es/articulos/jugar-padel-en-el-extranjero/",
+"alt": {
+"it": "/it/articoli/padel-all-estero-dove-giocare/",
+"en": "/en/articles/padel-abroad-where-to-play/",
+"es": "/es/articulos/jugar-padel-en-el-extranjero/",
+"fr": "/fr/articles/jouer-au-padel-a-l-etranger/"
+}
+},
+{
 "path": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
 "alt": {
 "it": "/it/articoli/integratori-padel-cosa-serve-davvero/",
@@ -1455,6 +1482,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/jouer-au-padel-a-l-etranger/",
+"alt": {
+"it": "/it/articoli/padel-all-estero-dove-giocare/",
+"en": "/en/articles/padel-abroad-where-to-play/",
+"es": "/es/articulos/jugar-padel-en-el-extranjero/",
+"fr": "/fr/articles/jouer-au-padel-a-l-etranger/"
 }
 },
 {

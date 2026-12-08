@@ -1,5 +1,29 @@
 [
  {
+  "slug": "padel-all-estero-dove-giocare",
+  "cat": "guide",
+  "data": "2026-12-08",
+  "racchette": [],
+  "titolo": {
+   "it": "Giocare a padel all'estero: dove andare e come organizzarsi",
+   "en": "Playing padel abroad: where to go and how to plan your trip",
+   "es": "Jugar al pádel en el extranjero: adónde ir y cómo organizarse",
+   "fr": "Jouer au padel à l'étranger : où aller et comment s'organiser"
+  },
+  "desc": {
+   "it": "Le mete migliori, come prenotare e come restare connessi.",
+   "en": "The best destinations, how to book and how to stay connected.",
+   "es": "Los mejores destinos, cómo reservar y cómo estar conectado.",
+   "fr": "Les meilleures destinations, réserver et rester connecté."
+  },
+  "url": {
+   "it": "/it/articoli/padel-all-estero-dove-giocare/",
+   "en": "/en/articles/padel-abroad-where-to-play/",
+   "es": "/es/articulos/jugar-padel-en-el-extranjero/",
+   "fr": "/fr/articles/jouer-au-padel-a-l-etranger/"
+  }
+ },
+ {
   "slug": "integratori-padel-cosa-serve-davvero",
   "cat": "guide",
   "data": "2026-12-07",
