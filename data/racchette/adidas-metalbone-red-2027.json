@@ -47,7 +47,8 @@
         "nota": "Spedizione e resi Amazon",
         "url": "https://www.amazon.it/s?k=Adidas+Metalbone+Red+2027",
         "pulsante": "Vedi su Amazon",
-        "amazon": true
+        "amazon": true,
+        "asin": "B0HDZ6RDN5"
       }
     ],
     "nota_prezzi": "Prezzo di listino indicativo 390 € secondo i rivenditori consultati a ottobre 2026; i prezzi reali cambiano spesso, verifica sul negozio.",
