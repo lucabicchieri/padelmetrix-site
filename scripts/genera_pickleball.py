@@ -345,12 +345,11 @@ def scheda(p):
         # Il nome del giocatore è parte delle ricerche reali ("joola ben johns hyperion cfs 16")
         title = L(f"{t} ({p['giocatore']}): racchetta da pickleball, scheda", f"{t} ({p['giocatore']}) pickleball paddle: specs and review",
                   f"{t} ({p['giocatore']}): pala de pickleball, ficha", f"{t} ({p['giocatore']}) : raquette de pickleball, fiche")
-    prod = {"@context": "https://schema.org", "@type": "Product", "name": t, "brand": {"@type": "Brand", "name": p["marca"]},
-            "category": L("Racchetta da pickleball", "Pickleball paddle", "Pala de pickleball", "Raquette de pickleball"), "description": breve, "url": SITO + path}
+    prod = {"@type": "Thing", "name": t, "description": breve, "url": SITO + path}
     web = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": SITO + path, "dateModified": OGGI, "inLanguage": S.lang(),
-           "author": S.autore(), "publisher": S.editore()}
+           "about": prod, "author": S.autore(), "publisher": S.editore()}
     faqld = {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
-    S.scrivi(path, pagina(f"{title} | PadelMetrix", breve[:165], path, corpo, on="pickleball", ld=[web, prod, cr_ld, faqld], alt=alt), alt)
+    S.scrivi(path, pagina(f"{title} | PadelMetrix", breve[:165], path, corpo, on="pickleball", ld=[web, cr_ld, faqld], alt=alt), alt)
 
 
 FILTRI_JS = """<script>(function(){var f=document.getElementById('filtri');if(!f)return;var cards=[].slice.call(document.querySelectorAll('.rgrid .rcard'));var out=document.getElementById('conta');

@@ -367,20 +367,16 @@ def render(d, n, db, pair_set):
             title = t3
     cr_html, cr_ld = crumbs([S.home_crumb(), (L("Racchette", "Rackets", "Palas", "Raquettes"), P("racchette")), (d["marca"], P("marche", n["marca_slug"])), (p["breadcrumb"], None)])
     breve = in_breve(d, n)
-    prod = {"@context": "https://schema.org", "@type": "Product", "name": nome_completo, "model": d["modello"],
-            "brand": {"@type": "Brand", "name": d["marca"]}, "category": L("Racchetta da padel", "Padel racket", "Pala de pádel", "Raquette de padel"),
-            "description": p["meta_description"] if S.lang() == "it" else breve,
+    # Niente @type Product: Google lo valida come snippet prodotto e chiede offers/review/aggregateRating,
+    # che non abbiamo (prezzi solo lato client e mai più vecchi di 24 ore, punteggio stimato e non una recensione).
+    prod = {"@type": "Thing", "name": nome_completo, "description": p["meta_description"] if S.lang() == "it" else breve,
             "url": SITO + path, "image": [f"{SITO}/og/q/{d['slug']}.jpg", f"{SITO}/og/r/{d['slug']}.jpg"]}
-    props = [{"@type": "PropertyValue", "name": k, "value": v} for k, v in
-             ((L("Peso", "Weight", "Peso", "Poids"), n["peso"]), (L("Forma", "Shape", "Forma", "Forme"), FORMA(n["forma"])), (L("Collezione", "Collection", "Colección", "Collection"), str(d["anno"]))) if v]
-    if props:
-        prod["additionalProperty"] = props
     iso = d.get("aggiornato", "2026-10-24")
     agg = data_txt(data_it_to_iso(p["aggiornata"]))
     webpage = {"@context": "https://schema.org", "@type": "WebPage", "name": title, "url": SITO + path,
-               "dateModified": iso, "inLanguage": S.lang(), "about": {"@type": "Product", "name": nome_completo},
+               "dateModified": iso, "inLanguage": S.lang(), "about": prod,
                "author": S.autore(), "publisher": S.editore()}
-    ld = [webpage, prod, cr_ld]
+    ld = [webpage, cr_ld]
     if qa:
         ld.append({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
             {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]})
