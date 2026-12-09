@@ -331,6 +331,15 @@ def in_breve(d, n):
     return t + "."
 
 
+# Descrizioni Google scritte a mano per le schede con molte impressioni e pochi clic
+META_SU_MISURA = {
+    "adidas-metalbone-2027": {
+        "it": "Adidas Metalbone 2027 di Ale Galán: uscita il 1° dicembre 2026 a 390 €. Cosa cambia rispetto alla 2026, peso, bilanciamento e dove comprarla.",
+        "en": "Adidas Metalbone 2027 by Ale Galán: released on 1 December 2026 at €390. What changed from the 2026, weight, balance and where to buy it.",
+    },
+}
+
+
 def render(d, n, db, pair_set):
     p = d["pagina"]
     slug = d["slug"]
@@ -509,6 +518,7 @@ def render(d, n, db, pair_set):
         meta = breve + L(f" Con la versione {anni} e le differenze.", f" Including the {anni} version and the differences.", f" Con la versión {anni} y las diferencias.", f" Avec la version {anni} et les différences.")
     if len(meta) > 165:
         meta = breve
+    meta = META_SU_MISURA.get(slug, {}).get(S.lang(), meta)
     return pagina(f"{title} | PadelMetrix", meta, path, corpo, on="racchette", ld=ld, alt=alt, og=f"/og/r/{slug}.jpg")
 
 
