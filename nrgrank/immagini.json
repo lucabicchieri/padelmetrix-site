@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-09T19:27Z",
+ "aggiornato": "2026-12-10T21:22Z",
  "prodotti": {
   "ecoflow-delta-3-plus": {
    "asin": "B0DFPW2Y2C",
@@ -52,8 +52,8 @@
    "w": 500,
    "h": 500,
    "titolo": "Anker SOLIX C1000 Gen 2 Stazione di Energia Portatile, Generatore Solare da 2000 W (Picco di 3000 W),Ricarica Completa in 49 Minuti, Batteria LiFePO4 da 1024 Wh per Backup Domestico",
-   "prezzo": "699,99 €",
-   "euro": 699.99
+   "prezzo": "649,99 €",
+   "euro": 649.99
   },
   "anker-solix-c2000-gen-2": {
    "asin": "B0GXFYM98G",
@@ -175,9 +175,7 @@
    "img": "https://m.media-amazon.com/images/I/41BksgzDVoL._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "Tapo P110M Presa Smart Matter WiFi Monitoraggio Energia Timer Alexa Google | Per Elettrodomestici e Lampade, Monitora i Consumi, Controllo da App, Programmazione Oraria, Timer e Controllo Remoto",
-   "prezzo": "12,99 €",
-   "euro": 12.99
+   "titolo": "Tapo P110M Presa Smart Matter WiFi Monitoraggio Energia Timer Alexa Google | Per Elettrodomestici e Lampade, Monitora i Consumi, Controllo da App, Programmazione Oraria, Timer e Controllo Remoto"
   },
   "ariston-nuos-split-inverter-200": {
    "asin": "B08PT7FTFN",
