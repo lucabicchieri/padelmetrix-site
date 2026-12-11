@@ -5,7 +5,9 @@ import collections
 import sito as S
 from sito import L, P, e
 
-MARCHE = {"bullpadel": "Bullpadel", "siux": "Siux", "nox": "Nox", "adidas": "Adidas"}
+MARCHE = {"bullpadel": "Bullpadel", "siux": "Siux", "nox": "Nox", "adidas": "Adidas", "head": "HEAD", "babolat": "Babolat"}
+# collezioni ancora in arrivo nei negozi: testo "già nel catalogo", senza dire che la collezione è tutta qui
+PARZIALI = {"head", "babolat"}
 # collezioni annunciate solo in parte nel catalogo: modelli dichiarati dal marchio
 DICHIARATE = {"adidas": 31}
 ANNO = "2027"
@@ -94,6 +96,11 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
     pz = (L(f" I prezzi di listino dichiarati vanno da {eur(min(prezzi))} a {eur(max(prezzi))}.", f" Stated list prices range from {eur(min(prezzi))} to {eur(max(prezzi))}.",
             f" Los precios de lista declarados van de {eur(min(prezzi))} a {eur(max(prezzi))}.", f" Les prix catalogue déclarés vont de {eur(min(prezzi))} à {eur(max(prezzi))}.")
           if prezzi else "")
+    if prezzi and len(prezzi) < len(adulti):
+        pz = L(f" Il prezzo di listino è dichiarato finora per {len(prezzi)} modelli su {len(adulti)}: da {eur(min(prezzi))} a {eur(max(prezzi))}.",
+               f" List prices have been stated so far for {len(prezzi)} of {len(adulti)} models: from {eur(min(prezzi))} to {eur(max(prezzi))}.",
+               f" El precio de lista se ha declarado hasta ahora para {len(prezzi)} de {len(adulti)} modelos: de {eur(min(prezzi))} a {eur(max(prezzi))}.",
+               f" Le prix catalogue n'est déclaré pour l'instant que pour {len(prezzi)} modèles sur {len(adulti)} : de {eur(min(prezzi))} à {eur(max(prezzi))}.")
     jr = (L(f" In più ci sono {len(junior)} racchette junior.", f" There are also {len(junior)} junior rackets.", f" Además hay {len(junior)} palas junior.",
             f" Il y a aussi {len(junior)} raquettes junior.") if junior else "")
     gtxt = ", ".join(giocatori[:6])
@@ -103,6 +110,13 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
                  f"{marca} unveiled its 2027 collection on 1 December 2026: {tot} rackets in total. The PadelMetrix database already has the first {len(adulti)}, in {nl} lines, with verified data; {len(firmate)} are signed by pro players, including {gtxt}.{pz}{jr} We add the others as they reach shops with verifiable data.",
                  f"{marca} presentó la colección 2027 el 1 de diciembre de 2026: {tot} palas en total. En la base de datos de PadelMetrix ya están las primeras {len(adulti)}, en {nl} líneas, con datos verificados; {len(firmate)} están firmadas por jugadores profesionales, entre ellos {gtxt}.{pz}{jr} Añadimos las demás a medida que llegan a las tiendas con datos verificables.",
                  f"{marca} a présenté sa collection 2027 le 1er décembre 2026 : {tot} raquettes au total. La base de données PadelMetrix contient déjà les {len(adulti)} premières, en {nl} gammes, avec des données vérifiées ; {len(firmate)} sont signées par des joueurs professionnels, dont {gtxt}.{pz}{jr} Nous ajoutons les autres au fur et à mesure qu'elles arrivent en magasin avec des données vérifiables.")
+    elif m in PARZIALI:
+        gi = (L(f"; {len(firmate)} sono firmate da giocatori professionisti, tra cui {gtxt}", f"; {len(firmate)} are signed by pro players, including {gtxt}",
+                f"; {len(firmate)} están firmadas por jugadores profesionales, entre ellos {gtxt}", f" ; {len(firmate)} sont signées par des joueurs professionnels, dont {gtxt}") if firmate else "")
+        apre = L(f"Le racchette {marca} 2027 già nel database PadelMetrix sono {len(adulti)}, in {nl} linee, con dati verificati{gi}.{pz}{jr} Aggiungiamo le altre man mano che arrivano nei negozi con dati verificabili.",
+                 f"The PadelMetrix database already has {len(adulti)} {marca} 2027 rackets, in {nl} lines, with verified data{gi}.{pz}{jr} We add the others as they reach shops with verifiable data.",
+                 f"En la base de datos de PadelMetrix ya hay {len(adulti)} palas {marca} 2027, en {nl} líneas, con datos verificados{gi}.{pz}{jr} Añadimos las demás a medida que llegan a las tiendas con datos verificables.",
+                 f"La base de données PadelMetrix contient déjà {len(adulti)} raquettes {marca} 2027, en {nl} gammes, avec des données vérifiées{gi}.{pz}{jr} Nous ajoutons les autres au fur et à mesure qu'elles arrivent en magasin avec des données vérifiables.")
     else:
         apre = L(f"La collezione {marca} 2027 conta {len(adulti)} racchette per adulti in {nl} linee; {len(firmate)} sono firmate o ispirate da giocatori professionisti, tra cui {gtxt}.{pz}{jr}",
                  f"The {marca} 2027 collection has {len(adulti)} adult rackets in {nl} lines; {len(firmate)} are signed or inspired by pro players, including {gtxt}.{pz}{jr}",
@@ -158,6 +172,7 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
                      f"La {top_n['titolo']}, {S.FORMA(top_n.get('forma')).lower()} de {top_n.get('peso')}.", f"La {top_n['titolo']}, forme {S.FORMA(top_n.get('forma')).lower()}, {top_n.get('peso')}.")))
     if prezzi:
         qa.append((L(f"Quanto costano le racchette {marca} 2027?", f"How much do {marca} 2027 rackets cost?", f"¿Cuánto cuestan las palas {marca} 2027?", f"Combien coûtent les raquettes {marca} 2027 ?"),
+                   L(pz.strip() + " Nei negozi i prezzi reali sono spesso più bassi.", pz.strip() + " Shop prices are often lower.", pz.strip() + " En tienda suelen ser más bajos.", pz.strip() + " En magasin ils sont souvent plus bas.") if len(prezzi) < len(adulti) else
                    L(f"I listini dichiarati vanno da {eur(min(prezzi))} a {eur(max(prezzi))}; nei negozi i prezzi reali sono spesso più bassi.", f"Stated list prices range from {eur(min(prezzi))} to {eur(max(prezzi))}; shop prices are often lower.",
                      f"Los precios de lista van de {eur(min(prezzi))} a {eur(max(prezzi))}; en tienda suelen ser más bajos.", f"Les prix catalogue vont de {eur(min(prezzi))} à {eur(max(prezzi))} ; en magasin ils sont souvent plus bas.")))
     faq_htm, faq_ld = faq(qa)
@@ -166,7 +181,11 @@ def art_collezione(db, m, fonte, faq, scrivi_articolo, tab):
     desc = L(f"Le racchette {marca} 2027 già disponibili ({len(adulti)} su {tot}), in {nl} linee: forma, peso, livello, giocatori ({gtxt}) e prezzi di listino.",
              f"The {marca} 2027 rackets already out ({len(adulti)} of {tot}), in {nl} lines: shape, weight, level, players ({gtxt}) and list prices.",
              f"Las palas {marca} 2027 ya disponibles ({len(adulti)} de {tot}), en {nl} líneas: forma, peso, nivel, jugadores ({gtxt}) y precios.",
-             f"Les raquettes {marca} 2027 déjà disponibles ({len(adulti)} sur {tot}), en {nl} gammes : forme, poids, niveau, joueurs ({gtxt}) et prix.") if tot else L(f"Tutte le {len(adulti)} racchette {marca} 2027 in {nl} linee: forma, peso, livello, giocatori ({gtxt}) e prezzi di listino, con quale scegliere.",
+             f"Les raquettes {marca} 2027 déjà disponibles ({len(adulti)} sur {tot}), en {nl} gammes : forme, poids, niveau, joueurs ({gtxt}) et prix.") if tot else L(
+             f"Le {len(adulti)} racchette {marca} 2027 già uscite, in {nl} linee: forma, peso, livello, giocatori e prezzi di listino, con quale scegliere.",
+             f"The {len(adulti)} {marca} 2027 rackets already out, in {nl} lines: shape, weight, level, players and list prices, plus which one to choose.",
+             f"Las {len(adulti)} palas {marca} 2027 ya disponibles, en {nl} líneas: forma, peso, nivel, jugadores y precios, y cuál elegir.",
+             f"Les {len(adulti)} raquettes {marca} 2027 déjà sorties, en {nl} gammes : forme, poids, niveau, joueurs et prix, et laquelle choisir.") if m in PARZIALI else L(f"Tutte le {len(adulti)} racchette {marca} 2027 in {nl} linee: forma, peso, livello, giocatori ({gtxt}) e prezzi di listino, con quale scegliere.",
              f"All {len(adulti)} {marca} 2027 rackets in {nl} lines: shape, weight, level, players ({gtxt}) and list prices, plus which one to choose.",
              f"Las {len(adulti)} palas {marca} 2027 en {nl} líneas: forma, peso, nivel, jugadores ({gtxt}) y precios, y cuál elegir.",
              f"Les {len(adulti)} raquettes {marca} 2027 en {nl} gammes : forme, poids, niveau, joueurs ({gtxt}) et prix, et laquelle choisir.")

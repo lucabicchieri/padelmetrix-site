@@ -18,6 +18,24 @@
 }
 },
 {
+"path": "/it/articoli/collezione-head-2027/",
+"alt": {
+"it": "/it/articoli/collezione-head-2027/",
+"en": "/en/articles/head-2027-collection/",
+"es": "/es/articulos/coleccion-head-2027/",
+"fr": "/fr/articles/collection-head-2027/"
+}
+},
+{
+"path": "/it/articoli/collezione-babolat-2027/",
+"alt": {
+"it": "/it/articoli/collezione-babolat-2027/",
+"en": "/en/articles/babolat-2027-collection/",
+"es": "/es/articulos/coleccion-babolat-2027/",
+"fr": "/fr/articles/collection-babolat-2027/"
+}
+},
+{
 "path": "/it/articoli/collezione-adidas-2027/",
 "alt": {
 "it": "/it/articoli/collezione-adidas-2027/",
@@ -510,6 +528,24 @@
 "en": "/en/articles/padel-supplements-what-actually-works/",
 "es": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
 "fr": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/"
+}
+},
+{
+"path": "/en/articles/head-2027-collection/",
+"alt": {
+"it": "/it/articoli/collezione-head-2027/",
+"en": "/en/articles/head-2027-collection/",
+"es": "/es/articulos/coleccion-head-2027/",
+"fr": "/fr/articles/collection-head-2027/"
+}
+},
+{
+"path": "/en/articles/babolat-2027-collection/",
+"alt": {
+"it": "/it/articoli/collezione-babolat-2027/",
+"en": "/en/articles/babolat-2027-collection/",
+"es": "/es/articulos/coleccion-babolat-2027/",
+"fr": "/fr/articles/collection-babolat-2027/"
 }
 },
 {
@@ -1008,6 +1044,24 @@
 }
 },
 {
+"path": "/es/articulos/coleccion-head-2027/",
+"alt": {
+"it": "/it/articoli/collezione-head-2027/",
+"en": "/en/articles/head-2027-collection/",
+"es": "/es/articulos/coleccion-head-2027/",
+"fr": "/fr/articles/collection-head-2027/"
+}
+},
+{
+"path": "/es/articulos/coleccion-babolat-2027/",
+"alt": {
+"it": "/it/articoli/collezione-babolat-2027/",
+"en": "/en/articles/babolat-2027-collection/",
+"es": "/es/articulos/coleccion-babolat-2027/",
+"fr": "/fr/articles/collection-babolat-2027/"
+}
+},
+{
 "path": "/es/articulos/coleccion-adidas-2027/",
 "alt": {
 "it": "/it/articoli/collezione-adidas-2027/",
@@ -1500,6 +1554,24 @@
 "en": "/en/articles/padel-supplements-what-actually-works/",
 "es": "/es/articulos/suplementos-padel-que-funciona-de-verdad/",
 "fr": "/fr/articles/complements-alimentaires-padel-ce-qui-marche-vraiment/"
+}
+},
+{
+"path": "/fr/articles/collection-head-2027/",
+"alt": {
+"it": "/it/articoli/collezione-head-2027/",
+"en": "/en/articles/head-2027-collection/",
+"es": "/es/articulos/coleccion-head-2027/",
+"fr": "/fr/articles/collection-head-2027/"
+}
+},
+{
+"path": "/fr/articles/collection-babolat-2027/",
+"alt": {
+"it": "/it/articoli/collezione-babolat-2027/",
+"en": "/en/articles/babolat-2027-collection/",
+"es": "/es/articulos/coleccion-babolat-2027/",
+"fr": "/fr/articles/collection-babolat-2027/"
 }
 },
 {

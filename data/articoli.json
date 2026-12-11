@@ -48,6 +48,54 @@
   }
  },
  {
+  "slug": "collezione-head-2027",
+  "cat": "novita",
+  "data": "2026-12-11",
+  "racchette": [],
+  "titolo": {
+   "it": "Collezione HEAD 2027: tutte le racchette, le linee e i prezzi",
+   "en": "HEAD 2027 collection: all rackets, lines and prices",
+   "es": "Colección HEAD 2027: todas las palas, líneas y precios",
+   "fr": "Collection HEAD 2027 : toutes les raquettes, gammes et prix"
+  },
+  "desc": {
+   "it": "Tutte le racchette HEAD 2027, linea per linea, e quale scegliere.",
+   "en": "All HEAD 2027 rackets, line by line, and which to choose.",
+   "es": "Todas las palas HEAD 2027, línea por línea, y cuál elegir.",
+   "fr": "Toutes les raquettes HEAD 2027, gamme par gamme, et laquelle choisir."
+  },
+  "url": {
+   "it": "/it/articoli/collezione-head-2027/",
+   "en": "/en/articles/head-2027-collection/",
+   "es": "/es/articulos/coleccion-head-2027/",
+   "fr": "/fr/articles/collection-head-2027/"
+  }
+ },
+ {
+  "slug": "collezione-babolat-2027",
+  "cat": "novita",
+  "data": "2026-12-11",
+  "racchette": [],
+  "titolo": {
+   "it": "Collezione Babolat 2027: tutte le racchette, le linee e i prezzi",
+   "en": "Babolat 2027 collection: all rackets, lines and prices",
+   "es": "Colección Babolat 2027: todas las palas, líneas y precios",
+   "fr": "Collection Babolat 2027 : toutes les raquettes, gammes et prix"
+  },
+  "desc": {
+   "it": "Tutte le racchette Babolat 2027, linea per linea, e quale scegliere.",
+   "en": "All Babolat 2027 rackets, line by line, and which to choose.",
+   "es": "Todas las palas Babolat 2027, línea por línea, y cuál elegir.",
+   "fr": "Toutes les raquettes Babolat 2027, gamme par gamme, et laquelle choisir."
+  },
+  "url": {
+   "it": "/it/articoli/collezione-babolat-2027/",
+   "en": "/en/articles/babolat-2027-collection/",
+   "es": "/es/articulos/coleccion-babolat-2027/",
+   "fr": "/fr/articles/collection-babolat-2027/"
+  }
+ },
+ {
   "slug": "collezione-adidas-2027",
   "cat": "novita",
   "data": "2026-12-05",

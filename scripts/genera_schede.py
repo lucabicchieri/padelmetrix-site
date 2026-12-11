@@ -334,10 +334,19 @@ def in_breve(d, n):
 # Descrizioni Google scritte a mano per le schede con molte impressioni e pochi clic
 META_SU_MISURA = {
     "adidas-metalbone-2027": {
-        "it": "Adidas Metalbone 2027 di Ale Galán: uscita il 1° dicembre 2026 a 390 €. Cosa cambia rispetto alla 2026, peso, bilanciamento e dove comprarla.",
-        "en": "Adidas Metalbone 2027 by Ale Galán: released on 1 December 2026 at €390. What changed from the 2026, weight, balance and where to buy it.",
+        "it": "Adidas Metalbone 2027 di Ale Galán, uscita il 1° dicembre 2026 a 390 €: confronto con la 2026, peso, bilanciamento e dove comprarla.",
+        "en": "Adidas Metalbone 2027 by Ale Galán, released on 1 December 2026 at €390: comparison with the 2026, weight, balance and where to buy it.",
     },
 }
+# Title scritti a mano (max ~65 caratteri prima di " | PadelMetrix")
+TITOLO_SU_MISURA = {
+    "adidas-metalbone-2027": {
+        "it": "Adidas Metalbone 2027: 390 €, uscita e confronto con la 2026",
+        "en": "Adidas Metalbone 2027: €390, release date and 2026 comparison",
+    },
+}
+# Schede con il riquadro "confronto con l'anno prima + trova la tua racchetta" in testa
+LINK_CONFRONTO = {"adidas-metalbone-2027"}
 
 
 def render(d, n, db, pair_set):
@@ -436,6 +445,13 @@ def render(d, n, db, pair_set):
     if vecchi:
         lk = ", ".join(f'<a href="#v{o["anno"]}">{e(short_of(o["d"]))}</a>' for o in vecchi)
         nota_versioni = f'<p class="note" style="margin:0">{L("In questa pagina anche", "Also on this page", "En esta página también", "Aussi sur cette page")}: {lk}</p>'
+        if slug in LINK_CONFRONTO:
+            v0 = vecchi[0]
+            nota_versioni += (f'<div class="card" style="margin:12px 0;padding:14px 18px"><p style="margin:0">'
+                              f'<a href="#v{v0["anno"]}"><b>{L("Confronto", "Compare", "Comparativa", "Comparatif")} {e(short_of(d))} vs {v0["anno"]}</b></a>: '
+                              + L("cosa cambia e quale conviene", "what changed and which to buy", "qué cambia y cuál conviene", "ce qui change et laquelle choisir")
+                              + f' · <a href="{P("selettore")}"><b>{L("Trova la tua racchetta", "Find your racket", "Encuentra tu pala", "Trouvez votre raquette")}</b></a> '
+                              + L("in 2 minuti", "in 2 minutes", "en 2 minutos", "en 2 minutes") + '</p></div>')
     sintesi_txt = tr(p["sintesi"])
     if generata(p["sintesi"]):
         sintesi_txt = A.testo(slug, sh) or sintesi_txt
@@ -515,6 +531,7 @@ def render(d, n, db, pair_set):
     if len(meta) > 165:
         meta = breve
     meta = META_SU_MISURA.get(slug, {}).get(S.lang(), meta)
+    title = TITOLO_SU_MISURA.get(slug, {}).get(S.lang(), title)
     return pagina(f"{title} | PadelMetrix", meta, path, corpo, on="racchette", ld=ld, alt=alt, og=f"/og/r/{slug}.jpg")
 
 

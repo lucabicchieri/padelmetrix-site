@@ -3325,12 +3325,13 @@ from art_pickleball_scelta import PG_SLUG, PS_SLUG, art_padel_o_pickleball, art_
 for _m in ("bullpadel", "siux", "nox"):
     DATE_ART[slug_coll(_m)] = "2026-12-01"
 DATE_ART[slug_coll("adidas")] = "2026-12-05"
+DATE_ART[slug_coll("head")] = DATE_ART[slug_coll("babolat")] = "2026-12-11"
 DATE_ART[PS_SLUG] = "2026-12-01"
 DATE_ART[PG_SLUG] = "2026-12-01"
 
 
 def art_collezioni_w(db):
-    return [art_collezione(db, m, fonte, faq, scrivi_articolo, _tab4) for m in ("adidas", "bullpadel", "siux", "nox")]
+    return [art_collezione(db, m, fonte, faq, scrivi_articolo, _tab4) for m in ("head", "babolat", "adidas", "bullpadel", "siux", "nox")]
 
 
 def art_giovani_w(db):
