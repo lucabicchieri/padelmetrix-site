@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-12T08:13Z",
+ "aggiornato": "2026-12-12T13:07Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -246,8 +246,8 @@
    "h": 500,
    "titolo": "adidas Metalbone Hrd+ 2027 Racchette da padel 497g Unisex rosso | Diamante | 16K Carbonio | Bilanciata in testa | Potenza | Torneo",
    "scheda": "adidas-metalbone-hrd-plus-2027",
-   "prezzo": "320,94 €",
-   "euro": 320.94
+   "prezzo": "318,53 €",
+   "euro": 318.53
   },
   "B0H2WL5C39": {
    "img": "https://m.media-amazon.com/images/I/41opoPGPdXL._SL500_.jpg",
@@ -267,8 +267,8 @@
    "h": 500,
    "titolo": "adidas Metalbone Red 2027 Racchette da padel 506g Unisex nero | Diamante | 16K Carbonio | Bilanciata in testa | Potenza | Torneo",
    "scheda": "adidas-metalbone-red-2027",
-   "prezzo": "330,45 €",
-   "euro": 330.45
+   "prezzo": "327,97 €",
+   "euro": 327.97
   },
   "B0H1HV7RSV": {
    "img": "https://m.media-amazon.com/images/I/41T2QMZMK1L._SL500_.jpg",
@@ -287,7 +287,9 @@
    "w": 500,
    "h": 500,
    "titolo": "Adidas - Racchetta padel - Metalbone Superlight - 2026 | Diamante | Fibra di vetro | Bilanciata al manico | Potenza | Principianti",
-   "scheda": "adidas-metalbone-superlight-2026"
+   "scheda": "adidas-metalbone-superlight-2026",
+   "prezzo": "99,95 €",
+   "euro": 99.95
   },
   "B0FZWZWQQD": {
    "img": "https://m.media-amazon.com/images/I/31jTa2vWuQL._SL500_.jpg",
@@ -503,8 +505,8 @@
    "h": 500,
    "titolo": "Babolat Viper Soft Juan Lebrón 3.0 – Racchetta da Padel Professionale, Potenza Dinamica e Comfort, Edizione Signature Juan Lebrón 2026",
    "scheda": "babolat-viper-soft-juan-lebron-3-0-2026",
-   "prezzo": "219,00 €",
-   "euro": 219.0
+   "prezzo": "199,00 €",
+   "euro": 199.0
   },
   "B0HLGBMV7S": {
    "img": "https://m.media-amazon.com/images/I/41C92T+xEkL._SL500_.jpg",
@@ -512,8 +514,8 @@
    "h": 500,
    "titolo": "Babolat Viper Soft Juan Lebron 3.1 - Racchetta da Padel",
    "scheda": "babolat-viper-soft-juan-lebron-3-1-2027",
-   "prezzo": "254,58 €",
-   "euro": 254.58
+   "prezzo": "246,89 €",
+   "euro": 246.89
   },
   "B0G6LL9HS6": {
    "img": "https://m.media-amazon.com/images/I/41z4rRajhvL._SL500_.jpg",
@@ -1129,11 +1131,8 @@
    "h": 500,
    "titolo": "HEAD Extreme Motion 2026",
    "scheda": "head-extreme-motion-2026",
-   "prezzo": "154,90 €",
-   "euro": 154.9,
-   "sconto": 7,
-   "prima": "166,00 €",
-   "tipo_prima": "WAS_PRICE"
+   "prezzo": "159,80 €",
+   "euro": 159.8
   },
   "B0G59VPKS4": {
    "img": "https://m.media-amazon.com/images/I/41M4-VEhSxL._SL500_.jpg",
@@ -1218,8 +1217,8 @@
    "h": 500,
    "titolo": "HEAD Racchetta da paddle Speed Evo 2027 | Master The Pace",
    "scheda": "head-speed-evo-2027",
-   "prezzo": "103,37 €",
-   "euro": 103.37
+   "prezzo": "106,36 €",
+   "euro": 106.36
   },
   "B0DPLQYDTT": {
    "img": "https://m.media-amazon.com/images/I/31JkjulR1GL._SL500_.jpg",
@@ -1507,8 +1506,8 @@
    "h": 500,
    "titolo": "Nox Racchetta Da Padel Pro Cup Hard By Agustin Tapia One Size",
    "scheda": "nox-pro-cup-hard-2027",
-   "prezzo": "171,24 €",
-   "euro": 171.24
+   "prezzo": "170,24 €",
+   "euro": 170.24
   },
   "B0HHJZDX5N": {
    "img": "https://m.media-amazon.com/images/I/41nzBvPn8LL._SL500_.jpg",
@@ -2297,8 +2296,8 @@
    "h": 500,
    "titolo": "JOOLA Racchetta da Pickleball Ben Johns Hyperion CFS, Paddle Professionale di Alta Qualità in Carbonio, Certificato USAPA, CFS 16mm, 42 x 19 cm",
    "scheda": "pickleball/joola-hyperion-cfs-16",
-   "prezzo": "168,29 €",
-   "euro": 168.29
+   "prezzo": "168,36 €",
+   "euro": 168.36
   },
   "B0C4M5TWRF": {
    "img": "https://m.media-amazon.com/images/I/31yB8Dom7HL._SL500_.jpg",
@@ -2457,8 +2456,8 @@
    "h": 500,
    "titolo": "Selkirk Sport SLK ERA Power Pickleball Paddles | Widebody Regal | Una racchetta da pickleball per giocatori aggressivi da intermedi a avanzati, alimentata dalla tecnologia Raw Spin per il",
    "scheda": "pickleball/slk-era-power-widebody",
-   "prezzo": "248,90 €",
-   "euro": 248.9
+   "prezzo": "251,68 €",
+   "euro": 251.68
   },
   "B0CVR1THC4": {
    "img": "https://m.media-amazon.com/images/I/417-G2tqR6L._SL500_.jpg",
@@ -2572,8 +2571,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "13,14 €",
-   "euro": 13.14
+   "prezzo": "13,30 €",
+   "euro": 13.3
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2581,8 +2580,8 @@
    "h": 500,
    "titolo": "HEAD Padel Radical Balls, Esclusiva Amazon, 3 x 3 Lattine di Palline (9 Palline)",
    "scheda": "regali",
-   "prezzo": "16,17 €",
-   "euro": 16.17
+   "prezzo": "16,13 €",
+   "euro": 16.13
   },
   "B0DKJSNYTS": {
    "img": "https://m.media-amazon.com/images/I/51q0aRjXEdL._SL500_.jpg",
@@ -2599,8 +2598,8 @@
    "h": 500,
    "titolo": "Wilson Padel X3 Box (24 tubi da 3 palle)",
    "scheda": "regali",
-   "prezzo": "91,45 €",
-   "euro": 91.45
+   "prezzo": "104,45 €",
+   "euro": 104.45
   },
   "B0C71M5GYN": {
    "img": "https://m.media-amazon.com/images/I/41wR4y0B-wL._SL500_.jpg",
@@ -2899,8 +2898,8 @@
    "h": 279,
    "titolo": "Asics Game FF Padel Sneaker | Synthetic | Tessuto | Rubber | Eva",
    "scheda": "regali",
-   "prezzo": "96,15 €",
-   "euro": 96.15
+   "prezzo": "98,54 €",
+   "euro": 98.54
   },
   "B0FZLTW8KC": {
    "img": "https://m.media-amazon.com/images/I/31FaU5lZ2mL._SL500_.jpg",
@@ -2936,9 +2935,9 @@
    "h": 500,
    "titolo": "HEAD Club Shorts, Uomo, Nero, L | Facile da Pulire | regolatore di umidità | Asciugatura Rapida | Girovita con Elastico | Girovita con Cordino",
    "scheda": "regali",
-   "prezzo": "25,99 €",
-   "euro": 25.99,
-   "sconto": 42,
+   "prezzo": "28,99 €",
+   "euro": 28.99,
+   "sconto": 36,
    "prima": "45,00 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -2969,8 +2968,8 @@
    "h": 500,
    "titolo": "Joma - Felpa Faraon Nera Mezza Zip Uomo, Unisex - Adulto, 100285.100.L, Nero - 100, XL",
    "scheda": "regali",
-   "prezzo": "24,38 €",
-   "euro": 24.38,
+   "prezzo": "24,36 €",
+   "euro": 24.36,
    "sconto": 6,
    "prima": "25,99 €",
    "tipo_prima": "LIST_PRICE"
@@ -3012,9 +3011,9 @@
    "h": 500,
    "titolo": "Joma Open, Gonna da Tennis Donna, Nero, M",
    "scheda": "regali",
-   "prezzo": "15,95 €",
-   "euro": 15.95,
-   "sconto": 41,
+   "prezzo": "16,95 €",
+   "euro": 16.95,
+   "sconto": 37,
    "prima": "26,99 €",
    "tipo_prima": "LIST_PRICE"
   },
@@ -3078,8 +3077,8 @@
    "h": 500,
    "titolo": "HEAD PADEL CREW 1P",
    "scheda": "regali",
-   "prezzo": "10,01 €",
-   "euro": 10.01,
+   "prezzo": "9,93 €",
+   "euro": 9.93,
    "sconto": 17,
    "prima": "11,99 €",
    "tipo_prima": "LIST_PRICE"
@@ -3102,8 +3101,8 @@
    "h": 500,
    "titolo": "DUNLOP RACCHETTA DA PADEL FX JUNIOR – Forma ibrida, telaio in grafite, bilanciamento medio, nucleo EVA morbida – Per junior",
    "scheda": "regali",
-   "prezzo": "50,49 €",
-   "euro": 50.49
+   "prezzo": "49,49 €",
+   "euro": 49.49
   },
   "B09W51YHDD": {
    "img": "https://m.media-amazon.com/images/I/3182idmwLcL._SL500_.jpg",
@@ -3147,8 +3146,8 @@
    "h": 500,
    "titolo": "Wilson Ball Pick Up Cestino Raccogli Palline, Nero, 75 Palline | In materiali sportivi ad alta resistenza, accessori da campo per allenamento, protezione della racchetta e zavorratura",
    "scheda": "regali",
-   "prezzo": "51,80 €",
-   "euro": 51.8
+   "prezzo": "50,56 €",
+   "euro": 50.56
   },
   "B0GS3G4WBD": {
    "img": "https://m.media-amazon.com/images/I/31CmZwUodnL._SL500_.jpg",
