@@ -372,8 +372,9 @@ def sez_pareri(slug, sh):
         testo = v["testo"].get(lang) or v["testo"]["it"]
         chi = e(v["nome"]) + (L(", la possiede", ", owns this racket", ", la tiene", ", la possède") if v.get("possiede") else "")
         trad = "" if lang == "it" else L("", " · translated from Italian", " · traducido del italiano", " · traduit de l'italien")
-        out.append(f'<blockquote class="card" style="margin:12px 0;font-size:16px">“{e(testo)}”'
-                   f'<footer class="note" style="margin-top:8px">— {chi} · {e(S.data_txt(v["data"]))}{trad}</footer></blockquote>')
+        out.append(f'<div class="card" style="margin:12px 0;border-left:4px solid #C6F432">'
+                   f'<p style="margin:0;font-size:16px;font-style:italic">“{e(testo)}”</p>'
+                   f'<p class="note" style="margin:10px 0 0"><b>{chi}</b> · {e(S.data_txt(v["data"]))}{trad}</p></div>')
     return (f'<section class="block" id="amici"><h2>{L("Il parere degli amici di PadelMetrix", "What PadelMetrix friends say", "La opinión de los amigos de PadelMetrix", "L’avis des amis de PadelMetrix")}</h2>'
             f'<p>{L(f"Giocatori che usano la {e(sh)} e ci hanno scritto cosa ne pensano. Sono opinioni personali, non test di laboratorio.", f"Players who use the {e(sh)} and told us what they think. These are personal opinions, not lab tests.", f"Jugadores que usan la {e(sh)} y nos han contado qué opinan. Son opiniones personales, no pruebas de laboratorio.", f"Des joueurs qui utilisent la {e(sh)} et nous ont dit ce qu’ils en pensent. Ce sont des avis personnels, pas des tests en laboratoire.")}</p>'
             + "".join(out)
