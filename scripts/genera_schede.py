@@ -345,6 +345,19 @@ TITOLO_SU_MISURA = {
         "en": "Adidas Metalbone 2027: €390, release date and 2026 comparison",
     },
 }
+# Note in testa alla scheda, scritte a mano (4 lingue)
+NOTA_SU_MISURA = {
+    "joma-slam-pro-iconic-2026": (
+        "Joma ha riconfermato la Slam Pro Iconic anche per la collezione 2027, con le stesse caratteristiche: non esiste una versione 2027 diversa. Sulla forma le fonti non concordano: il sito Joma la indica come diamante, negozi e recensioni come goccia.",
+        "Joma has kept the Slam Pro Iconic in its 2027 collection with the same specs: there is no different 2027 version. Sources disagree on the shape: Joma's website calls it a diamond, shops and reviews a teardrop.",
+        "Joma ha mantenido la Slam Pro Iconic en la colección 2027 con las mismas características: no existe una versión 2027 distinta. Sobre la forma las fuentes no coinciden: la web de Joma la indica como diamante, tiendas y análisis como lágrima.",
+        "Joma a reconduit la Slam Pro Iconic dans sa collection 2027 avec les mêmes caractéristiques : il n'existe pas de version 2027 différente. Les sources divergent sur la forme : le site Joma l'indique en diamant, les magasins et les tests en goutte d'eau."),
+    "joma-tournament-pro-iconic-2026": (
+        "Joma ha riconfermato la Tournament Pro Iconic anche per la collezione 2027, con le stesse caratteristiche: non esiste una versione 2027 diversa.",
+        "Joma has kept the Tournament Pro Iconic in its 2027 collection with the same specs: there is no different 2027 version.",
+        "Joma ha mantenido la Tournament Pro Iconic en la colección 2027 con las mismas características: no existe una versión 2027 distinta.",
+        "Joma a reconduit la Tournament Pro Iconic dans sa collection 2027 avec les mêmes caractéristiques : il n'existe pas de version 2027 différente."),
+}
 # Schede con il riquadro "confronto con l'anno prima + trova la tua racchetta" in testa
 LINK_CONFRONTO = {"adidas-metalbone-2027"}
 
@@ -442,6 +455,8 @@ def render(d, n, db, pair_set):
         stima = L(" (stimato dalla gomma)", " (estimated from the core)", " (estimado por la goma)", " (estimé d'après la gomme)") if n.get("tatto_stima") else ""
         tatto_row = f'\n<div><dt>{L("Tatto", "Feel", "Tacto", "Toucher")}</dt><dd>{e(S.TATTI()[n["tatto"]] + stima)}</dd></div>'
     nota_versioni = ""
+    if slug in NOTA_SU_MISURA:
+        nota_versioni += f'<div class="card avviso"><p>{e(L(*NOTA_SU_MISURA[slug]))}</p></div>'
     if vecchi:
         lk = ", ".join(f'<a href="#v{o["anno"]}">{e(short_of(o["d"]))}</a>' for o in vecchi)
         nota_versioni = f'<p class="note" style="margin:0">{L("In questa pagina anche", "Also on this page", "En esta página también", "Aussi sur cette page")}: {lk}</p>'

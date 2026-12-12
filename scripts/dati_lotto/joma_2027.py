@@ -27,10 +27,7 @@ R = [
       d="La Valkiria di Carolina Navarro con gomma dura: forma rotonda ibrida e carbonio 12K per precisione e stabilità." + NOP, src=[SL, IB]),
  dict(m="Joma", n="Valkiria Pro Soft", a=2027, g="Carolina Navarro", f="ibrida", fn="rotonda ibrida", b="medio", nu="Black EVA Soft", c="Carbonio 12K", t="Carbonio", ta="morbido", l="avanzato", st="controllo",
       d="La Valkiria di Carolina Navarro con gomma morbida: stessa forma rotonda ibrida, più comfort e uscita di palla." + NOP, src=[SL, IB]),
- dict(m="Joma", n="Slam Pro Iconic", a=2027, g="Juani Mieres", f="diamante", b="basso", nu="Black EVA Soft", c="Carbonio 3K", l="intermedio-avanzato", st="polivalente",
-      d="La racchetta di Juani Mieres nella linea Iconic: diamante ma con bilanciamento basso, carbonio 3K e gomma morbida." + NOP, src=[SL, IB]),
- dict(m="Joma", n="Tournament Pro Iconic", a=2027, f="ibrida", fn="rotonda ibrida", b="medio", nu="Black EVA Soft", c="Carbonio 3K", l="intermedio-avanzato", st="controllo",
-      d="La racchetta di controllo della linea Iconic, per giocatori esperti che costruiscono il punto con precisione e costanza." + NOP, src=[SL, IB]),
+ # Slam Pro Iconic e Tournament Pro Iconic: tolte il 12/12/2026, sono le 2026 riconfermate da Joma (segnalazione di un lettore)
  dict(m="Black Crown", n="Hurricane Pro 4.0", a=2027, g="Marta Marrero", donna=True, f="goccia", p="355–370 g", nu="SC Black EVA (densità 15)", c="Carbonio 12K Power, rilievo 3D Hybrid Spin",
       t="Carbonio con tecnologia 2TB Air", l="avanzato", st="polivalente", pr=260, colori="blu",
       d="La Hurricane di Marta Marrero per il 2027: goccia polivalente con carbonio 12K, gomma flessibile e nuovi fori laterali per alleggerire il cuore; il manico è più lungo per il rovescio a due mani.",
