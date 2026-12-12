@@ -358,6 +358,28 @@ NOTA_SU_MISURA = {
         "Joma ha mantenido la Tournament Pro Iconic en la colección 2027 con las mismas características: no existe una versión 2027 distinta.",
         "Joma a reconduit la Tournament Pro Iconic dans sa collection 2027 avec les mêmes caractéristiques : il n'existe pas de version 2027 différente."),
 }
+# Pareri dei lettori che possiedono la racchetta (data/pareri_amici.json)
+PARERI = json.loads((ROOT / "data" / "pareri_amici.json").read_text(encoding="utf-8")) if (ROOT / "data" / "pareri_amici.json").exists() else {}
+
+
+def sez_pareri(slug, sh):
+    voci = PARERI.get(slug)
+    if not voci:
+        return ""
+    lang = S.lang()
+    out = []
+    for v in voci:
+        testo = v["testo"].get(lang) or v["testo"]["it"]
+        chi = e(v["nome"]) + (L(", la possiede", ", owns this racket", ", la tiene", ", la possède") if v.get("possiede") else "")
+        trad = "" if lang == "it" else L("", " · translated from Italian", " · traducido del italiano", " · traduit de l'italien")
+        out.append(f'<blockquote class="card" style="margin:12px 0;font-size:16px">“{e(testo)}”'
+                   f'<footer class="note" style="margin-top:8px">— {chi} · {e(S.data_txt(v["data"]))}{trad}</footer></blockquote>')
+    return (f'<section class="block" id="amici"><h2>{L("Il parere degli amici di PadelMetrix", "What PadelMetrix friends say", "La opinión de los amigos de PadelMetrix", "L’avis des amis de PadelMetrix")}</h2>'
+            f'<p>{L(f"Giocatori che usano la {e(sh)} e ci hanno scritto cosa ne pensano. Sono opinioni personali, non test di laboratorio.", f"Players who use the {e(sh)} and told us what they think. These are personal opinions, not lab tests.", f"Jugadores que usan la {e(sh)} y nos han contado qué opinan. Son opiniones personales, no pruebas de laboratorio.", f"Des joueurs qui utilisent la {e(sh)} et nous ont dit ce qu’ils en pensent. Ce sont des avis personnels, pas des tests en laboratoire.")}</p>'
+            + "".join(out)
+            + f'<p class="note">{L("Hai questa racchetta? Scrivici la tua opinione a", "Do you own this racket? Send us your opinion at", "¿Tienes esta pala? Envíanos tu opinión a", "Vous avez cette raquette ? Envoyez-nous votre avis à")} <a href="mailto:info@padelmetrix.com">info@padelmetrix.com</a>.</p></section>')
+
+
 # Schede con il riquadro "confronto con l'anno prima + trova la tua racchetta" in testa
 LINK_CONFRONTO = {"adidas-metalbone-2027"}
 
@@ -526,7 +548,7 @@ def render(d, n, db, pair_set):
 </div>
 {recensioni}
 </section>
-
+{sez_pareri(slug, sh)}
 <section class="block">
 <h2>{L("Racchette simili alla", "Rackets similar to the", "Palas similares a la", "Raquettes similaires à la")} {e(sh)}</h2>
 <div class="sim">
