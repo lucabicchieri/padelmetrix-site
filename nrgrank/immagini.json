@@ -1,23 +1,19 @@
 {
- "aggiornato": "2026-12-12T21:04Z",
+ "aggiornato": "2026-12-13T20:23Z",
  "prodotti": {
   "ecoflow-delta-3-plus": {
    "asin": "B0DFPW2Y2C",
    "img": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio",
-   "prezzo": "749,00 €",
-   "euro": 749.0
+   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio"
   },
   "ecoflow-delta-3-max": {
    "asin": "B0FXDR9YC1",
    "img": "https://m.media-amazon.com/images/I/313+gmJ6V5L._SL500_.jpg",
    "w": 400,
    "h": 500,
-   "titolo": "Power station portatile EF ECOFLOW DELTA 3 Max, batteria LiFePO₄ da 2048 Wh | Uscita X-Boost da 2400 W, ricarica ultrarapida 0–80% in 51 min, generatore solare per backup domestico, camper ed esterni",
-   "prezzo": "1.049,00 €",
-   "euro": 1049.0
+   "titolo": "Power station portatile EF ECOFLOW DELTA 3 Max, batteria LiFePO₄ da 2048 Wh | Uscita X-Boost da 2400 W, ricarica ultrarapida 0–80% in 51 min, generatore solare per backup domestico, camper ed esterni"
   },
   "bluetti-elite-100-v2": {
    "asin": "B0F9PKNWS1",
@@ -115,8 +111,8 @@
    "w": 500,
    "h": 500,
    "titolo": "Netatmo ORIGINAL, Valvola Termostatica Smart Per Radiatori Ad Acqua Calda | Installazione semplice, adattatori inclusi. Controllo stanza per stanza. Thermo Hub necessario. Matter. NVO",
-   "prezzo": "59,99 €",
-   "euro": 59.99
+   "prezzo": "49,99 €",
+   "euro": 49.99
   },
   "shelly-blu-trv": {
    "asin": "B0H8Y7KJT3",
