@@ -77,7 +77,7 @@ def foto_di(url):
 def art_card(url, titolo, desc, cat, data=None):
     dt = f'<span class="dt">{S.data_txt(data)}</span>' if data else ""
     f = foto_di(url)
-    cov = (f'<div class="acov c-{cat}" aria-hidden="true" style="background:url({f}) center/cover"></div>' if f
+    cov = (f'<div class="acov foto c-{cat}" aria-hidden="true" style="background:url({f}) center/cover"></div>' if f
            else f'<div class="acov c-{cat}" aria-hidden="true"></div>')
     return (f'<a class="acard" href="{url}" data-cat="{cat}">{cov}'
             f'<div class="ab"><span class="acat">{e(cat_nome(cat))}</span><b>{e(titolo)}</b><span class="ad">{e(desc)}</span>{dt}</div></a>')

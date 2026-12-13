@@ -319,7 +319,7 @@ def articoli_box():
             break
     if not scelti:
         return ""
-    voci = "".join(f'<a class="acard" href="{a["url"][l]}"><div class="acov c-{a.get("cat", "guide")}" aria-hidden="true"{_foto_cov(a["slug"])}></div><div class="ab">'
+    voci = "".join(f'<a class="acard" href="{a["url"][l]}"><div class="acov{' foto' if a["slug"] in _FOTO else ''} c-{a.get("cat", "guide")}" aria-hidden="true"{_foto_cov(a["slug"])}></div><div class="ab">'
                    f'<span class="acat">{html.escape(L(*_CAT[a.get("cat", "guide")]))}</span><b>{html.escape(a["titolo"][l])}</b>'
                    f'<span class="ad">{html.escape(a["desc"][l])}</span></div></a>' for a in scelti)
     return (f'<div class="head"><h2>{L("Ultimi articoli", "Latest articles", "Últimos artículos", "Derniers articles")}</h2><a href="{P("articoli")}"><b>{L("Tutti gli articoli", "All articles", "Todos los artículos", "Tous les articles")} →</b></a></div>'
