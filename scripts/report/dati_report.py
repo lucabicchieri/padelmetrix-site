@@ -84,6 +84,7 @@ def main():
                             "posizione": round(sum(x["position"] * x["impressions"] for x in rr) / max(1, sum(x["impressions"] for x in rr)), 1)}
         dati["gsc_totali"], dati["gsc_totali_prec"] = somma(tot), somma(totp)
         dati["gsc_query"] = gsc(s, sito, a, b, ["query"], 1000)
+        dati["gsc_query_pagina"] = gsc(s, sito, a, b, ["query", "page"], 5000)
         dati["gsc_query_prec"] = gsc(s, sito, pa, pb, ["query"], 1000)
         dati["gsc_pagine"] = gsc(s, sito, a, b, ["page"], 50)
         dati["gsc_paesi"] = gsc(s, sito, a, b, ["country"], 10)

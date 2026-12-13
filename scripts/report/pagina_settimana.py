@@ -42,9 +42,19 @@ def settimane(righe, chiave, campo, fine, n=12):
     return out
 
 
+def pagina_query(D):
+    """Per ogni ricerca: la pagina mostrata più spesso da Google e quante pagine diverse compaiono."""
+    m = {}
+    for r in D.get("gsc_query_pagina", []):
+        q, pg = r["keys"]
+        m.setdefault(q, []).append((r["impressions"], pg.split(".com", 1)[-1] or "/"))
+    return {q: {"p": max(v)[1], "n": len(v)} for q, v in m.items()}
+
+
 def main(f_dati, f_testi, f_out):
     D = json.loads(pathlib.Path(f_dati).read_text(encoding="utf-8"))
     T = json.loads(pathlib.Path(f_testi).read_text(encoding="utf-8"))
+    PQ = pagina_query(D)
     ga_a, ga_b = [dt.date.fromisoformat(x) for x in D["ga_periodo"][:2]]
     gs_a, gs_b = [dt.date.fromisoformat(x) for x in D["gsc_periodo"][:2]]
     gt, gp = D.get("ga_totali", {}), D.get("ga_totali_prec", {})
@@ -82,7 +92,7 @@ def main(f_dati, f_testi, f_out):
         "suggerimenti": T.get("suggerimenti", []),
         "trend": {"sessioni": ses_w, "amazon": amz_w, "impressioni": imp_w, "pre_min": 120 * 7, "pre_max": 330 * 7},
         "keyword": T.get("keyword", []),
-        "query": sorted([{"q": q["keys"][0], "imp": q["impressions"], "clic": q["clicks"], "pos": round(q["position"])} for q in D.get("gsc_query", [])],
+        "query": sorted([{"q": q["keys"][0], "imp": q["impressions"], "clic": q["clicks"], "pos": round(q["position"]), **PQ.get(q["keys"][0], {})} for q in D.get("gsc_query", [])],
                         key=lambda q: (-q["imp"], q["pos"]))[:10],
         "pagine_g": sorted([{"p": p["keys"][0].replace("https://www.padelmetrix.com", ""), "imp": p["impressions"], "pos": round(p["position"])} for p in D.get("gsc_pagine", [])],
                            key=lambda p: -p["imp"])[:8],

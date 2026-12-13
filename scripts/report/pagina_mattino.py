@@ -70,9 +70,19 @@ def cloudflare(D, ses):
     }
 
 
+def pagina_query(D):
+    """Per ogni ricerca: la pagina mostrata più spesso da Google e quante pagine diverse compaiono."""
+    m = {}
+    for r in D.get("gsc_query_pagina", []):
+        q, pg = r["keys"]
+        m.setdefault(q, []).append((r["impressions"], pg.split(".com", 1)[-1] or "/"))
+    return {q: {"p": max(v)[1], "n": len(v)} for q, v in m.items()}
+
+
 def main(f_dati, f_testi, f_out):
     D = json.loads(pathlib.Path(f_dati).read_text(encoding="utf-8"))
     T = json.loads(pathlib.Path(f_testi).read_text(encoding="utf-8"))
+    PQ = pagina_query(D)
     g = dt.date.fromisoformat(D["giorno"])
     ses = serie(D.get("ga_giorni", []), "date", "sessions", g)
     ute = serie(D.get("ga_giorni", []), "date", "activeUsers", g)
@@ -101,7 +111,7 @@ def main(f_dati, f_testi, f_out):
         "amazon": {"serie": amz, "pagine": [{"p": r["pagePath"], "v": int(r["eventCount"])} for r in D.get("ga_amazon_pagine", [])],
                    "tot7": int(sum(x["v"] for x in amz[-7:])), "prec7": int(sum(x["v"] for x in amz[-14:-7]))},
         "google": {"imp": imp, "clic": clic, "pre_min": 120, "pre_max": 330, "media7": round(imp7, 1),
-                   "livello": round(imp7 / 225 * 100), "query": [{"q": q["keys"][0], "imp": q["impressions"], "pos": round(q["position"])} for q in D.get("gsc_query", [])[:8]]},
+                   "livello": round(imp7 / 225 * 100), "query": [{"q": q["keys"][0], "imp": q["impressions"], "pos": round(q["position"]), **PQ.get(q["keys"][0], {})} for q in D.get("gsc_query", [])[:8]]},
         "canali": [{"nome": CANALI.get(c["sessionDefaultChannelGroup"], c["sessionDefaultChannelGroup"]), "s": int(c["sessions"]), "i": round(c["engagementRate"] * 100)} for c in D.get("ga_canali_g", [])],
         "sorgenti": [{"nome": s["sessionSource"], "s": int(s["sessions"]), "i": round(s["engagementRate"] * 100)} for s in D.get("ga_sorgenti", [])[:8]],
         "lingue": [{"nome": LINGUE.get(k, k), "ieri": int(v), "prima": int(D.get("ga_lingue_prima", {}).get(k, 0)), "sett": int(D.get("ga_lingue_sett", {}).get(k, 0))}

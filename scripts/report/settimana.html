@@ -91,7 +91,7 @@ svg text{font:13px Barlow,sans-serif;fill:var(--soft)}
   <div class="scroll"><table><thead><tr><th>Ricerca</th><th class="n">Posizione</th><th class="n">Impr.</th><th class="n">Clic</th><th>Nota</th></tr></thead><tbody id="kw"></tbody></table></div>
   <div class="due" style="margin-top:20px">
     <div><p class="sub" style="margin-bottom:6px">Query con più impressioni</p>
-      <div class="scroll"><table><thead><tr><th>Query</th><th class="n">Impr.</th><th class="n">Pos.</th></tr></thead><tbody id="q"></tbody></table></div></div>
+      <div class="scroll"><table><thead><tr><th>Ricerca e pagina mostrata</th><th class="n">Impr.</th><th class="n">Pos.</th></tr></thead><tbody id="q"></tbody></table></div></div>
     <div><p class="sub" style="margin-bottom:6px">Pagine con più impressioni</p>
       <div class="scroll"><table><thead><tr><th>Pagina</th><th class="n">Impr.</th><th class="n">Pos.</th></tr></thead><tbody id="pg"></tbody></table></div></div>
   </div>
@@ -167,7 +167,7 @@ $('sug').innerHTML=(R.suggerimenti||[]).map(s=>`<div class="s"><span class="tipo
 const T=R.trend||{};
 $('g-sub').textContent=(R.periodo_gsc||'')+'.';
 $('kw').innerHTML=(R.keyword||[]).map(k=>`<tr><td>${esc(k.kw)}</td><td class="n">${k.pos===null||k.pos===undefined||k.pos===''?'–':esc(k.pos)}</td><td class="n">${esc(k.imp??0)}</td><td class="n">${esc(k.clic??0)}</td><td>${esc(k.nota||'')}</td></tr>`).join('');
-$('q').innerHTML=(R.query||[]).map(q=>`<tr><td class="p">${esc(q.q)}</td><td class="n">${q.imp}</td><td class="n">${q.pos}</td></tr>`).join('');
+$('q').innerHTML=(R.query||[]).map(q=>`<tr><td class="p">${esc(q.q)}${q.p?`<small style="display:block;color:var(--soft);font-size:13px">${esc(corto(q.p))}${q.n>1?` · +${q.n-1} altre pagine`:''}</small>`:''}</td><td class="n">${q.imp}</td><td class="n">${q.pos}</td></tr>`).join('');
 $('pg').innerHTML=(R.pagine_g||[]).map(p=>`<tr><td class="p">${esc(corto(p.p))}</td><td class="n">${p.imp}</td><td class="n">${p.pos}</td></tr>`).join('');
 
 $('comm-lingue').textContent=R.commento_lingue||'';

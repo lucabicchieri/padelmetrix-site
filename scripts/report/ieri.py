@@ -58,6 +58,7 @@ def main():
     try:
         out["gsc_giorni"] = gsc_all(s, g - dt.timedelta(days=27), oggi, ["date"], limite=100)
         out["gsc_query"] = gsc_all(s, g, g, ["query"], limite=40)
+        out["gsc_query_pagina"] = gsc_all(s, g, g, ["query", "page"], limite=1000)
         out["gsc_pagine"] = gsc_all(s, g, g, ["page"], limite=30)
         out["gsc_paesi"] = gsc_all(s, g, g, ["country"], limite=10)
         out["gsc_lingue_pagine"] = gsc_all(s, g, g, ["page"], limite=5000)
