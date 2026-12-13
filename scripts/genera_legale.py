@@ -36,7 +36,7 @@ def privacy():
 <p>Il sito non ha moduli di registrazione, newsletter, commenti o account utente.</p>
 <h2>Servizi di terze parti</h2>
 <ul>
-<li><b>Cloudflare</b> (Cloudflare, Inc.) ospita il sito e ne protegge la sicurezza: tratta i dati di navigazione per conto del titolare. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Privacy di Cloudflare</a>.</li>
+<li><b>Cloudflare</b> (Cloudflare, Inc.) ospita il sito e ne protegge la sicurezza: tratta i dati di navigazione per conto del titolare. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Privacy di Cloudflare</a>. Con Cloudflare Web Analytics il sito raccoglie anche statistiche di visita aggregate e anonime, senza cookie e senza identificativi persistenti del visitatore.</li>
 </ul>
 <p>Cloudflare e Google possono trattare dati anche negli Stati Uniti; entrambe aderiscono all'EU-U.S. Data Privacy Framework.</p>
 <h2>Link ai negozi e link di affiliazione</h2>
@@ -64,7 +64,7 @@ def privacy():
 <p>The site has no sign-up forms, newsletter, comments or user accounts.</p>
 <h2>Third-party services</h2>
 <ul>
-<li><b>Cloudflare</b> (Cloudflare, Inc.) hosts the site and protects its security, processing browsing data on behalf of the controller. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Cloudflare privacy policy</a>.</li>
+<li><b>Cloudflare</b> (Cloudflare, Inc.) hosts the site and protects its security, processing browsing data on behalf of the controller. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Cloudflare privacy policy</a>. Through Cloudflare Web Analytics the site also collects aggregated, anonymous visit statistics, without cookies or persistent visitor identifiers.</li>
 </ul>
 <p>Cloudflare and Google may also process data in the United States; both participate in the EU-U.S. Data Privacy Framework.</p>
 <h2>Shop links and affiliate links</h2>
@@ -92,7 +92,7 @@ def privacy():
 <p>La web no tiene formularios de registro, newsletter, comentarios ni cuentas de usuario.</p>
 <h2>Servicios de terceros</h2>
 <ul>
-<li><b>Cloudflare</b> (Cloudflare, Inc.) aloja la web y protege su seguridad: trata los datos de navegación por cuenta del responsable. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Privacidad de Cloudflare</a>.</li>
+<li><b>Cloudflare</b> (Cloudflare, Inc.) aloja la web y protege su seguridad: trata los datos de navegación por cuenta del responsable. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Privacidad de Cloudflare</a>. Con Cloudflare Web Analytics la web recoge también estadísticas de visita agregadas y anónimas, sin cookies ni identificadores persistentes del visitante.</li>
 </ul>
 <p>Cloudflare y Google pueden tratar datos también en Estados Unidos; ambas están adheridas al EU-U.S. Data Privacy Framework.</p>
 <h2>Enlaces a tiendas y enlaces de afiliado</h2>
@@ -120,7 +120,7 @@ def privacy():
 <p>Le site n'a ni formulaire d'inscription, ni newsletter, ni commentaires, ni comptes utilisateurs.</p>
 <h2>Services tiers</h2>
 <ul>
-<li><b>Cloudflare</b> (Cloudflare, Inc.) héberge le site et assure sa sécurité, en traitant les données de navigation pour le compte du responsable. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Politique de confidentialité de Cloudflare</a>.</li>
+<li><b>Cloudflare</b> (Cloudflare, Inc.) héberge le site et assure sa sécurité, en traitant les données de navigation pour le compte du responsable. <a href="https://www.cloudflare.com/privacypolicy/" rel="noopener" target="_blank">Politique de confidentialité de Cloudflare</a>. Avec Cloudflare Web Analytics, le site collecte aussi des statistiques de visite agrégées et anonymes, sans cookies ni identifiants persistants du visiteur.</li>
 </ul>
 <p>Cloudflare et Google peuvent aussi traiter des données aux États-Unis ; tous deux adhèrent au EU-U.S. Data Privacy Framework.</p>
 <h2>Liens vers les boutiques et liens affiliés</h2>
