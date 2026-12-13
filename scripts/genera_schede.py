@@ -272,6 +272,35 @@ def versioni(n, db):
     return (f'<section class="block" id="confronto"><h2>{e(tit)}</h2><p>{e(intro)}</p>' + "".join(blocchi) + "</section>"), vecchi
 
 
+def novita_2027(n, db):
+    """Link interni verso le schede 2027 (stesso marchio, oppure altri marchi se il marchio non ne ha),
+    a rotazione: così ogni scheda 2027 riceve link anche dalle pagine più vecchie già indicizzate."""
+    import zlib
+    import indice
+    tutte = [x for x in db if str(x["anno"]) == "2027" and x["slug"] != n["slug"] and not S.assorbita(x["slug"])]
+    stesse = [x for x in tutte if x["marca_slug"] == n["marca_slug"]]
+    lista = stesse or tutte
+    if not lista:
+        return ""
+    lista.sort(key=lambda x: (0 if indice.indicizzabile(P("racchette", x["slug"])) else 1, x["slug"]))
+    k = min(8, len(lista))
+    i0 = zlib.crc32(n["slug"].encode()) % len(lista)
+    scelte = [lista[(i0 + j) % len(lista)] for j in range(k)] if len(lista) > k else lista
+    if stesse:
+        tit = (L(f"Altre novità 2027 {n['marca']}", f"More {n['marca']} 2027 rackets", f"Más novedades 2027 de {n['marca']}", f"Autres nouveautés 2027 {n['marca']}")
+               if str(n["anno"]) == "2027" else
+               L(f"Le novità 2027 {n['marca']}", f"The new {n['marca']} 2027 rackets", f"Las novedades 2027 de {n['marca']}", f"Les nouveautés 2027 {n['marca']}"))
+    else:
+        tit = L("Le novità 2027 degli altri marchi", "New 2027 rackets from other brands", "Novedades 2027 de otras marcas", "Nouveautés 2027 des autres marques")
+    card = []
+    for x in scelte:
+        sopra = " · ".join(v for v in ((FORMA(x["forma"]) if x.get("forma") else ""), x.get("peso") or "") if v)
+        card.append(f'<a href="{P("racchette", x["slug"])}"><small>{e(x["marca"])}</small><b>{e(x["nome"])}</b><small>{e(sopra)}</small></a>')
+    tutte_lk = L("Tutte le novità 2027 per marca", "All 2027 rackets by brand", "Todas las novedades 2027 por marca", "Toutes les nouveautés 2027 par marque")
+    return (f'<section class="block" id="novita-2027"><h2>{e(tit)}</h2><div class="sim">' + "\n".join(card) + "</div>"
+            f'<p class="note"><a href="{S.url_novita_2027()}">{e(tutte_lk)}</a></p></section>')
+
+
 def frase_liv(k):
     return {"principiante": L("per chi inizia", "for beginners", "para quien empieza", "pour débutants"),
             "principiante-intermedio": L("per principianti e intermedi", "for beginners and intermediates", "para principiantes e intermedios", "pour débutants et intermédiaires"),
@@ -559,6 +588,7 @@ def render(d, n, db, pair_set):
 {leggi}
 </section>
 
+{novita_2027(n, db)}
 {sez_versioni}
 {faq_html}
 <p class="note" style="padding-bottom:24px">{L("Scheda aggiornata il", "Page updated on", "Ficha actualizada el", "Page mise à jour le")} {e(agg)}.</p>

@@ -537,11 +537,19 @@ def header(on, alt=None):
 </div></header>'''
 
 
+NOVITA_2027 = {"it": "/it/articoli/racchette-padel-2027-novita-per-marca/", "en": "/en/articles/padel-rackets-2027-whats-new-by-brand/",
+               "es": "/es/articulos/palas-padel-2027-novedades-por-marca/", "fr": "/fr/articles/raquettes-padel-2027-nouveautes-par-marque/"}
+
+
+def url_novita_2027():
+    return NOVITA_2027[_LANG[0]]
+
+
 def footer():
     testo = L("PadelMetrix è un sito indipendente di Luca Bicchieri. In qualità di Affiliato Amazon, PadelMetrix riceve un guadagno dagli acquisti idonei. Alcuni link verso altri negozi sono link di affiliazione.",
               "PadelMetrix is an independent website by Luca Bicchieri. As an Amazon Associate, PadelMetrix earns from qualifying purchases. Some links to other shops are affiliate links.",
               "PadelMetrix es una web independiente de Luca Bicchieri. Como Afiliado de Amazon, PadelMetrix obtiene ingresos por las compras adscritas que cumplen los requisitos aplicables. Algunos enlaces a otras tiendas son enlaces de afiliado.", "PadelMetrix est un site indépendant de Luca Bicchieri. En tant que Partenaire Amazon, PadelMetrix est rémunéré pour les achats éligibles. Certains liens vers d'autres boutiques sont des liens d'affiliation.")
-    links = [(P("racchette"), L("Racchette", "Rackets", "Palas", "Raquettes")), (P("guide"), L("Guide", "Guides", "Guías", "Guides")),
+    links = [(P("racchette"), L("Racchette", "Rackets", "Palas", "Raquettes")), (url_novita_2027(), L("Novità 2027", "New 2027 rackets", "Novedades 2027", "Nouveautés 2027")), (P("guide"), L("Guide", "Guides", "Guías", "Guides")),
              (P("articoli"), L("Articoli", "Articles", "Artículos", "Articles")), (P("domande"), L("Domande", "Questions", "Preguntas", "Questions")), (P("glossario"), L("Glossario", "Glossary", "Glosario", "Glossaire")),
              (P("dati"), L("Dati aperti", "Open data", "Datos abiertos", "Données ouvertes")), (P("chi-siamo"), L("Chi siamo e metodo", "About and method", "Quiénes somos y método", "À propos et méthode")), (P("contatti"), L("Contatti", "Contact", "Contacto", "Contact")),
              (P("privacy"), L("Privacy", "Privacy", "Privacidad", "Confidentialité")), (P("cookie"), L("Cookie", "Cookies", "Cookies", "Cookies"))]
