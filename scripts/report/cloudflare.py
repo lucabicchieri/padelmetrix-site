@@ -54,15 +54,20 @@ def _filtro(a, b, umani=True):
     return {"AND": f}
 
 
-Q = """query($z:String!,$f:ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!,$fall:ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!,$fg:ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!){viewer{zones(filter:{zoneTag:$z}){
+VAR = "$z:String!,$f:ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!"
+Q_BASE = """query(%s,$fall:ZoneHttpRequestsAdaptiveGroupsFilter_InputObject!){viewer{zones(filter:{zoneTag:$z}){
  ore:httpRequestsAdaptiveGroups(filter:$f,limit:10000){count sum{visits} dimensions{datetimeHour}}
  ip:httpRequestsAdaptiveGroups(filter:$f,limit:10000){count dimensions{datetimeHour clientIP}}
  tutti:httpRequestsAdaptiveGroups(filter:$fall,limit:10){count}
- paesi:httpRequestsAdaptiveGroups(filter:$fg,limit:12,orderBy:[count_DESC]){count dimensions{clientCountryName}}
- pagine:httpRequestsAdaptiveGroups(filter:$fg,limit:15,orderBy:[count_DESC]){count dimensions{clientRequestPath}}
- ref:httpRequestsAdaptiveGroups(filter:$fg,limit:15,orderBy:[count_DESC]){count dimensions{clientRefererHost}}
- dev:httpRequestsAdaptiveGroups(filter:$fg,limit:10,orderBy:[count_DESC]){count dimensions{clientDeviceType}}
-}}}"""
+}}}""" % VAR
+# dettagli del giorno: ognuno a parte, perché il piano Free non dà accesso a tutti i campi
+DETTAGLI = {"paesi": ("clientCountryName", 12), "pagine": ("clientRequestPath", 15),
+            "ref": ("clientRequestReferer", 15), "dev": ("clientDeviceType", 10)}
+
+
+def _dettaglio(z, f, campo, n):
+    q = "query(%s){viewer{zones(filter:{zoneTag:$z}){x:httpRequestsAdaptiveGroups(filter:$f,limit:%d,orderBy:[count_DESC]){count dimensions{%s}}}}}" % (VAR, n, campo)
+    return [{"nome": r["dimensions"][campo], "v": r["count"]} for r in gql(q, {"z": z, "f": f})["x"]]
 
 
 def dati(g, n=28):
@@ -72,7 +77,13 @@ def dati(g, n=28):
     g0 = dt.datetime.combine(g, dt.time(), ROMA).astimezone(dt.timezone.utc)
     fine = dt.datetime.combine(g + dt.timedelta(days=1), dt.time(), ROMA).astimezone(dt.timezone.utc)
     # il dataset accetta al massimo ~31 giorni per query: 28 giorni stanno dentro
-    d = gql(Q, {"z": z, "f": _filtro(inizio, fine), "fall": _filtro(g0, fine, umani=False), "fg": _filtro(g0, fine)})
+    d = gql(Q_BASE, {"z": z, "f": _filtro(inizio, fine), "fall": _filtro(g0, fine, umani=False)})
+    det, non_disp = {}, []
+    for k, (campo, n_) in DETTAGLI.items():
+        try:
+            det[k] = _dettaglio(z, _filtro(g0, fine), campo, n_)
+        except Exception:  # noqa: BLE001 - campo non disponibile sul piano
+            det[k], non_disp = [], non_disp + [k]
 
     def giorno(ts):
         return dt.datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(ROMA).date().isoformat()
@@ -89,14 +100,20 @@ def dati(g, n=28):
         k = (g - dt.timedelta(days=n - 1 - i)).isoformat()
         s = serie.get(k, {"pagine": 0, "visite": 0, "ip": set()})
         giorni.append({"date": k, "persone": len(s["ip"]), "visite": s["visite"], "pagine": s["pagine"]})
+    from urllib.parse import urlparse
+    ref = {}
+    for r in det["ref"]:
+        h = urlparse(r["nome"]).netloc if r["nome"] else "(diretto o nascosto)"
+        ref[h or "(diretto o nascosto)"] = ref.get(h or "(diretto o nascosto)", 0) + r["v"]
     return {
         "cf_giorni": giorni,
         "cf_troncato": len(d["ip"]) >= 10000,
         "cf_pagine_tutte": sum(r["count"] for r in d["tutti"]),  # pagine HTML di ieri, bot compresi
-        "cf_paesi": [{"nome": r["dimensions"]["clientCountryName"], "v": r["count"]} for r in d["paesi"]],
-        "cf_pagine": [{"p": r["dimensions"]["clientRequestPath"], "v": r["count"]} for r in d["pagine"]],
-        "cf_referer": [{"nome": r["dimensions"]["clientRefererHost"] or "(diretto o nascosto)", "v": r["count"]} for r in d["ref"]],
-        "cf_device": [{"nome": r["dimensions"]["clientDeviceType"], "v": r["count"]} for r in d["dev"]],
+        "cf_paesi": det["paesi"],
+        "cf_pagine": [{"p": r["nome"], "v": r["v"]} for r in det["pagine"]],
+        "cf_referer": [{"nome": k, "v": v} for k, v in sorted(ref.items(), key=lambda kv: -kv[1])],
+        "cf_device": det["dev"],
+        "cf_non_disponibili": non_disp,
     }
 
 
