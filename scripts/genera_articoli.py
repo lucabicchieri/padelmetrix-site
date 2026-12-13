@@ -100,6 +100,7 @@ def leggi_anche(slug):
 
 
 def scrivi_articolo(slug, title, desc, h1, crumb, corpo_html, items=None, ld_extra=()):
+    corpo_html = S.foto_figura(slug) + corpo_html
     path, alt = P("articoli", slug), ALT("articoli", slug)
     cr, ld = crumbs([H(), (L("Articoli", "Articles", "Artículos", "Articles"), P("articoli")), (crumb, None)])
     lista = (f'<section class="block"><h2>{L("Le racchette citate", "Rackets mentioned", "Las palas citadas", "Raquettes citées")} ({len(items)})</h2>{griglia(ordina(items))}</section>'

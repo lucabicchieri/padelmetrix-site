@@ -758,3 +758,22 @@ def scrivi(path, html_txt, alt=None):
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html_txt, encoding="utf-8")
     PAGINE.append({"path": path, "alt": alt or {}})
+
+
+_FOTO_ART = None
+
+
+def foto_figura(chiave):
+    """Foto in testa a un articolo o a una guida (data/foto_articoli.json), con credito al fotografo."""
+    global _FOTO_ART
+    if _FOTO_ART is None:
+        f = ROOT / "data" / "foto_articoli.json"
+        _FOTO_ART = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    v = _FOTO_ART.get(chiave)
+    if not v:
+        return ""
+    alt = html.escape(L(*v["alt"]))
+    chi = "" if v["autore"] == v["fonte"] else f'<a href="{v["url"]}" rel="nofollow noopener" target="_blank">{html.escape(v["autore"])}</a> ' + L("su", "on", "en", "sur") + " "
+    fonte = v["fonte"] if chi else f'<a href="{v["url"]}" rel="nofollow noopener" target="_blank">{v["fonte"]}</a>'
+    return (f'<figure style="margin:0 0 24px"><img src="/{v["src"]}" width="1200" height="675" style="width:100%;height:auto;border-radius:12px;display:block" alt="{alt}" fetchpriority="high">'
+            f'<figcaption class="note" style="margin-top:6px">{L("Foto", "Photo", "Foto", "Photo")}: {chi}{fonte}</figcaption></figure>')

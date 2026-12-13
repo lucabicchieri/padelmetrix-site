@@ -360,7 +360,7 @@ def guida(slug, title, desc, h1, crumb, intro_html, corpo_html, items, on="guide
     lista = f'<section class="block"><h2>{L("Le racchette del database adatte", "Suitable rackets in the database", "Las palas de la base de datos adecuadas", "Raquettes adaptées dans la base de données")} ({len(items)})</h2>{griglia(ordina(items))}</section>' if items else ""
     import illustrazioni as IL
     k = GUIDA_ILL.get(slug)
-    banner = f'<div class="gbanner">{IL.ill(k)}</div>' if k else ""
+    banner = S.foto_figura("guida:" + slug) or (f'<div class="gbanner">{IL.ill(k)}</div>' if k else "")
     corpo = f'''{cr}
 {banner}<div class="intro"><h1>{e(h1)}</h1>{intro_html}{data_riga(femm=True, iso=GUIDA_DATA.get(slug))}</div>
 <div class="prose">{corpo_html}</div>
@@ -928,7 +928,7 @@ def bambini(db):
 </style>"""
     cr, ld = crumbs([H(), (L("Bambini", "Kids", "Niños", "Enfants"), None)])
     corpo = f'''{css}{cr}
-<div class="intro"><h1>{L("Racchetta da padel per bambini: come sceglierla per età e altezza", "Padel racket for kids: how to choose by age and height", "Pala de pádel para niños: cómo elegirla según edad y altura", "Raquette de padel enfant : comment la choisir selon l'âge et la taille")}</h1>
+{S.foto_figura("bambini")}<div class="intro"><h1>{L("Racchetta da padel per bambini: come sceglierla per età e altezza", "Padel racket for kids: how to choose by age and height", "Pala de pádel para niños: cómo elegirla según edad y altura", "Raquette de padel enfant : comment la choisir selon l'âge et la taille")}</h1>
 <p>{L("Una racchetta troppo pesante o troppo lunga rovina la tecnica e affatica il braccio. Qui trovi la misura giusta per ogni fascia di età e altezza, le racchette junior 2026 e 2027 con il prezzo e le risposte alle domande più frequenti dei genitori.",
        "A racket that is too heavy or too long ruins technique and tires the arm. Here is the right size for each age and height band, the 2026 and 2027 junior rackets with prices, and answers to parents' most common questions.",
        "Una pala demasiado pesada o larga estropea la técnica y cansa el brazo. Aquí tienes la medida adecuada para cada franja de edad y altura, las palas junior 2026 y 2027 con su precio y las respuestas a las preguntas más frecuentes de los padres.",

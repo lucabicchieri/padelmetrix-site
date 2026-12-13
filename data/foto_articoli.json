@@ -1,3 +1,86 @@
 {
-  "padel-all-estero-dove-giocare": {"src": "img/articoli/padel-all-estero.webp", "autore": "Ashford Marx", "url": "https://unsplash.com/it/foto/due-uomini-che-giocano-a-padel-su-un-campo-blu-Stb4Tx7YqXI"}
+ "padel-all-estero-dove-giocare": {
+  "src": "img/articoli/padel-all-estero.webp",
+  "autore": "Ashford Marx",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com/it/foto/due-uomini-che-giocano-a-padel-su-un-campo-blu-Stb4Tx7YqXI",
+  "alt": [
+   "Due giocatori su un campo da padel all'aperto, tra i pini",
+   "Two players on an outdoor padel court among pine trees",
+   "Dos jugadores en una pista de pádel al aire libre entre pinos",
+   "Deux joueurs sur un terrain de padel en plein air, entre les pins"
+  ]
+ },
+ "integratori-padel-cosa-serve-davvero": {
+  "src": "img/articoli/integratori.webp",
+  "autore": "Gabriel Martin",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com/it/foto/una-donna-che-beve-acqua-da-una-bottiglia-di-plastica-2FBaY9psjO8",
+  "alt": [
+   "Una sportiva che beve acqua da una bottiglia dopo l'allenamento",
+   "An athlete drinking water from a bottle after training",
+   "Una deportista bebiendo agua de una botella tras entrenar",
+   "Une sportive qui boit de l'eau à la bouteille après l'entraînement"
+  ]
+ },
+ "collezione-head-2027": {
+  "src": "img/articoli/head-2027.webp",
+  "autore": "erjola qerimi",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com/it/foto/uomo-che-gioca-a-padel-al-chiuso-colpisce-la-palla-OjbTWGZGX28",
+  "alt": [
+   "Giocatore che salta per colpire la palla su un campo da padel coperto",
+   "Player jumping to hit the ball on an indoor padel court",
+   "Jugador saltando para golpear la bola en una pista de pádel cubierta",
+   "Joueur qui saute pour frapper la balle sur un terrain de padel couvert"
+  ]
+ },
+ "collezione-babolat-2027": {
+  "src": "img/articoli/babolat-2027.webp",
+  "autore": "Pexels",
+  "fonte": "Pexels",
+  "url": "https://www.pexels.com/it-it/foto/primo-piano-di-giocatori-di-padel-che-si-salutano-via-rete-39558863/",
+  "alt": [
+   "Giocatori di padel che si salutano battendo le racchette sopra la rete",
+   "Padel players tapping rackets over the net",
+   "Jugadores de pádel chocando las palas sobre la red",
+   "Joueurs de padel qui se saluent en touchant leurs raquettes au-dessus du filet"
+  ]
+ },
+ "guida:racchetta-padel-principianti": {
+  "src": "img/articoli/principianti.webp",
+  "autore": "Fiqih Alfarish",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com/it/foto/quattro-amici-che-si-stringono-la-mano-dopo-aver-giocato-a-padel-Gqr4pHQXRQU",
+  "alt": [
+   "Quattro amici che si stringono la mano a fine partita di padel",
+   "Four friends shaking hands after a padel match",
+   "Cuatro amigos dándose la mano al final de un partido de pádel",
+   "Quatre amis qui se serrent la main après un match de padel"
+  ]
+ },
+ "guida:racchette-padel-donna": {
+  "src": "img/articoli/donna.webp",
+  "autore": "Vincenzo Morelli",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com/it/foto/una-giovane-donna-che-tiene-una-racchetta-da-tennis-su-un-campo-da-tennis-WnxmzCNuDmU",
+  "alt": [
+   "Giocatrice di padel che colpisce la palla in un campo coperto",
+   "Female padel player hitting the ball on an indoor court",
+   "Jugadora de pádel golpeando la bola en una pista cubierta",
+   "Joueuse de padel qui frappe la balle sur un terrain couvert"
+  ]
+ },
+ "bambini": {
+  "src": "img/articoli/bambini.webp",
+  "autore": "Filipp Romanovski",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com/it/foto/palle-da-tennis-su-campo-blu-di-padel-zrGW5BHTfl8",
+  "alt": [
+   "Palline gialle su un campo da padel blu",
+   "Yellow balls on a blue padel court",
+   "Pelotas amarillas en una pista de pádel azul",
+   "Balles jaunes sur un terrain de padel bleu"
+  ]
+ }
 }
