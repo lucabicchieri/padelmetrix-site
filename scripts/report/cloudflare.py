@@ -53,30 +53,25 @@ def _rum_gruppi(acc, f, dims, limite=10000, ordina=False):
     ordine = ",orderBy:[count_DESC]" if ordina else ""
     ordine = ",orderBy:[count_DESC]" if ordina else ""
     q = ("query($a:String!,$f:AccountRumPageloadEventsAdaptiveGroupsFilter_InputObject!){viewer{accounts(filter:{accountTag:$a}){"
-         + "x:" + RUM + "(filter:$f,limit:" + str(limite) + ordine + "){count sum{visits} dimensions{" + " ".join(dims) + "}}}}}")
+         + "x:" + RUM + "(filter:$f,limit:" + str(limite) + ordine + "){count sum{visits}" + (" dimensions{" + " ".join(dims) + "}" if dims else "") + "}}}}")
     return gql(q, {"a": acc, "f": f})["accounts"][0]["x"]
 
 
 def dati(g, n=28):
     """Serie di n giorni (ora di Roma) fino a g e dettaglio del giorno g."""
     zid, acc = zona()
-    inizio = dt.datetime.combine(g - dt.timedelta(days=n - 1), dt.time(), ROMA).astimezone(dt.timezone.utc)
     g0 = dt.datetime.combine(g, dt.time(), ROMA).astimezone(dt.timezone.utc)
     fine = dt.datetime.combine(g + dt.timedelta(days=1), dt.time(), ROMA).astimezone(dt.timezone.utc)
 
-    def giorno(ts):
-        return dt.datetime.fromisoformat(ts.replace("Z", "+00:00")).astimezone(ROMA).date().isoformat()
-
-    serie = {}
-    for r in _rum_gruppi(acc, _rum(inizio, fine), ["datetimeHour"]):
-        s = serie.setdefault(giorno(r["dimensions"]["datetimeHour"]), {"pagine": 0, "visite": 0})
-        s["pagine"] += r["count"]
-        s["visite"] += r["sum"]["visits"]
+    # un'interrogazione per giorno: su periodi lunghi Cloudflare campiona e arrotonda i numeri
     giorni = []
     for i in range(n):
-        k = (g - dt.timedelta(days=n - 1 - i)).isoformat()
-        s = serie.get(k, {"pagine": 0, "visite": 0})
-        giorni.append({"date": k, "persone": s["visite"], "visite": s["visite"], "pagine": s["pagine"]})
+        d0 = g - dt.timedelta(days=n - 1 - i)
+        a = dt.datetime.combine(d0, dt.time(), ROMA).astimezone(dt.timezone.utc)
+        b = dt.datetime.combine(d0 + dt.timedelta(days=1), dt.time(), ROMA).astimezone(dt.timezone.utc)
+        rr = _rum_gruppi(acc, _rum(a, b), [], 1)
+        v = rr[0]["sum"]["visits"] if rr else 0
+        giorni.append({"date": d0.isoformat(), "persone": v, "visite": v, "pagine": rr[0]["count"] if rr else 0})
     det, non_disp = {}, []
     for k, campo, lim in (("paesi", "countryName", 12), ("pagine", "requestPath", 15), ("ref", "refererHost", 15), ("dev", "deviceType", 10)):
         try:
