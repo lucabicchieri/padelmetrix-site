@@ -42,6 +42,10 @@ def kpi(nome, s, unita="", nota=""):
     return {"nome": nome, "valore": ieri, "unita": unita, "delta": delta, "tono": tono, "sett": sett, "serie": [x["v"] for x in s], "nota": nota}
 
 
+# Web Analytics su PadelMetrix escludeva i visitatori europei fino al 13 dicembre 2026: confronti solo da qui
+CF_VALIDO_DAL = "2026-12-14"
+
+
 def cloudflare(D, ses):
     """Pannello visite registrate da Cloudflare (anche senza consenso ai cookie) confrontate con GA4."""
     if D.get("cf_assente") or not D.get("cf_giorni") or D.get("cf_fonte") != "web_analytics":
@@ -52,14 +56,19 @@ def cloudflare(D, ses):
     prec7 = cg[-8:-1]
     m7 = sum(x["visite"] for x in prec7) / 7
     ga_ieri = ga.get(ieri["date"], 0)
-    ga7 = sum(ga.get(x["date"], 0) for x in cg[-7:])
-    cf7 = sum(x["visite"] for x in cg[-7:])
+    validi = [x for x in cg[-7:] if x["date"] >= CF_VALIDO_DAL]
+    ga7 = sum(ga.get(x["date"], 0) for x in validi)
+    cf7 = sum(x["visite"] for x in validi)
+    ok = ieri["date"] >= CF_VALIDO_DAL
+    if len([x for x in prec7 if x["date"] >= CF_VALIDO_DAL]) < 7:
+        m7 = 0
     return {
         "attivo": True,
         "persone": ieri["visite"], "visite": ieri["visite"], "pagine": ieri["pagine"], "ga": int(ga_ieri),
         "media7": round(m7, 1),
         "delta": round((ieri["visite"] - m7) / m7 * 100) if m7 else None,
-        "quota": round(ga_ieri / ieri["visite"] * 100) if ieri["visite"] else None,
+        "quota": round(ga_ieri / ieri["visite"] * 100) if ieri["visite"] and ok else None,
+        "valido_dal": None if ok else CF_VALIDO_DAL,
         "quota7": round(ga7 / cf7 * 100) if cf7 else None,
         "bot": max(0, D["cf_pagine_tutte"] - ieri["pagine"]) if D.get("cf_pagine_tutte") is not None else None,
         "serie": [{"d": x["date"], "cf": x["visite"], "ga": int(ga.get(x["date"], 0))} for x in cg],
