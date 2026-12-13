@@ -63,9 +63,23 @@ def cat_nome(c):
     return L(*CAT_NOMI[c])
 
 
+FOTO_ART = json.loads((S.ROOT / "data" / "foto_articoli.json").read_text(encoding="utf-8")) if (S.ROOT / "data" / "foto_articoli.json").exists() else {}
+
+
+def foto_di(url):
+    """Foto dell'articolo (se c'è) a partire dall'URL nella lingua corrente."""
+    for k, v in FOTO_ART.items():
+        if P("articoli", k) == url:
+            return "/" + v["src"]
+    return None
+
+
 def art_card(url, titolo, desc, cat, data=None):
     dt = f'<span class="dt">{S.data_txt(data)}</span>' if data else ""
-    return (f'<a class="acard" href="{url}" data-cat="{cat}"><div class="acov c-{cat}" aria-hidden="true"></div>'
+    f = foto_di(url)
+    cov = (f'<div class="acov c-{cat}" aria-hidden="true" style="background:url({f}) center/cover"></div>' if f
+           else f'<div class="acov c-{cat}" aria-hidden="true"></div>')
+    return (f'<a class="acard" href="{url}" data-cat="{cat}">{cov}'
             f'<div class="ab"><span class="acat">{e(cat_nome(cat))}</span><b>{e(titolo)}</b><span class="ad">{e(desc)}</span>{dt}</div></a>')
 
 

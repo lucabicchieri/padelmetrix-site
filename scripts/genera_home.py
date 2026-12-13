@@ -276,6 +276,13 @@ SEC_ICON = {"racchette": "diamante", "pickleball": None, "bambini": "rotonda"}
 SHOE = '<svg viewBox="0 0 240 140" width="190" aria-hidden="true"><path d="M20 96 C20 70 40 58 62 56 L104 50 C118 48 128 38 134 26 L150 30 C152 52 168 62 190 66 C212 70 222 82 222 96 Z" fill="#0F3D2E"/><path d="M14 96 H226 V108 C226 114 222 118 216 118 H24 C18 118 14 114 14 108 Z" fill="#C6F432"/><path d="M112 58 L124 70 M124 52 L136 64 M100 62 L110 72" stroke="#FAFAF7" stroke-opacity="0.6" stroke-width="5" stroke-linecap="round"/></svg>'
 
 
+_FOTO = json.loads((S.ROOT / "data" / "foto_articoli.json").read_text(encoding="utf-8")) if (S.ROOT / "data" / "foto_articoli.json").exists() else {}
+
+
+def _foto_cov(slug):
+    return f' style="background:url(/{_FOTO[slug]["src"]}) center/cover"' if slug in _FOTO else ""
+
+
 def guide_box():
     g = lambda x: P("guide", x)  # noqa: E731
     voci = [(g("racchetta-padel-principianti"), L("Principianti", "Beginners", "Principiantes", "Débutants"), L("la prima racchetta", "your first racket", "la primera pala", "votre première raquette")),
@@ -312,7 +319,7 @@ def articoli_box():
             break
     if not scelti:
         return ""
-    voci = "".join(f'<a class="acard" href="{a["url"][l]}"><div class="acov c-{a.get("cat", "guide")}" aria-hidden="true"></div><div class="ab">'
+    voci = "".join(f'<a class="acard" href="{a["url"][l]}"><div class="acov c-{a.get("cat", "guide")}" aria-hidden="true"{_foto_cov(a["slug"])}></div><div class="ab">'
                    f'<span class="acat">{html.escape(L(*_CAT[a.get("cat", "guide")]))}</span><b>{html.escape(a["titolo"][l])}</b>'
                    f'<span class="ad">{html.escape(a["desc"][l])}</span></div></a>' for a in scelti)
     return (f'<div class="head"><h2>{L("Ultimi articoli", "Latest articles", "Últimos artículos", "Derniers articles")}</h2><a href="{P("articoli")}"><b>{L("Tutti gli articoli", "All articles", "Todos los artículos", "Tous les articles")} →</b></a></div>'

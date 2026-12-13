@@ -50,6 +50,20 @@ def wm():
     return '<div class="wm"><b>padel</b><i>metrix</i><span style="font-size:24px;opacity:.75">.com</span></div>'
 
 
+FOTO_ART = json.loads((ROOT / "data" / "foto_articoli.json").read_text(encoding="utf-8")) if (ROOT / "data" / "foto_articoli.json").exists() else {}
+
+
+def art_foto_html(titolo, foto):
+    import base64
+    b = base64.b64encode((ROOT / foto).read_bytes()).decode()
+    n = len(titolo)
+    fs = 70 if n < 45 else 60 if n < 70 else 52 if n < 95 else 44
+    return pagina(f'<div class="c" style="color:#FAFAF7;background:url(data:image/webp;base64,{b}) center/cover">'
+                  f'<div style="position:absolute;inset:0;background:linear-gradient(180deg,rgba(11,46,35,.15) 20%,rgba(11,46,35,.88) 100%)"></div>'
+                  f'<div style="position:relative;margin-top:auto"><h1 style="font-size:{fs}px;max-width:1000px">{html.escape(titolo)}</h1>'
+                  f'<div class="wm" style="margin-top:22px"><b>padel</b><i style="color:#C6F432">metrix</i><span style="font-size:24px;opacity:.75">.com</span></div></div></div>')
+
+
 def art_html(titolo, cat, l):
     cls, deco = DECO[cat]
     n = len(titolo)
@@ -92,7 +106,7 @@ def lavori():
     f = ROOT / "data" / "articoli.json"
     for a in (json.loads(f.read_text(encoding="utf-8")) if f.exists() else []):
         for l, tit in a["titolo"].items():
-            out[f"a/{a['slug']}-{l}.jpg"] = art_html(tit, a.get("cat", "guide"), l)
+            out[f"a/{a['slug']}-{l}.jpg"] = art_foto_html(tit, FOTO_ART[a["slug"]]["src"]) if a["slug"] in FOTO_ART else art_html(tit, a.get("cat", "guide"), l)
     S.set_lang("it")
     for n in S.carica():
         out[f"r/{n['slug']}.jpg"] = racchetta_html(n)
