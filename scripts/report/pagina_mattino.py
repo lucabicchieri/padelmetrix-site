@@ -42,6 +42,34 @@ def kpi(nome, s, unita="", nota=""):
     return {"nome": nome, "valore": ieri, "unita": unita, "delta": delta, "tono": tono, "sett": sett, "serie": [x["v"] for x in s], "nota": nota}
 
 
+def cloudflare(D, ses):
+    """Pannello visite registrate da Cloudflare (anche senza consenso ai cookie) confrontate con GA4."""
+    if D.get("cf_assente") or not D.get("cf_giorni"):
+        return {"attivo": False, "assente": bool(D.get("cf_assente"))}
+    cg = D["cf_giorni"]
+    ga = {x["d"]: x["v"] for x in ses}
+    ieri = cg[-1]
+    prec7 = cg[-8:-1]
+    m7 = sum(x["persone"] for x in prec7) / 7
+    ga_ieri = ga.get(ieri["date"], 0)
+    ga7 = sum(ga.get(x["date"], 0) for x in cg[-7:])
+    cf7 = sum(x["visite"] for x in cg[-7:])
+    return {
+        "attivo": True,
+        "persone": ieri["persone"], "visite": ieri["visite"], "pagine": ieri["pagine"], "ga": int(ga_ieri),
+        "media7": round(m7, 1),
+        "delta": round((ieri["persone"] - m7) / m7 * 100) if m7 else None,
+        "quota": round(ga_ieri / ieri["visite"] * 100) if ieri["visite"] else None,
+        "quota7": round(ga7 / cf7 * 100) if cf7 else None,
+        "bot": max(0, D.get("cf_pagine_tutte", 0) - ieri["pagine"]),
+        "serie": [{"d": x["date"], "cf": x["persone"], "ga": int(ga.get(x["date"], 0))} for x in cg],
+        "paesi": D.get("cf_paesi", [])[:6],
+        "pagine_top": D.get("cf_pagine", [])[:8],
+        "referer": [r for r in D.get("cf_referer", []) if "padelmetrix" not in r["nome"]][:6],
+        "troncato": D.get("cf_troncato", False),
+    }
+
+
 def main(f_dati, f_testi, f_out):
     D = json.loads(pathlib.Path(f_dati).read_text(encoding="utf-8"))
     T = json.loads(pathlib.Path(f_testi).read_text(encoding="utf-8"))
@@ -84,6 +112,7 @@ def main(f_dati, f_testi, f_out):
                           "interazione": round(rg.get("engagementRate", 0) * 100),
                           "ingresso": [{"p": r["landingPage"] or "(non rilevata)", "s": int(r["sessions"]), "i": round(r["engagementRate"] * 100)} for r in D.get("ga_ingresso", [])[:8]]},
         "errori": D.get("errori", []),
+        "cloudflare": cloudflare(D, ses),
     }
     html = (QUI / "mattino.html").read_text(encoding="utf-8")
     dati = json.dumps(R, ensure_ascii=False).replace("</", "<\\/")

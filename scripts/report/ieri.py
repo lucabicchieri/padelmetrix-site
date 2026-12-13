@@ -64,6 +64,14 @@ def main():
         out["gsc_lingue_pagine_sett"] = gsc_all(s, sett, sett, ["page"], limite=5000)
     except Exception as e:  # noqa: BLE001
         out["errori"].append(f"Search Console: {e}")
+    if os.environ.get("CLOUDFLARE_API_TOKEN"):
+        try:
+            import cloudflare
+            out.update(cloudflare.dati(g))
+        except Exception as e:  # noqa: BLE001
+            out["errori"].append(f"Cloudflare: {e}")
+    else:
+        out["cf_assente"] = True
     for k in [k for k in out if k.startswith("ga_lingue_")]:
         agg = {}
         for r in out[k]:
