@@ -1,19 +1,23 @@
 {
- "aggiornato": "2026-12-13T20:23Z",
+ "aggiornato": "2026-12-14T23:28Z",
  "prodotti": {
   "ecoflow-delta-3-plus": {
    "asin": "B0DFPW2Y2C",
    "img": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio"
+   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio",
+   "prezzo": "749,00 €",
+   "euro": 749.0
   },
   "ecoflow-delta-3-max": {
    "asin": "B0FXDR9YC1",
    "img": "https://m.media-amazon.com/images/I/313+gmJ6V5L._SL500_.jpg",
    "w": 400,
    "h": 500,
-   "titolo": "Power station portatile EF ECOFLOW DELTA 3 Max, batteria LiFePO₄ da 2048 Wh | Uscita X-Boost da 2400 W, ricarica ultrarapida 0–80% in 51 min, generatore solare per backup domestico, camper ed esterni"
+   "titolo": "Power station portatile EF ECOFLOW DELTA 3 Max, batteria LiFePO₄ da 2048 Wh | Uscita X-Boost da 2400 W, ricarica ultrarapida 0–80% in 51 min, generatore solare per backup domestico, camper ed esterni",
+   "prezzo": "1.299,00 €",
+   "euro": 1299.0
   },
   "bluetti-elite-100-v2": {
    "asin": "B0F9PKNWS1",
@@ -84,8 +88,8 @@
    "w": 500,
    "h": 411,
    "titolo": "DJI Power 2000 stazione di alimentazione portatile, batteria LFP da 2048 Wh | Dimensioni compatte, uscita stabile da 3000 W, ricarica rapida, generatore elettrico per casa, campeggio e camper, off-grid",
-   "prezzo": "999,00 €",
-   "euro": 999.0
+   "prezzo": "1.099,00 €",
+   "euro": 1099.0
   },
   "tado-x-smart-radiator-thermostat": {
    "asin": "B0CWPGN3YG",
@@ -156,8 +160,8 @@
    "w": 500,
    "h": 500,
    "titolo": "Shelly EM Gen3 contatore energetico smart + trasformatore di corrente 50A | Wi-Fi e bluetooth, monofase, 2 canali, fino a 80A, monitoraggio consumi. Controllo da app. Alexa, Google Home, Android, IOS",
-   "prezzo": "55,61 €",
-   "euro": 55.61
+   "prezzo": "55,47 €",
+   "euro": 55.47
   },
   "shelly-plug-s-gen3": {
    "asin": "B0DJFQXTY2",
