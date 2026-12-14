@@ -1,5 +1,29 @@
 [
  {
+  "slug": "skull-padel-fascino-racchette-teschio",
+  "cat": "guide",
+  "data": "2026-12-14",
+  "racchette": [],
+  "titolo": {
+   "it": "Il fascino di una Skull: le racchette da padel col teschio",
+   "en": "The appeal of a Skull: the padel rackets with a skull",
+   "es": "El encanto de una Skull: las palas de pádel con calavera",
+   "fr": "Le charme d'une Skull : les raquettes de padel à tête de mort"
+  },
+  "desc": {
+   "it": "Il marchio olandese col teschio: storia, modelli e quale scegliere.",
+   "en": "The Dutch brand with the skull: story, models and which to choose.",
+   "es": "La marca neerlandesa de la calavera: historia, modelos y cuál elegir.",
+   "fr": "La marque néerlandaise à tête de mort : histoire, modèles et lequel choisir."
+  },
+  "url": {
+   "it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
+   "en": "/en/articles/skull-padel-appeal-skull-rackets/",
+   "es": "/es/articulos/skull-padel-encanto-palas-calavera/",
+   "fr": "/fr/articles/skull-padel-charme-raquettes-tete-de-mort/"
+  }
+ },
+ {
   "slug": "padel-all-estero-dove-giocare",
   "cat": "guide",
   "data": "2026-12-08",

@@ -1,5 +1,14 @@
 [
 {
+"path": "/it/articoli/skull-padel-fascino-racchette-teschio/",
+"alt": {
+"it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
+"en": "/en/articles/skull-padel-appeal-skull-rackets/",
+"es": "/es/articulos/skull-padel-encanto-palas-calavera/",
+"fr": "/fr/articles/skull-padel-charme-raquettes-tete-de-mort/"
+}
+},
+{
 "path": "/it/articoli/padel-all-estero-dove-giocare/",
 "alt": {
 "it": "/it/articoli/padel-all-estero-dove-giocare/",
@@ -510,6 +519,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/skull-padel-appeal-skull-rackets/",
+"alt": {
+"it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
+"en": "/en/articles/skull-padel-appeal-skull-rackets/",
+"es": "/es/articulos/skull-padel-encanto-palas-calavera/",
+"fr": "/fr/articles/skull-padel-charme-raquettes-tete-de-mort/"
 }
 },
 {
@@ -1026,6 +1044,15 @@
 }
 },
 {
+"path": "/es/articulos/skull-padel-encanto-palas-calavera/",
+"alt": {
+"it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
+"en": "/en/articles/skull-padel-appeal-skull-rackets/",
+"es": "/es/articulos/skull-padel-encanto-palas-calavera/",
+"fr": "/fr/articles/skull-padel-charme-raquettes-tete-de-mort/"
+}
+},
+{
 "path": "/es/articulos/jugar-padel-en-el-extranjero/",
 "alt": {
 "it": "/it/articoli/padel-all-estero-dove-giocare/",
@@ -1536,6 +1563,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/skull-padel-charme-raquettes-tete-de-mort/",
+"alt": {
+"it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
+"en": "/en/articles/skull-padel-appeal-skull-rackets/",
+"es": "/es/articulos/skull-padel-encanto-palas-calavera/",
+"fr": "/fr/articles/skull-padel-charme-raquettes-tete-de-mort/"
 }
 },
 {

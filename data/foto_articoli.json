@@ -670,5 +670,17 @@
    "Pelota pasando por encima de la red en una pista azul",
    "Balle passant au-dessus du filet sur un terrain bleu"
   ]
+ },
+ "skull-padel-fascino-racchette-teschio": {
+  "src": "img/articoli/tolito-aguirre-chi-e-colpi-racchetta.webp",
+  "autore": "Unsplash",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com",
+  "alt": [
+   "Pallina su un campo da padel blu, vicino alla linea",
+   "Ball on a blue padel court, near the line",
+   "Pelota en una pista de pádel azul, junto a la línea",
+   "Balle sur un terrain de padel bleu, près de la ligne"
+  ]
  }
 }
