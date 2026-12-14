@@ -324,6 +324,15 @@
 }
 },
 {
+"path": "/it/domande/racchetta-exe-mourino/",
+"alt": {
+"it": "/it/domande/racchetta-exe-mourino/",
+"en": "/en/questions/exe-mourino-padel-racket/",
+"es": "/es/preguntas/pala-exe-mourino/",
+"fr": "/fr/questions/raquette-exe-mourino/"
+}
+},
+{
 "path": "/it/domande/racchetta-fede-chingotto/",
 "alt": {
 "it": "/it/domande/racchetta-fede-chingotto/",
@@ -1050,6 +1059,15 @@
 "en": "/en/questions/edu-alonso-padel-racket/",
 "es": "/es/preguntas/pala-edu-alonso/",
 "fr": "/fr/questions/raquette-edu-alonso/"
+}
+},
+{
+"path": "/en/questions/exe-mourino-padel-racket/",
+"alt": {
+"it": "/it/domande/racchetta-exe-mourino/",
+"en": "/en/questions/exe-mourino-padel-racket/",
+"es": "/es/preguntas/pala-exe-mourino/",
+"fr": "/fr/questions/raquette-exe-mourino/"
 }
 },
 {
@@ -1782,6 +1800,15 @@
 }
 },
 {
+"path": "/es/preguntas/pala-exe-mourino/",
+"alt": {
+"it": "/it/domande/racchetta-exe-mourino/",
+"en": "/en/questions/exe-mourino-padel-racket/",
+"es": "/es/preguntas/pala-exe-mourino/",
+"fr": "/fr/questions/raquette-exe-mourino/"
+}
+},
+{
 "path": "/es/preguntas/pala-fede-chingotto/",
 "alt": {
 "it": "/it/domande/racchetta-fede-chingotto/",
@@ -2508,6 +2535,15 @@
 "en": "/en/questions/edu-alonso-padel-racket/",
 "es": "/es/preguntas/pala-edu-alonso/",
 "fr": "/fr/questions/raquette-edu-alonso/"
+}
+},
+{
+"path": "/fr/questions/raquette-exe-mourino/",
+"alt": {
+"it": "/it/domande/racchetta-exe-mourino/",
+"en": "/en/questions/exe-mourino-padel-racket/",
+"es": "/es/preguntas/pala-exe-mourino/",
+"fr": "/fr/questions/raquette-exe-mourino/"
 }
 },
 {

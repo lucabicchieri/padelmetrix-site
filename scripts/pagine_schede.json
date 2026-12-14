@@ -5643,6 +5643,96 @@
 }
 },
 {
+"path": "/it/racchette/skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v1100-24k-2026/",
+"en": "/en/rackets/skull-v1100-24k-2026/",
+"es": "/es/palas/skull-v1100-24k-2026/",
+"fr": "/fr/raquettes/skull-v1100-24k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v2701-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2701-24k-2026/",
+"en": "/en/rackets/skull-v2701-24k-2026/",
+"es": "/es/palas/skull-v2701-24k-2026/",
+"fr": "/fr/raquettes/skull-v2701-24k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2702-3k-2026/",
+"en": "/en/rackets/skull-v2702-3k-2026/",
+"es": "/es/palas/skull-v2702-3k-2026/",
+"fr": "/fr/raquettes/skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2703-18k-2026/",
+"en": "/en/rackets/skull-v2703-18k-2026/",
+"es": "/es/palas/skull-v2703-18k-2026/",
+"fr": "/fr/raquettes/skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v2704-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2704-24k-2026/",
+"en": "/en/rackets/skull-v2704-24k-2026/",
+"es": "/es/palas/skull-v2704-24k-2026/",
+"fr": "/fr/raquettes/skull-v2704-24k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2705-12k-2026/",
+"en": "/en/rackets/skull-v2705-12k-2026/",
+"es": "/es/palas/skull-v2705-12k-2026/",
+"fr": "/fr/raquettes/skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2706-16k-2026/",
+"en": "/en/rackets/skull-v2706-16k-2026/",
+"es": "/es/palas/skull-v2706-16k-2026/",
+"fr": "/fr/raquettes/skull-v2706-16k-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v660-3k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v660-3k-titan-2026/",
+"en": "/en/rackets/skull-v660-3k-titan-2026/",
+"es": "/es/palas/skull-v660-3k-titan-2026/",
+"fr": "/fr/raquettes/skull-v660-3k-titan-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v670-12k-titan-2026/",
+"en": "/en/rackets/skull-v670-12k-titan-2026/",
+"es": "/es/palas/skull-v670-12k-titan-2026/",
+"fr": "/fr/raquettes/skull-v670-12k-titan-2026/"
+}
+},
+{
+"path": "/it/racchette/skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-vem10-24k-2026/",
+"en": "/en/rackets/skull-vem10-24k-2026/",
+"es": "/es/palas/skull-vem10-24k-2026/",
+"fr": "/fr/raquettes/skull-vem10-24k-2026/"
+}
+},
+{
 "path": "/it/racchette/softee-chacal-2026/",
 "alt": {
 "it": "/it/racchette/softee-chacal-2026/",
@@ -12633,6 +12723,96 @@
 "en": "/en/rackets/siux-valkiria-pro-2027/",
 "es": "/es/palas/siux-valkiria-pro-2027/",
 "fr": "/fr/raquettes/siux-valkiria-pro-2027/"
+}
+},
+{
+"path": "/en/rackets/skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v1100-24k-2026/",
+"en": "/en/rackets/skull-v1100-24k-2026/",
+"es": "/es/palas/skull-v1100-24k-2026/",
+"fr": "/fr/raquettes/skull-v1100-24k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v2701-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2701-24k-2026/",
+"en": "/en/rackets/skull-v2701-24k-2026/",
+"es": "/es/palas/skull-v2701-24k-2026/",
+"fr": "/fr/raquettes/skull-v2701-24k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2702-3k-2026/",
+"en": "/en/rackets/skull-v2702-3k-2026/",
+"es": "/es/palas/skull-v2702-3k-2026/",
+"fr": "/fr/raquettes/skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2703-18k-2026/",
+"en": "/en/rackets/skull-v2703-18k-2026/",
+"es": "/es/palas/skull-v2703-18k-2026/",
+"fr": "/fr/raquettes/skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v2704-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2704-24k-2026/",
+"en": "/en/rackets/skull-v2704-24k-2026/",
+"es": "/es/palas/skull-v2704-24k-2026/",
+"fr": "/fr/raquettes/skull-v2704-24k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2705-12k-2026/",
+"en": "/en/rackets/skull-v2705-12k-2026/",
+"es": "/es/palas/skull-v2705-12k-2026/",
+"fr": "/fr/raquettes/skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2706-16k-2026/",
+"en": "/en/rackets/skull-v2706-16k-2026/",
+"es": "/es/palas/skull-v2706-16k-2026/",
+"fr": "/fr/raquettes/skull-v2706-16k-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v660-3k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v660-3k-titan-2026/",
+"en": "/en/rackets/skull-v660-3k-titan-2026/",
+"es": "/es/palas/skull-v660-3k-titan-2026/",
+"fr": "/fr/raquettes/skull-v660-3k-titan-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v670-12k-titan-2026/",
+"en": "/en/rackets/skull-v670-12k-titan-2026/",
+"es": "/es/palas/skull-v670-12k-titan-2026/",
+"fr": "/fr/raquettes/skull-v670-12k-titan-2026/"
+}
+},
+{
+"path": "/en/rackets/skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-vem10-24k-2026/",
+"en": "/en/rackets/skull-vem10-24k-2026/",
+"es": "/es/palas/skull-vem10-24k-2026/",
+"fr": "/fr/raquettes/skull-vem10-24k-2026/"
 }
 },
 {
@@ -19629,6 +19809,96 @@
 }
 },
 {
+"path": "/es/palas/skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v1100-24k-2026/",
+"en": "/en/rackets/skull-v1100-24k-2026/",
+"es": "/es/palas/skull-v1100-24k-2026/",
+"fr": "/fr/raquettes/skull-v1100-24k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v2701-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2701-24k-2026/",
+"en": "/en/rackets/skull-v2701-24k-2026/",
+"es": "/es/palas/skull-v2701-24k-2026/",
+"fr": "/fr/raquettes/skull-v2701-24k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2702-3k-2026/",
+"en": "/en/rackets/skull-v2702-3k-2026/",
+"es": "/es/palas/skull-v2702-3k-2026/",
+"fr": "/fr/raquettes/skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2703-18k-2026/",
+"en": "/en/rackets/skull-v2703-18k-2026/",
+"es": "/es/palas/skull-v2703-18k-2026/",
+"fr": "/fr/raquettes/skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v2704-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2704-24k-2026/",
+"en": "/en/rackets/skull-v2704-24k-2026/",
+"es": "/es/palas/skull-v2704-24k-2026/",
+"fr": "/fr/raquettes/skull-v2704-24k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2705-12k-2026/",
+"en": "/en/rackets/skull-v2705-12k-2026/",
+"es": "/es/palas/skull-v2705-12k-2026/",
+"fr": "/fr/raquettes/skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2706-16k-2026/",
+"en": "/en/rackets/skull-v2706-16k-2026/",
+"es": "/es/palas/skull-v2706-16k-2026/",
+"fr": "/fr/raquettes/skull-v2706-16k-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v660-3k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v660-3k-titan-2026/",
+"en": "/en/rackets/skull-v660-3k-titan-2026/",
+"es": "/es/palas/skull-v660-3k-titan-2026/",
+"fr": "/fr/raquettes/skull-v660-3k-titan-2026/"
+}
+},
+{
+"path": "/es/palas/skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v670-12k-titan-2026/",
+"en": "/en/rackets/skull-v670-12k-titan-2026/",
+"es": "/es/palas/skull-v670-12k-titan-2026/",
+"fr": "/fr/raquettes/skull-v670-12k-titan-2026/"
+}
+},
+{
+"path": "/es/palas/skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-vem10-24k-2026/",
+"en": "/en/rackets/skull-vem10-24k-2026/",
+"es": "/es/palas/skull-vem10-24k-2026/",
+"fr": "/fr/raquettes/skull-vem10-24k-2026/"
+}
+},
+{
 "path": "/es/palas/softee-chacal-2026/",
 "alt": {
 "it": "/it/racchette/softee-chacal-2026/",
@@ -26619,6 +26889,96 @@
 "en": "/en/rackets/siux-valkiria-pro-2027/",
 "es": "/es/palas/siux-valkiria-pro-2027/",
 "fr": "/fr/raquettes/siux-valkiria-pro-2027/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v1100-24k-2026/",
+"en": "/en/rackets/skull-v1100-24k-2026/",
+"es": "/es/palas/skull-v1100-24k-2026/",
+"fr": "/fr/raquettes/skull-v1100-24k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v2701-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2701-24k-2026/",
+"en": "/en/rackets/skull-v2701-24k-2026/",
+"es": "/es/palas/skull-v2701-24k-2026/",
+"fr": "/fr/raquettes/skull-v2701-24k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2702-3k-2026/",
+"en": "/en/rackets/skull-v2702-3k-2026/",
+"es": "/es/palas/skull-v2702-3k-2026/",
+"fr": "/fr/raquettes/skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2703-18k-2026/",
+"en": "/en/rackets/skull-v2703-18k-2026/",
+"es": "/es/palas/skull-v2703-18k-2026/",
+"fr": "/fr/raquettes/skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v2704-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2704-24k-2026/",
+"en": "/en/rackets/skull-v2704-24k-2026/",
+"es": "/es/palas/skull-v2704-24k-2026/",
+"fr": "/fr/raquettes/skull-v2704-24k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2705-12k-2026/",
+"en": "/en/rackets/skull-v2705-12k-2026/",
+"es": "/es/palas/skull-v2705-12k-2026/",
+"fr": "/fr/raquettes/skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/racchette/skull-v2706-16k-2026/",
+"en": "/en/rackets/skull-v2706-16k-2026/",
+"es": "/es/palas/skull-v2706-16k-2026/",
+"fr": "/fr/raquettes/skull-v2706-16k-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v660-3k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v660-3k-titan-2026/",
+"en": "/en/rackets/skull-v660-3k-titan-2026/",
+"es": "/es/palas/skull-v660-3k-titan-2026/",
+"fr": "/fr/raquettes/skull-v660-3k-titan-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/racchette/skull-v670-12k-titan-2026/",
+"en": "/en/rackets/skull-v670-12k-titan-2026/",
+"es": "/es/palas/skull-v670-12k-titan-2026/",
+"fr": "/fr/raquettes/skull-v670-12k-titan-2026/"
+}
+},
+{
+"path": "/fr/raquettes/skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/racchette/skull-vem10-24k-2026/",
+"en": "/en/rackets/skull-vem10-24k-2026/",
+"es": "/es/palas/skull-vem10-24k-2026/",
+"fr": "/fr/raquettes/skull-vem10-24k-2026/"
 }
 },
 {

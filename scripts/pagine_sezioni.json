@@ -225,6 +225,15 @@
 }
 },
 {
+"path": "/it/marche/skull/",
+"alt": {
+"it": "/it/marche/skull/",
+"en": "/en/brands/skull/",
+"es": "/es/marcas/skull/",
+"fr": "/fr/marques/skull/"
+}
+},
+{
 "path": "/it/marche/tecnifibre/",
 "alt": {
 "it": "/it/marche/tecnifibre/",
@@ -420,6 +429,15 @@
 "en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/it/confronta/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/"
 }
 },
 {
@@ -1260,6 +1278,15 @@
 }
 },
 {
+"path": "/it/confronta/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/confronta/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"en": "/en/compare/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"es": "/es/comparar/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"fr": "/fr/comparer/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/"
+}
+},
+{
 "path": "/it/confronta/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
 "alt": {
 "it": "/it/confronta/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
@@ -2040,6 +2067,15 @@
 "en": "/en/compare/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "es": "/es/comparar/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/"
+}
+},
+{
+"path": "/it/confronta/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/confronta/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"en": "/en/compare/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"es": "/es/comparar/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/"
 }
 },
 {
@@ -4995,6 +5031,51 @@
 }
 },
 {
+"path": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/it/confronta/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/"
+}
+},
+{
+"path": "/it/confronta/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"en": "/en/compare/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"es": "/es/comparar/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"fr": "/fr/comparer/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/it/confronta/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/confronta/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"en": "/en/compare/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"es": "/es/comparar/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"fr": "/fr/comparer/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/"
+}
+},
+{
 "path": "/it/confronta/softee-chacal-2026-vs-softee-trionic-light-2026/",
 "alt": {
 "it": "/it/confronta/softee-chacal-2026-vs-softee-trionic-light-2026/",
@@ -5994,6 +6075,15 @@
 }
 },
 {
+"path": "/en/brands/skull/",
+"alt": {
+"it": "/it/marche/skull/",
+"en": "/en/brands/skull/",
+"es": "/es/marcas/skull/",
+"fr": "/fr/marques/skull/"
+}
+},
+{
 "path": "/en/brands/tecnifibre/",
 "alt": {
 "it": "/it/marche/tecnifibre/",
@@ -6189,6 +6279,15 @@
 "en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/"
 }
 },
 {
@@ -7029,6 +7128,15 @@
 }
 },
 {
+"path": "/en/compare/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/confronta/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"en": "/en/compare/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"es": "/es/comparar/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"fr": "/fr/comparer/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/"
+}
+},
+{
 "path": "/en/compare/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
 "alt": {
 "it": "/it/confronta/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
@@ -7809,6 +7917,15 @@
 "en": "/en/compare/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "es": "/es/comparar/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/"
+}
+},
+{
+"path": "/en/compare/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/confronta/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"en": "/en/compare/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"es": "/es/comparar/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/"
 }
 },
 {
@@ -10764,6 +10881,51 @@
 }
 },
 {
+"path": "/en/compare/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/en/compare/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/en/compare/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/"
+}
+},
+{
+"path": "/en/compare/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"en": "/en/compare/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"es": "/es/comparar/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"fr": "/fr/comparer/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/en/compare/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/confronta/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"en": "/en/compare/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"es": "/es/comparar/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"fr": "/fr/comparer/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/"
+}
+},
+{
 "path": "/en/compare/softee-chacal-2026-vs-softee-trionic-light-2026/",
 "alt": {
 "it": "/it/confronta/softee-chacal-2026-vs-softee-trionic-light-2026/",
@@ -11763,6 +11925,15 @@
 }
 },
 {
+"path": "/es/marcas/skull/",
+"alt": {
+"it": "/it/marche/skull/",
+"en": "/en/brands/skull/",
+"es": "/es/marcas/skull/",
+"fr": "/fr/marques/skull/"
+}
+},
+{
 "path": "/es/marcas/tecnifibre/",
 "alt": {
 "it": "/it/marche/tecnifibre/",
@@ -11958,6 +12129,15 @@
 "en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/"
 }
 },
 {
@@ -12798,6 +12978,15 @@
 }
 },
 {
+"path": "/es/comparar/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/confronta/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"en": "/en/compare/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"es": "/es/comparar/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"fr": "/fr/comparer/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/"
+}
+},
+{
 "path": "/es/comparar/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
 "alt": {
 "it": "/it/confronta/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
@@ -13578,6 +13767,15 @@
 "en": "/en/compare/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "es": "/es/comparar/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/"
+}
+},
+{
+"path": "/es/comparar/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/confronta/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"en": "/en/compare/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"es": "/es/comparar/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/"
 }
 },
 {
@@ -16533,6 +16731,51 @@
 }
 },
 {
+"path": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/es/comparar/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/"
+}
+},
+{
+"path": "/es/comparar/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"en": "/en/compare/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"es": "/es/comparar/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"fr": "/fr/comparer/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/es/comparar/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/confronta/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"en": "/en/compare/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"es": "/es/comparar/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"fr": "/fr/comparer/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/"
+}
+},
+{
 "path": "/es/comparar/softee-chacal-2026-vs-softee-trionic-light-2026/",
 "alt": {
 "it": "/it/confronta/softee-chacal-2026-vs-softee-trionic-light-2026/",
@@ -17532,6 +17775,15 @@
 }
 },
 {
+"path": "/fr/marques/skull/",
+"alt": {
+"it": "/it/marche/skull/",
+"en": "/en/brands/skull/",
+"es": "/es/marcas/skull/",
+"fr": "/fr/marques/skull/"
+}
+},
+{
 "path": "/fr/marques/tecnifibre/",
 "alt": {
 "it": "/it/marche/tecnifibre/",
@@ -17727,6 +17979,15 @@
 "en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/",
 "fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-adidas-metalbone-pro-edt-2026/"
+}
+},
+{
+"path": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/adidas-adipower-10th-anniversary-2025-vs-skull-v2702-3k-2026/"
 }
 },
 {
@@ -18567,6 +18828,15 @@
 }
 },
 {
+"path": "/fr/comparer/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"alt": {
+"it": "/it/confronta/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"en": "/en/compare/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"es": "/es/comparar/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/",
+"fr": "/fr/comparer/akkeron-black-armageddon-2025-vs-skull-v1100-24k-2026/"
+}
+},
+{
 "path": "/fr/comparer/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
 "alt": {
 "it": "/it/confronta/akkeron-black-atlas-edition-2025-vs-akkeron-black-poseidon-2025/",
@@ -19347,6 +19617,15 @@
 "en": "/en/compare/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "es": "/es/comparar/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/",
 "fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-siux-pegasus-pro-2026/"
+}
+},
+{
+"path": "/fr/comparer/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"alt": {
+"it": "/it/confronta/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"en": "/en/compare/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"es": "/es/comparar/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/",
+"fr": "/fr/comparer/bullpadel-elite-w-02-2027-vs-skull-v2706-16k-2026/"
 }
 },
 {
@@ -22299,6 +22578,51 @@
 "en": "/en/compare/siux-tsunami-go-hybrid-2027-vs-siux-tsunami-go-hybrid-air-2027/",
 "es": "/es/comparar/siux-tsunami-go-hybrid-2027-vs-siux-tsunami-go-hybrid-air-2027/",
 "fr": "/fr/comparer/siux-tsunami-go-hybrid-2027-vs-siux-tsunami-go-hybrid-air-2027/"
+}
+},
+{
+"path": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2702-3k-2026/"
+}
+},
+{
+"path": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-v2703-18k-2026/"
+}
+},
+{
+"path": "/fr/comparer/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"en": "/en/compare/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"es": "/es/comparar/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/",
+"fr": "/fr/comparer/skull-v2701-24k-2026-vs-skull-vem10-24k-2026/"
+}
+},
+{
+"path": "/fr/comparer/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"alt": {
+"it": "/it/confronta/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"en": "/en/compare/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"es": "/es/comparar/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/",
+"fr": "/fr/comparer/skull-v2704-24k-2026-vs-skull-v2705-12k-2026/"
+}
+},
+{
+"path": "/fr/comparer/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"alt": {
+"it": "/it/confronta/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"en": "/en/compare/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"es": "/es/comparar/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/",
+"fr": "/fr/comparer/skull-v660-3k-titan-2026-vs-skull-v670-12k-titan-2026/"
 }
 },
 {
