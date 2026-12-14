@@ -26,6 +26,21 @@ class LinkAmazonUK {
 export default {
   async fetch(request, env) {
     const url = new URL(request.url);
+    // 0) Dominio senza www: un solo indirizzo per Google (301 verso www.padelmetrix.com)
+    if (url.hostname === "padelmetrix.com") {
+      url.hostname = "www.padelmetrix.com";
+      url.protocol = "https:";
+      return Response.redirect(url.toString(), 301);
+    }
+    // 0b) Radice: redirect lato server in base alla lingua del browser (chi non la dichiara, come Googlebot, va su /en/ = x-default)
+    if (url.pathname === "/") {
+      const lingua = (request.headers.get("Accept-Language") || "").slice(0, 2).toLowerCase();
+      const dest = { it: "/it/", en: "/en/", es: "/es/", fr: "/fr/" }[lingua] || "/en/";
+      return new Response(null, {
+        status: 302,
+        headers: { Location: dest + url.search, Vary: "Accept-Language", "Cache-Control": "private, max-age=0" },
+      });
+    }
     let path = url.pathname;
     if (!path.endsWith("/")) path += "/";
     const dest = mappa[path];

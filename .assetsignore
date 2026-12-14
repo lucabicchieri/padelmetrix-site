@@ -4,3 +4,7 @@ social
 worker.js
 wrangler.jsonc
 node_modules
+# script, dati sorgente e documentazione interna: non vanno pubblicati sul sito
+scripts
+data
+README.md

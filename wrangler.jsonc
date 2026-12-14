@@ -6,8 +6,9 @@
   "assets": {
     "directory": ".",
     "binding": "ASSETS",
-    // le pagine in inglese passano dal worker (link Amazon.co.uk per i visitatori britannici)
-    "run_worker_first": ["/en/*"],
+    // le pagine in inglese passano dal worker (link Amazon.co.uk per i visitatori britannici);
+    // radice, pagine HTML e file per i motori passano dal worker anche per il redirect senza-www -> www
+    "run_worker_first": ["/", "/en/*", "/it/*", "/es/*", "/fr/*", "/sitemap.xml", "/robots.txt", "/llms.txt"],
     "not_found_handling": "404-page"
   },
   "workers_dev": false,
