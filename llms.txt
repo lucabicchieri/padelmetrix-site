@@ -1,6 +1,6 @@
 # PadelMetrix
 
-> Independent padel racket database / Database indipendente di racchette da padel / Base de datos independiente de palas de pádel / Base de données indépendante de raquettes de padel: 863 racket pages from the 2026 and 2027 collections of 42 brands, with specs, cited sources, comparisons and guides. Available in Italian, English, Spanish and French. Updated 2026-10-24.
+> Independent padel racket database / Database indipendente di racchette da padel / Base de datos independiente de palas de pádel / Base de données indépendante de raquettes de padel: 863 racket pages, mainly from the 2025, 2026 and 2027 collections, of 42 brands, with specs, cited sources, comparisons and guides. Available in Italian, English, Spanish and French. Updated 2026-12-15.
 
 
 ## Italiano
@@ -9,6 +9,7 @@
 - [Confronti](https://www.padelmetrix.com/it/confronta/): confronti modello contro modello
 - [Guide](https://www.padelmetrix.com/it/guide/): come scegliere la racchetta per livello, problema fisico, budget
 - [Bambini](https://www.padelmetrix.com/it/bambini/): misure per età e racchette junior
+- [Articoli](https://www.padelmetrix.com/it/articoli/): guide, giocatori, confronti e novità
 - [Domande frequenti](https://www.padelmetrix.com/it/domande/): risposte brevi con dati
 - [Glossario](https://www.padelmetrix.com/it/glossario/): termini tecnici
 - [Pickleball](https://www.padelmetrix.com/it/pickleball/): schede delle racchette da pickleball HEAD, JOOLA, Selkirk, Six Zero e VICLION
@@ -22,6 +23,7 @@
 - [Comparisons](https://www.padelmetrix.com/en/compare/): model-versus-model comparisons
 - [Guides](https://www.padelmetrix.com/en/guides/): how to choose a racket by level, physical issue, budget
 - [Kids](https://www.padelmetrix.com/en/kids/): sizes by age and junior rackets
+- [Articles](https://www.padelmetrix.com/en/articles/): guides, players, comparisons and news
 - [FAQ](https://www.padelmetrix.com/en/questions/): short answers with data
 - [Glossary](https://www.padelmetrix.com/en/glossary/): technical terms
 - [Pickleball](https://www.padelmetrix.com/en/pickleball/): HEAD, JOOLA, Selkirk, Six Zero and VICLION pickleball paddle pages
@@ -35,6 +37,7 @@
 - [Comparativas](https://www.padelmetrix.com/es/comparar/): comparativas modelo contra modelo
 - [Guías](https://www.padelmetrix.com/es/guias/): cómo elegir la pala según nivel, problema físico, presupuesto
 - [Niños](https://www.padelmetrix.com/es/ninos/): medidas por edad y palas junior
+- [Artículos](https://www.padelmetrix.com/es/articulos/): guías, jugadores, comparativas y novedades
 - [Preguntas frecuentes](https://www.padelmetrix.com/es/preguntas/): respuestas breves con datos
 - [Glosario](https://www.padelmetrix.com/es/glosario/): términos técnicos
 - [Pickleball](https://www.padelmetrix.com/es/pickleball/): fichas de las palas de pickleball HEAD, JOOLA, Selkirk, Six Zero y VICLION
@@ -48,6 +51,7 @@
 - [Comparatifs](https://www.padelmetrix.com/fr/comparer/): comparatifs modèle contre modèle
 - [Guides](https://www.padelmetrix.com/fr/guides/): comment choisir une raquette selon le niveau, un problème physique, le budget
 - [Enfants](https://www.padelmetrix.com/fr/enfants/): tailles par âge et raquettes junior
+- [Articles](https://www.padelmetrix.com/fr/articles/): guides, joueurs, comparatifs et nouveautés
 - [FAQ](https://www.padelmetrix.com/fr/questions/): réponses courtes avec données
 - [Glossaire](https://www.padelmetrix.com/fr/glossaire/): termes techniques
 - [Pickleball](https://www.padelmetrix.com/fr/pickleball/): Fiches des raquettes de pickleball HEAD, JOOLA, Selkirk, Six Zero et VICLION

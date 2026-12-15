@@ -655,6 +655,7 @@ def llms(db):
 - [{L("Confronti", "Comparisons", "Comparativas", "Comparatifs")}]({SITO}{P("confronta")}): {L("confronti modello contro modello", "model-versus-model comparisons", "comparativas modelo contra modelo", "comparatifs modèle contre modèle")}
 - [{L("Guide", "Guides", "Guías", "Guides")}]({SITO}{P("guide")}): {L("come scegliere la racchetta per livello, problema fisico, budget", "how to choose a racket by level, physical issue, budget", "cómo elegir la pala según nivel, problema físico, presupuesto", "comment choisir une raquette selon le niveau, un problème physique, le budget")}
 - [{L("Bambini", "Kids", "Niños", "Enfants")}]({SITO}{P("bambini")}): {L("misure per età e racchette junior", "sizes by age and junior rackets", "medidas por edad y palas junior", "tailles par âge et raquettes junior")}
+- [{L("Articoli", "Articles", "Artículos", "Articles")}]({SITO}{P("articoli")}): {L("guide, giocatori, confronti e novità", "guides, players, comparisons and news", "guías, jugadores, comparativas y novedades", "guides, joueurs, comparatifs et nouveautés")}
 - [{L("Domande frequenti", "FAQ", "Preguntas frecuentes", "FAQ")}]({SITO}{P("domande")}): {L("risposte brevi con dati", "short answers with data", "respuestas breves con datos", "réponses courtes avec données")}
 - [{L("Glossario", "Glossary", "Glosario", "Glossaire")}]({SITO}{P("glossario")}): {L("termini tecnici", "technical terms", "términos técnicos", "termes techniques")}
 - [Pickleball]({SITO}{P("pickleball")}): {L("schede delle racchette da pickleball HEAD, JOOLA, Selkirk, Six Zero e VICLION", "HEAD, JOOLA, Selkirk, Six Zero and VICLION pickleball paddle pages", "fichas de las palas de pickleball HEAD, JOOLA, Selkirk, Six Zero y VICLION", "Fiches des raquettes de pickleball HEAD, JOOLA, Selkirk, Six Zero et VICLION")}
@@ -664,7 +665,7 @@ def llms(db):
     set_lang("it")
     txt = f"""# PadelMetrix
 
-> Independent padel racket database / Database indipendente di racchette da padel / Base de datos independiente de palas de pádel / Base de données indépendante de raquettes de padel: {s['n']} racket pages from the 2026 and 2027 collections of {len(s['marche'])} brands, with specs, cited sources, comparisons and guides. Available in Italian, English, Spanish and French. Updated {OGGI}.
+> Independent padel racket database / Database indipendente di racchette da padel / Base de datos independiente de palas de pádel / Base de données indépendante de raquettes de padel: {s['n']} racket pages, mainly from the 2025, 2026 and 2027 collections, of {len(s['marche'])} brands, with specs, cited sources, comparisons and guides. Available in Italian, English, Spanish and French. Updated {__import__('datetime').date.today().isoformat()}.
 {"".join(righe)}
 """
     (ROOT / "llms.txt").write_text(txt, encoding="utf-8")
