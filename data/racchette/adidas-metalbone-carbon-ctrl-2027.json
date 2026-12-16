@@ -46,7 +46,8 @@
         "nota": "Spedizione e resi Amazon",
         "url": "https://www.amazon.it/s?k=Adidas+Metalbone+Carbon+Ctrl+2027",
         "pulsante": "Vedi su Amazon",
-        "amazon": true
+        "amazon": true,
+        "asin": "B0HDZB7861"
       },
       {
         "nome": "PadelPROShop",
