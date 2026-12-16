@@ -1,20 +1,213 @@
 {
  "siux-diablo-pro-2027": [
-  {"autore": "Fabio Ferro", "id": "-_4E_EAo4Ak", "durata": "13:29", "data": "2026-11-18", "lingua": "it",
-   "tema": ["confronto con la Diablo Pro 2026: vale la pena cambiare?", "comparison with the Diablo Pro 2026: is it worth upgrading?", "comparación con la Diablo Pro 2026: ¿merece la pena cambiar?", "comparaison avec la Diablo Pro 2026 : faut-il changer ?"]},
-  {"autore": "Padel Test by Roberto Cardi", "id": "DI6NmIsrQgQ", "durata": "12:34", "lingua": "it",
-   "tema": ["test colpo per colpo: volée, bandeja, vibora, uscite di parete, smash e punto dolce", "shot-by-shot test: volleys, bandeja, vibora, wall exits, smash and sweet spot", "prueba golpe a golpe: voleas, bandeja, víbora, salidas de pared, remate y punto dulce", "test coup par coup : volées, bandeja, vibora, sorties de vitre, smash et sweet spot"]}
+  {
+   "autore": "Fabio Ferro",
+   "id": "-_4E_EAo4Ak",
+   "durata": "13:28",
+   "data": "2026-11-18",
+   "lingua": "it",
+   "tema": [
+    "confronto con la Diablo Pro 2026: vale la pena cambiare?",
+    "comparison with the Diablo Pro 2026: is it worth upgrading?",
+    "comparación con la Diablo Pro 2026: ¿merece la pena cambiar?",
+    "comparaison avec la Diablo Pro 2026 : faut-il changer ?"
+   ]
+  },
+  {
+   "autore": "Padel Test by Roberto Cardi",
+   "id": "DI6NmIsrQgQ",
+   "durata": "12:33",
+   "lingua": "it",
+   "tema": [
+    "test colpo per colpo: volée, bandeja, vibora, uscite di parete, smash e punto dolce",
+    "shot-by-shot test: volleys, bandeja, vibora, wall exits, smash and sweet spot",
+    "prueba golpe a golpe: voleas, bandeja, víbora, salidas de pared, remate y punto dulce",
+    "test coup par coup : volées, bandeja, vibora, sorties de vitre, smash et sweet spot"
+   ],
+   "data": "2026-11-21"
+  }
  ],
  "siux-electra-pro-2027": [
-  {"autore": "Padel Test by Roberto Cardi", "id": "0cslKimfCik", "durata": "11:33", "lingua": "it",
-   "tema": ["test colpo per colpo con voto finale anche sul prezzo", "shot-by-shot test with a final score that includes price", "prueba golpe a golpe con nota final también sobre el precio", "test coup par coup avec une note finale qui tient compte du prix"]},
-  {"autore": "Fabio Ferro", "id": "T8y6R7lk3eU", "durata": "19:05", "lingua": "it",
-   "tema": ["cosa cambia davvero in campo rispetto alla versione precedente", "what really changes on court compared with the previous version", "qué cambia de verdad en pista respecto a la versión anterior", "ce qui change vraiment sur le terrain par rapport à la version précédente"]}
+  {
+   "autore": "Padel Test by Roberto Cardi",
+   "id": "0cslKimfCik",
+   "durata": "11:33",
+   "lingua": "it",
+   "tema": [
+    "test colpo per colpo con voto finale anche sul prezzo",
+    "shot-by-shot test with a final score that includes price",
+    "prueba golpe a golpe con nota final también sobre el precio",
+    "test coup par coup avec une note finale qui tient compte du prix"
+   ],
+   "data": "2026-11-14"
+  },
+  {
+   "autore": "Fabio Ferro",
+   "id": "T8y6R7lk3eU",
+   "durata": "19:05",
+   "lingua": "it",
+   "tema": [
+    "cosa cambia davvero in campo rispetto alla versione precedente",
+    "what really changes on court compared with the previous version",
+    "qué cambia de verdad en pista respecto a la versión anterior",
+    "ce qui change vraiment sur le terrain par rapport à la version précédente"
+   ],
+   "data": "2026-11-16"
+  }
  ],
  "adidas-metalbone-2027": [
-  {"autore": "Fabio Ferro", "id": "449tF06tcnI", "durata": "11:26", "data": "2026-12-07", "lingua": "it",
-   "tema": ["Metalbone 2027 bianca e rossa a confronto: sono davvero uguali?", "the white and the red Metalbone 2027 compared: are they really the same?", "la Metalbone 2027 blanca y la roja comparadas: ¿son realmente iguales?", "la Metalbone 2027 blanche et la rouge comparées : sont-elles vraiment identiques ?"]},
-  {"autore": "Total Padel", "id": "-ue7Yujqxio", "durata": "10:31", "lingua": "en",
-   "tema": ["le differenze tra Metalbone, Metalbone HRD+ e la linea Control 2027", "the differences between the Metalbone, Metalbone HRD+ and the 2027 Control range", "las diferencias entre Metalbone, Metalbone HRD+ y la gama Control 2027", "les différences entre Metalbone, Metalbone HRD+ et la gamme Control 2027"]}
+  {
+   "autore": "Fabio Ferro",
+   "id": "449tF06tcnI",
+   "durata": "11:26",
+   "data": "2026-12-07",
+   "lingua": "it",
+   "tema": [
+    "Metalbone 2027 bianca e rossa a confronto: sono davvero uguali?",
+    "the white and the red Metalbone 2027 compared: are they really the same?",
+    "la Metalbone 2027 blanca y la roja comparadas: ¿son realmente iguales?",
+    "la Metalbone 2027 blanche et la rouge comparées : sont-elles vraiment identiques ?"
+   ]
+  },
+  {
+   "autore": "Total Padel",
+   "id": "-ue7Yujqxio",
+   "durata": "10:31",
+   "lingua": "en",
+   "tema": [
+    "le differenze tra Metalbone, Metalbone HRD+ e la linea Control 2027",
+    "the differences between the Metalbone, Metalbone HRD+ and the 2027 Control range",
+    "las diferencias entre Metalbone, Metalbone HRD+ y la gama Control 2027",
+    "les différences entre Metalbone, Metalbone HRD+ et la gamme Control 2027"
+   ]
+  }
+ ],
+ "bullpadel-vertex-05-2027": [
+  {
+   "autore": "Padel Test by Roberto Cardi",
+   "id": "8dmKSSmWml4",
+   "durata": "10:29",
+   "data": "2026-10-23",
+   "lingua": "it",
+   "tema": [
+    "test colpo per colpo: volée, colpi alti, uscite di parete, smash e punto dolce",
+    "shot-by-shot test: volleys, overheads, wall exits, smash and sweet spot",
+    "prueba golpe a golpe: voleas, golpes altos, salidas de pared, remate y punto dulce",
+    "test coup par coup : volées, coups hauts, sorties de vitre, smash et sweet spot"
+   ]
+  }
+ ],
+ "bullpadel-vertex-05-w-2027": [
+  {
+   "autore": "Padel Test by Roberto Cardi",
+   "id": "VHdK0jn1Y08",
+   "durata": "10:24",
+   "data": "2026-10-22",
+   "lingua": "it",
+   "tema": [
+    "test colpo per colpo, con un giudizio su chi è adatta (intermedi)",
+    "shot-by-shot test, with a verdict on who it suits (intermediate players)",
+    "prueba golpe a golpe, con un juicio sobre para quién es (intermedios)",
+    "test coup par coup, avec un avis sur le public visé (joueurs intermédiaires)"
+   ]
+  }
+ ],
+ "bullpadel-hack-05-2027": [
+  {
+   "autore": "Padel Test by Roberto Cardi",
+   "id": "APadxoraBTQ",
+   "durata": "10:31",
+   "data": "2026-10-21",
+   "lingua": "it",
+   "tema": [
+    "test colpo per colpo: forte in attacco, e in difesa?",
+    "shot-by-shot test: strong in attack, but in defence?",
+    "prueba golpe a golpe: fuerte en ataque, ¿y en defensa?",
+    "test coup par coup : forte en attaque, et en défense ?"
+   ]
+  },
+  {
+   "autore": "Hotel Palas | La Suite del Padel",
+   "id": "RjgTdyVlJIM",
+   "durata": "12:47",
+   "data": "2026-11-25",
+   "lingua": "es",
+   "tema": [
+    "recensione e sensazioni in campo",
+    "review and on-court impressions",
+    "reseña y sensaciones en pista",
+    "avis et sensations sur le terrain"
+   ]
+  }
+ ],
+ "nox-at10-genius-12k-xtrem-2027": [
+  {
+   "autore": "Zona de Pádel",
+   "id": "qOzYc1Owb94",
+   "durata": "5:23",
+   "data": "2026-10-18",
+   "lingua": "es",
+   "tema": [
+    "confronto tra AT10 18K e 12K 2027: le differenze principali",
+    "AT10 18K vs 12K 2027: the main differences",
+    "comparativa AT10 18K vs 12K 2027: las diferencias principales",
+    "comparatif AT10 18K et 12K 2027 : les principales différences"
+   ]
+  },
+  {
+   "autore": "RacketshopTV",
+   "id": "8snQQsga990",
+   "durata": "9:52",
+   "data": "2026-10-14",
+   "tema": [
+    "prova delle 5 nuove Nox Genius 2027, AT10 compresa",
+    "test of the 5 new Nox Genius 2027 rackets, AT10 included",
+    "prueba de las 5 nuevas Nox Genius 2027, AT10 incluida",
+    "test des 5 nouvelles Nox Genius 2027, AT10 comprise"
+   ]
+  }
+ ],
+ "babolat-viper-juan-lebron-3-1-2027": [
+  {
+   "autore": "Padel Test by Roberto Cardi",
+   "id": "aPD1x7yfCJM",
+   "durata": "11:39",
+   "data": "2026-11-16",
+   "lingua": "it",
+   "tema": [
+    "test colpo per colpo: potenza nei colpi d'attacco",
+    "shot-by-shot test: power on attacking shots",
+    "prueba golpe a golpe: potencia en los golpes de ataque",
+    "test coup par coup : puissance sur les coups d'attaque"
+   ]
+  },
+  {
+   "autore": "Padel Review",
+   "id": "4x-N9BgGOds",
+   "durata": "21:15",
+   "data": "2026-09-20",
+   "lingua": "it",
+   "tema": [
+    "recensione completa con le novità della versione 3.1",
+    "full review with what's new in version 3.1",
+    "reseña completa con las novedades de la versión 3.1",
+    "avis complet avec les nouveautés de la version 3.1"
+   ]
+  }
+ ],
+ "babolat-viper-soft-juan-lebron-3-1-2027": [
+  {
+   "autore": "Padel Review",
+   "id": "e0vZgl83Big",
+   "durata": "16:20",
+   "data": "2026-09-22",
+   "lingua": "it",
+   "tema": [
+    "recensione e confronto con la Viper normale",
+    "review and comparison with the standard Viper",
+    "reseña y comparación con la Viper normal",
+    "avis et comparaison avec la Viper classique"
+   ]
+  }
  ]
 }
