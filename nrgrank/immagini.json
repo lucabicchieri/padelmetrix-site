@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-14T23:28Z",
+ "aggiornato": "2026-12-16T01:34Z",
  "prodotti": {
   "ecoflow-delta-3-plus": {
    "asin": "B0DFPW2Y2C",
@@ -115,8 +115,8 @@
    "w": 500,
    "h": 500,
    "titolo": "Netatmo ORIGINAL, Valvola Termostatica Smart Per Radiatori Ad Acqua Calda | Installazione semplice, adattatori inclusi. Controllo stanza per stanza. Thermo Hub necessario. Matter. NVO",
-   "prezzo": "49,99 €",
-   "euro": 49.99
+   "prezzo": "39,99 €",
+   "euro": 39.99
   },
   "shelly-blu-trv": {
    "asin": "B0H8Y7KJT3",
@@ -191,9 +191,7 @@
    "img": "https://m.media-amazon.com/images/I/21Yk7XhXqML._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "Stiebel Eltron WWK-I 300 Plus, Pompa di Calore per Acqua Calda, 300 Litri",
-   "prezzo": "4.373,89 €",
-   "euro": 4373.89
+   "titolo": "Stiebel Eltron WWK-I 300 Plus, Pompa di Calore per Acqua Calda, 300 Litri"
   }
  }
 }
