@@ -24,7 +24,7 @@ def main():
     for f in (ROOT / "data" / "racchette").glob("*.json"):
         d = json.loads(f.read_text(encoding="utf-8"))
         agg[d["slug"]] = d.get("aggiornato", OGGI)
-    righe, visti = [], set()
+    righe, visti = [f"  <url><loc>{SITO}/</loc><lastmod>{OGGI}</lastmod></url>"], {"/"}
     for v in voci:
         p = v["path"]
         if p in visti:
@@ -36,7 +36,8 @@ def main():
         mod = agg.get(slug, OGGI)
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITO}{u}"/>' for l, u in v.get("alt", {}).items())
         if v.get("alt"):
-            alt += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITO}{v["alt"].get("en", p)}"/>'
+            xd = "/" if p in ("/it/", "/en/", "/es/", "/fr/") else v["alt"].get("en", p)
+            alt += f'<xhtml:link rel="alternate" hreflang="x-default" href="{SITO}{xd}"/>'
         righe.append(f"  <url><loc>{SITO}{p}</loc><lastmod>{mod}</lastmod>{alt}</url>")
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'

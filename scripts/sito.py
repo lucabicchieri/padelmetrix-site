@@ -613,7 +613,9 @@ def pagina(titolo, desc, path, corpo, on=None, ld=(), extra_js="", alt=None, og=
 <meta property="og:locale" content="{OG_LOCALE[l]}">
 <meta property="og:site_name" content="PadelMetrix">
 {og_tags(og)}
-<link rel="icon" href="{FAVICON}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {FONT_HEAD}
 {lds}
 <style>
@@ -722,6 +724,14 @@ _ICO = {
     "Facebook": '<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H7.8v3h2.6V21h3.1z"/></svg>',
 }
 SOCIAL = [("Instagram", INSTAGRAM), ("Facebook", FACEBOOK)]
+# Profili per i dati strutturati Organization: Instagram escluso finché l'account è disabilitato (dicembre 2026)
+SAME_AS = [FACEBOOK]
+
+
+def organizzazione():
+    return {"@type": "Organization", "@id": SITO + "/#org", "name": "PadelMetrix", "alternateName": "padelmetrix.com",
+            "url": SITO + "/", "logo": {"@type": "ImageObject", "url": SITO + "/logo-512.png", "width": 512, "height": 512},
+            "email": "info@padelmetrix.com", "founder": {"@type": "Person", "name": "Luca Bicchieri"}, "sameAs": SAME_AS}
 
 
 def social_links(sep=" · "):
@@ -730,7 +740,7 @@ def social_links(sep=" · "):
 
 
 def editore():
-    return {"@type": "Organization", "name": "PadelMetrix", "url": SITO + P("home"), "sameAs": [u for _, u in SOCIAL]}
+    return organizzazione()
 
 
 def data_riga(femm=False, iso=None):

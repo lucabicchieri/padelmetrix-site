@@ -345,7 +345,7 @@ def carica():
 
 def head(lang, t):
     alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITO}/{l}/">' for l in LINGUE)
-    alts += f'<link rel="alternate" hreflang="x-default" href="{SITO}/en/">'
+    alts += f'<link rel="alternate" hreflang="x-default" href="{SITO}/">'
     return f'''<!doctype html>
 <html lang="{t["html_lang"]}">
 <head>
@@ -365,10 +365,12 @@ def head(lang, t):
 <meta property="og:locale" content="{S.OG_LOCALE[lang]}">
 <meta property="og:site_name" content="PadelMetrix">
 {S.og_tags()}
-<link rel="icon" href="{FAVICON}">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 {FONT_HEAD}
-<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "PadelMetrix", "url": f"{SITO}/{lang}/", "inLanguage": lang, "description": t["desc"]}, ensure_ascii=False)}</script>
-<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "Organization", "name": "PadelMetrix", "url": SITO, "email": "info@padelmetrix.com", "sameAs": [u for _, u in S.SOCIAL]}, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@type": "WebSite", "name": "PadelMetrix", "alternateName": "padelmetrix.com", "url": f"{SITO}/{lang}/", "inLanguage": lang, "description": t["desc"], "publisher": {"@id": SITO + "/#org"}}, ensure_ascii=False)}</script>
+<script type="application/ld+json">{json.dumps({"@context": "https://schema.org", **S.organizzazione()}, ensure_ascii=False)}</script>
 <style>{CSS}{S.RESTYLING_CSS}</style>
 </head>'''
 
@@ -490,26 +492,51 @@ def pagina(lang, db):
 
 
 ROOT_INDEX = """<!doctype html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="max-image-preview:large">
-<title>PadelMetrix</title>
+<title>PadelMetrix · Padel racket database · Racchette da padel · Palas de pádel</title>
+<meta name="description" content="PadelMetrix: independent padel racket database with specs, comparisons and guides in Italian, English, Spanish and French. Database indipendente di racchette da padel.">
 <meta name="google-site-verification" content="YOZjYrzmsYf124nh3pU5CI8TWTqcxvjquUEk5URY6sA" />
-<meta http-equiv="refresh" content="0; url=/it/">
-<link rel="canonical" href="https://www.padelmetrix.com/it/">
+<link rel="canonical" href="https://www.padelmetrix.com/">
 <link rel="alternate" hreflang="it" href="https://www.padelmetrix.com/it/">
 <link rel="alternate" hreflang="en" href="https://www.padelmetrix.com/en/">
 <link rel="alternate" hreflang="es" href="https://www.padelmetrix.com/es/">
 <link rel="alternate" hreflang="fr" href="https://www.padelmetrix.com/fr/">
-<link rel="alternate" hreflang="x-default" href="https://www.padelmetrix.com/en/">
-<script>
-(function(){var l=(navigator.language||"it").slice(0,2).toLowerCase();var m={it:"/it/",en:"/en/",es:"/es/",fr:"/fr/"};location.replace(m[l]||"/en/");})();
-</script>
+<link rel="alternate" hreflang="x-default" href="https://www.padelmetrix.com/">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="PadelMetrix">
+<meta property="og:url" content="https://www.padelmetrix.com/">
+<meta property="og:image" content="https://www.padelmetrix.com/logo-512.png">
+<script type="application/ld+json">__LD__</script>
+<style>
+body{margin:0;font-family:system-ui,-apple-system,sans-serif;background:#0F3D2E;color:#EAF5EC;min-height:100vh;display:flex;align-items:center;justify-content:center}
+main{max-width:640px;padding:40px 24px}
+h1{font-size:2.4rem;margin:0 0 8px}
+p{line-height:1.55;margin:0 0 14px;color:#cfe3d4}
+ul{list-style:none;padding:0;margin:28px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:12px}
+a{display:block;padding:14px 16px;border:2px solid #C6F432;border-radius:10px;color:#EAF5EC;text-decoration:none;font-weight:600}
+a:hover,a:focus-visible{background:#C6F432;color:#0F3D2E;outline:none}
+</style>
 </head>
-<body style="font-family:system-ui,sans-serif;padding:40px">
-<p><a href="/it/">Italiano</a> · <a href="/en/">English</a> · <a href="/es/">Español</a> · <a href="/fr/">Français</a></p>
+<body>
+<main>
+<h1>PadelMetrix</h1>
+<p lang="it">Il padel, analizzato: database indipendente di racchette da padel con schede tecniche, confronti e guide.</p>
+<p lang="en">Padel, analysed: an independent padel racket database with specs, comparisons and guides.</p>
+<p lang="es">El pádel, analizado: base de datos independiente de palas de pádel con fichas, comparativas y guías.</p>
+<p lang="fr">Le padel, analysé : base de données indépendante de raquettes de padel avec fiches, comparatifs et guides.</p>
+<ul>
+<li><a href="/it/" hreflang="it" lang="it">Italiano</a></li>
+<li><a href="/en/" hreflang="en" lang="en">English</a></li>
+<li><a href="/es/" hreflang="es" lang="es">Español</a></li>
+<li><a href="/fr/" hreflang="fr" lang="fr">Français</a></li>
+</ul>
+</main>
 </body>
 </html>
 """
@@ -526,7 +553,9 @@ def main():
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(S.tipo_fr(pagina(lang, db)) if lang == "fr" else pagina(lang, db), encoding="utf-8")
         print("ok", f"/{lang}/")
-    (ROOT / "index.html").write_text(ROOT_INDEX, encoding="utf-8")
+    ld = [{"@context": "https://schema.org", "@type": "WebSite", "@id": SITO + "/#website", "name": "PadelMetrix", "alternateName": "padelmetrix.com", "url": SITO + "/",
+           "inLanguage": ["it", "en", "es", "fr"], "publisher": {"@id": SITO + "/#org"}}, {"@context": "https://schema.org", **S.organizzazione()}]
+    (ROOT / "index.html").write_text(ROOT_INDEX.replace("__LD__", json.dumps(ld, ensure_ascii=False)), encoding="utf-8")
     manuali = ROOT / "scripts" / "redirects_manuali.txt"
     extra = manuali.read_text(encoding="utf-8") if manuali.exists() else ""
     (ROOT / "_redirects").write_text(REDIRECTS.rstrip("\n") + "\n" + extra, encoding="utf-8")
