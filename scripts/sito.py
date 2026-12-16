@@ -569,6 +569,10 @@ def crumbs(items):
         if u:
             el["item"] = SITO + u
         ld.append(el)
+    # Google vuole "item" su ogni elemento tranne l'ultimo: i livelli intermedi senza pagina restano solo nell'HTML
+    ld = [x for k, x in enumerate(ld) if "item" in x or k == len(ld) - 1]
+    for k, x in enumerate(ld, 1):
+        x["position"] = k
     htm = f'<nav class="crumbs" aria-label="{L("Percorso", "Breadcrumb", "Ruta", "Fil d'Ariane")}">' + "<span>›</span>".join(parts) + "</nav>"
     return htm, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": ld}
 
