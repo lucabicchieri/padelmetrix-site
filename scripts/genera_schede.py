@@ -410,6 +410,29 @@ def sez_pareri(slug, sh):
             + f'<p class="note">{L("Hai questa racchetta? Scrivici la tua opinione a", "Do you own this racket? Send us your opinion at", "¿Tienes esta pala? Envíanos tu opinión a", "Vous avez cette raquette ? Envoyez-nous votre avis à")} <a href="mailto:info@padelmetrix.com">info@padelmetrix.com</a>.</p></section>')
 
 
+VIDEO = json.loads((ROOT / "data" / "video_recensioni.json").read_text(encoding="utf-8")) if (ROOT / "data" / "video_recensioni.json").exists() else {}
+_IDX = {"it": 0, "en": 1, "es": 2, "fr": 3}
+_LINGUA_VIDEO = {"it": ("in italiano", "in Italian", "en italiano", "en italien"), "en": ("in inglese", "in English", "en inglés", "en anglais"),
+                 "es": ("in spagnolo", "in Spanish", "en español", "en espagnol")}
+
+
+def sez_video(slug, sh):
+    voci = VIDEO.get(slug)
+    if not voci:
+        return ""
+    i = _IDX.get(S.lang(), 0)
+    out = []
+    for v in voci:
+        url = "https://www.youtube.com/watch?v=" + v["id"]
+        info = " · ".join(x for x in (v.get("durata"), _LINGUA_VIDEO.get(v.get("lingua"), ("",) * 4)[i],
+                                      S.data_txt(v["data"]) if v.get("data") else "") if x)
+        out.append(f'<li style="margin:0 0 10px"><a href="{url}" target="_blank" rel="noopener"><b>{e(v["autore"])}</b></a>: {e(v["tema"][i])}'
+                   f' <span class="note">({e(info)}, YouTube)</span></li>')
+    return (f'<section class="block" id="video"><h2>{L("Video recensioni", "Video reviews", "Vídeos y reseñas", "Vidéos et avis")}</h2>'
+            f'<p>{L(f"Chi vuole vedere la {e(sh)} in campo può guardare queste prove video di recensori indipendenti. I link portano a YouTube; PadelMetrix non è collegato agli autori.", f"To see the {e(sh)} on court, watch these video tests by independent reviewers. The links open YouTube; PadelMetrix is not affiliated with the authors.", f"Para ver la {e(sh)} en pista, mira estas pruebas en vídeo de reseñadores independientes. Los enlaces llevan a YouTube; PadelMetrix no tiene relación con los autores.", f"Pour voir la {e(sh)} sur le terrain, regardez ces tests vidéo de testeurs indépendants. Les liens ouvrent YouTube ; PadelMetrix n’est pas lié aux auteurs.")}</p>'
+            f'<ul style="padding-left:20px">{"".join(out)}</ul></section>')
+
+
 # Schede con il riquadro "confronto con l'anno prima + trova la tua racchetta" in testa
 LINK_CONFRONTO = {"adidas-metalbone-2027"}
 
@@ -579,6 +602,7 @@ def render(d, n, db, pair_set):
 {recensioni}
 </section>
 {sez_pareri(slug, sh)}
+{sez_video(slug, sh)}
 <section class="block">
 <h2>{L("Racchette simili alla", "Rackets similar to the", "Palas similares a la", "Raquettes similaires à la")} {e(sh)}</h2>
 <div class="sim">
