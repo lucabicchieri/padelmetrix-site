@@ -135,12 +135,12 @@
 }
 },
 {
-"path": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
+"path": "/it/articoli/paula-josemaria-chi-e-e-che-racchetta-usa/",
 "alt": {
-"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
-"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
-"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
-"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+"it": "/it/articoli/paula-josemaria-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/paula-josemaria-who-she-is-and-which-racket-she-uses/",
+"es": "/es/articulos/paula-josemaria-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/paula-josemaria-qui-est-elle-et-quelle-raquette-utilise-t-elle/"
 }
 },
 {
@@ -459,6 +459,15 @@
 }
 },
 {
+"path": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
+"alt": {
+"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
+"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+}
+},
+{
 "path": "/it/articoli/leandro-augsburger-chi-e-e-che-racchetta-usa/",
 "alt": {
 "it": "/it/articoli/leandro-augsburger-chi-e-e-che-racchetta-usa/",
@@ -666,12 +675,12 @@
 }
 },
 {
-"path": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
+"path": "/en/articles/paula-josemaria-who-she-is-and-which-racket-she-uses/",
 "alt": {
-"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
-"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
-"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
-"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+"it": "/it/articoli/paula-josemaria-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/paula-josemaria-who-she-is-and-which-racket-she-uses/",
+"es": "/es/articulos/paula-josemaria-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/paula-josemaria-qui-est-elle-et-quelle-raquette-utilise-t-elle/"
 }
 },
 {
@@ -990,6 +999,15 @@
 }
 },
 {
+"path": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
+"alt": {
+"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
+"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+}
+},
+{
 "path": "/en/articles/leandro-augsburger-who-he-is-and-which-racket-he-uses/",
 "alt": {
 "it": "/it/articoli/leandro-augsburger-chi-e-e-che-racchetta-usa/",
@@ -1197,12 +1215,12 @@
 }
 },
 {
-"path": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
+"path": "/es/articulos/paula-josemaria-quien-es-y-que-pala-usa/",
 "alt": {
-"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
-"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
-"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
-"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+"it": "/it/articoli/paula-josemaria-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/paula-josemaria-who-she-is-and-which-racket-she-uses/",
+"es": "/es/articulos/paula-josemaria-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/paula-josemaria-qui-est-elle-et-quelle-raquette-utilise-t-elle/"
 }
 },
 {
@@ -1521,6 +1539,15 @@
 }
 },
 {
+"path": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
+"alt": {
+"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
+"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+}
+},
+{
 "path": "/es/articulos/leandro-augsburger-quien-es-y-que-pala-usa/",
 "alt": {
 "it": "/it/articoli/leandro-augsburger-chi-e-e-che-racchetta-usa/",
@@ -1728,12 +1755,12 @@
 }
 },
 {
-"path": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/",
+"path": "/fr/articles/paula-josemaria-qui-est-elle-et-quelle-raquette-utilise-t-elle/",
 "alt": {
-"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
-"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
-"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
-"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
+"it": "/it/articoli/paula-josemaria-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/paula-josemaria-who-she-is-and-which-racket-she-uses/",
+"es": "/es/articulos/paula-josemaria-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/paula-josemaria-qui-est-elle-et-quelle-raquette-utilise-t-elle/"
 }
 },
 {
@@ -2049,6 +2076,15 @@
 "en": "/en/articles/padel-rackets-2027-whats-new-by-brand/",
 "es": "/es/articulos/palas-padel-2027-novedades-por-marca/",
 "fr": "/fr/articles/raquettes-padel-2027-nouveautes-par-marque/"
+}
+},
+{
+"path": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/",
+"alt": {
+"it": "/it/articoli/aimar-goni-chi-e-e-che-racchetta-usa/",
+"en": "/en/articles/aimar-goni-who-he-is-and-which-racket-he-uses/",
+"es": "/es/articulos/aimar-goni-quien-es-y-que-pala-usa/",
+"fr": "/fr/articles/aimar-goni-qui-est-il-et-quelle-raquette-utilise-t-il/"
 }
 },
 {

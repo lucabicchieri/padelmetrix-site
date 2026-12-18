@@ -464,7 +464,7 @@ from dati_giocatori import GIOCATORI, F as FG, TITOLI_TC, TITOLI_GC  # noqa: E40
 
 for _g in GIOCATORI:
     S.SLUG[_g["slug"]] = (_g["slug_en"], _g["slug_es"])
-    S.SLUG_FR[_g["slug"]] = _g["slug"].replace("-chi-e-e-che-racchetta-usa", "-qui-est-il-et-quelle-raquette-utilise-t-il")
+    S.SLUG_FR[_g["slug"]] = _g.get("slug_fr") or _g["slug"].replace("-chi-e-e-che-racchetta-usa", "-qui-est-il-et-quelle-raquette-utilise-t-il")
 
 
 def _link_r(txt, per):
@@ -3325,6 +3325,7 @@ def art_integratori_w(db):
 
 DATE_ART[GI_SLUG] = "2026-11-17"
 DATE_ART["aimar-goni-chi-e-e-che-racchetta-usa"] = "2026-11-23"
+DATE_ART["paula-josemaria-chi-e-e-che-racchetta-usa"] = "2026-12-18"
 
 
 from art_pickleball_padel import PP_SLUG, art_pickleball_padel  # noqa: E402
