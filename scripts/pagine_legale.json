@@ -27,6 +27,15 @@
 }
 },
 {
+"path": "/it/luca-bicchieri/",
+"alt": {
+"it": "/it/luca-bicchieri/",
+"en": "/en/luca-bicchieri/",
+"es": "/es/luca-bicchieri/",
+"fr": "/fr/luca-bicchieri/"
+}
+},
+{
 "path": "/en/privacy/",
 "alt": {
 "it": "/it/privacy/",
@@ -51,6 +60,15 @@
 "en": "/en/contact/",
 "es": "/es/contacto/",
 "fr": "/fr/contact/"
+}
+},
+{
+"path": "/en/luca-bicchieri/",
+"alt": {
+"it": "/it/luca-bicchieri/",
+"en": "/en/luca-bicchieri/",
+"es": "/es/luca-bicchieri/",
+"fr": "/fr/luca-bicchieri/"
 }
 },
 {
@@ -81,6 +99,15 @@
 }
 },
 {
+"path": "/es/luca-bicchieri/",
+"alt": {
+"it": "/it/luca-bicchieri/",
+"en": "/en/luca-bicchieri/",
+"es": "/es/luca-bicchieri/",
+"fr": "/fr/luca-bicchieri/"
+}
+},
+{
 "path": "/fr/confidentialite/",
 "alt": {
 "it": "/it/privacy/",
@@ -105,6 +132,15 @@
 "en": "/en/contact/",
 "es": "/es/contacto/",
 "fr": "/fr/contact/"
+}
+},
+{
+"path": "/fr/luca-bicchieri/",
+"alt": {
+"it": "/it/luca-bicchieri/",
+"en": "/en/luca-bicchieri/",
+"es": "/es/luca-bicchieri/",
+"fr": "/fr/luca-bicchieri/"
 }
 }
 ]

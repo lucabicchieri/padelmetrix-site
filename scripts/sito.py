@@ -121,6 +121,7 @@ SEZ = {
     "chi-siamo": ("chi-siamo", "about", "quienes-somos", "a-propos"),
     "punteggio": ("punteggio-padelmetrix", "padelmetrix-score", "puntuacion-padelmetrix", "note-padelmetrix"),
     "contatti": ("contatti", "contact", "contacto", "contact"),
+    "autore": ("luca-bicchieri", "luca-bicchieri", "luca-bicchieri", "luca-bicchieri"),
     "report": ("report", "report", "informe", "rapport"),
     "dati": ("dati", "data", "datos", "donnees"),
     "glossario": ("glossario", "glossary", "glosario", "glossaire"),
@@ -717,8 +718,15 @@ def ordina(items):
     return sorted(items, key=lambda n: (-n["anno"], n["marca"], n["nome"]))
 
 
+# Profilo LinkedIn di Luca: lasciare "" finché non è confermato l'indirizzo esatto
+LINKEDIN_LUCA = ""
+
+
 def autore():
-    return {"@type": "Person", "name": "Luca Bicchieri", "url": SITO + P("chi-siamo")}
+    d = {"@type": "Person", "@id": SITO + "/#luca", "name": "Luca Bicchieri", "url": SITO + P("autore")}
+    if LINKEDIN_LUCA:
+        d["sameAs"] = [LINKEDIN_LUCA]
+    return d
 
 
 INSTAGRAM = "https://www.instagram.com/padelmetrix/"

@@ -340,8 +340,10 @@ def contatti():
 <li><b>nuove collezioni</b>, per inserirle nel database appena escono.</li>
 </ul>
 <p>Le regole restano le stesse per tutti: i confronti, i voti e le classifiche non si comprano e non dipendono dagli accordi di affiliazione. I link di affiliazione sono sempre indicati come tali. Il metodo è spiegato nella pagina <a href="{P("chi-siamo")}">Chi siamo e metodo</a>.</p>
+<h2>Chi c'è dietro PadelMetrix</h2>
+<p>PadelMetrix è un progetto personale di Luca Bicchieri: <a href="{P("autore")}">chi sono, il mio percorso e gli altri siti che ho costruito</a>.</p>
 <h2>Seguici sui social</h2>
-<p>Su Instagram e Facebook pubblichiamo confronti e dati sulle racchette in formato carosello: {S.social_links()}.</p>
+<p>Su Facebook pubblichiamo confronti e dati sulle racchette: {S.social_links()}.</p>
 <h2>Privacy</h2>
 <p>Uso il tuo indirizzo e il contenuto del messaggio solo per risponderti. Dettagli nell'<a href="{P("privacy")}">informativa sulla privacy</a>.</p>
 </div>''', f'''{cr}
@@ -361,8 +363,10 @@ def contatti():
 <li><b>new collections</b>, so they can be added to the database as soon as they launch.</li>
 </ul>
 <p>The rules are the same for everyone: comparisons, scores and rankings cannot be bought and do not depend on affiliate agreements. Affiliate links are always labelled as such. The method is explained on the <a href="{P("chi-siamo")}">About and method</a> page.</p>
+<h2>Who is behind PadelMetrix</h2>
+<p>PadelMetrix is a personal project by Luca Bicchieri: <a href="{P("autore")}">who I am, my background and the other sites I have built</a>.</p>
 <h2>Follow us</h2>
-<p>On Instagram and Facebook we post racket comparisons and data as carousels: {S.social_links()}.</p>
+<p>On Facebook we post racket comparisons and data: {S.social_links()}.</p>
 <h2>Privacy</h2>
 <p>I use your address and the content of your message only to reply to you. Details in the <a href="{P("privacy")}">privacy policy</a>.</p>
 </div>''', f'''{cr}
@@ -382,8 +386,10 @@ def contatti():
 <li><b>nuevas colecciones</b>, para incluirlas en la base de datos en cuanto salgan.</li>
 </ul>
 <p>Las reglas son las mismas para todos: las comparativas, las notas y los rankings no se compran y no dependen de los acuerdos de afiliación. Los enlaces de afiliado siempre se indican como tales. El método se explica en la página <a href="{P("chi-siamo")}">Quiénes somos y método</a>.</p>
+<h2>Quién está detrás de PadelMetrix</h2>
+<p>PadelMetrix es un proyecto personal de Luca Bicchieri: <a href="{P("autore")}">quién soy, mi trayectoria y las otras webs que he creado</a>.</p>
 <h2>Síguenos en redes</h2>
-<p>En Instagram y Facebook publicamos comparativas y datos de palas en formato carrusel: {S.social_links()}.</p>
+<p>En Facebook publicamos comparativas y datos de las palas: {S.social_links()}.</p>
 <h2>Privacidad</h2>
 <p>Uso tu dirección y el contenido del mensaje solo para responderte. Detalles en la <a href="{P("privacy")}">política de privacidad</a>.</p>
 </div>''', f'''{cr}
@@ -403,8 +409,10 @@ def contatti():
 <li><b>nouvelles collections</b>, pour qu'elles soient ajoutées à la base dès leur sortie.</li>
 </ul>
 <p>Les règles sont les mêmes pour tous : comparatifs, notes et classements ne s'achètent pas et ne dépendent pas des accords d'affiliation. Les liens affiliés sont toujours signalés comme tels. La méthode est expliquée sur la page <a href="{P("chi-siamo")}">À propos et méthode</a>.</p>
+<h2>Qui est derrière PadelMetrix</h2>
+<p>PadelMetrix est un projet personnel de Luca Bicchieri : <a href="{P("autore")}">qui je suis, mon parcours et les autres sites que j'ai créés</a>.</p>
 <h2>Suivez-nous</h2>
-<p>Sur Instagram et Facebook, nous publions des comparatifs et des données sur les raquettes sous forme de carrousels : {S.social_links()}.</p>
+<p>Sur Facebook, nous publions des comparatifs et des données sur les raquettes : {S.social_links()}.</p>
 <h2>Confidentialité</h2>
 <p>J'utilise votre adresse et le contenu de votre message uniquement pour vous répondre. Détails dans la <a href="{P("privacy")}">politique de confidentialité</a>.</p>
 </div>''')
@@ -419,12 +427,115 @@ def contatti():
                           path, corpo, ld=[ld, org], alt=alt), alt)
 
 
+def autore_pagina():
+    cr, ld = crumbs([S.home_crumb(), (L("Contatti", "Contact", "Contacto", "Contact"), P("contatti")), ("Luca Bicchieri", None)])
+    li = (f' <a href="{S.LINKEDIN_LUCA}" rel="me noopener" target="_blank">' + L("Il mio profilo LinkedIn", "My LinkedIn profile", "Mi perfil de LinkedIn", "Mon profil LinkedIn") + "</a>.") if S.LINKEDIN_LUCA else ""
+    nrg = '<a href="https://nrgrank.com/" rel="noopener" target="_blank">NRGRank</a>'
+    corpo = L(f"""{cr}
+<div class="intro"><img src="/img/luca-bicchieri.webp" alt="Luca Bicchieri" width="160" height="160" style="width:160px;height:160px;border-radius:50%;object-fit:cover;float:right;margin:0 0 16px 20px"><h1>Luca Bicchieri</h1>
+<p><b>Sono l'autore di PadelMetrix. Da vent'anni lavoro nel software per le aziende, in particolare con le tecnologie IBM, e nel tempo libero gioco a padel e costruisco siti che mettono ordine nei dati.</b>{li}</p></div>
+<div class="prose">
+<h2>Il mio percorso</h2>
+<ul>
+<li><b>Responsabile commerciale Large Corporate e Business Leader Hyper Automation in Credemtel</b> (Gruppo Credem): seguo i grandi clienti e i progetti di automazione dei processi e di intelligenza artificiale.</li>
+<li><b>Team Leader Business Automation in Credemtel</b>, alla guida di un gruppo di 15 persone prima del ruolo attuale.</li>
+<li><b>Fondatore di Blue Eye Solutions</b>, di cui sono stato nel consiglio di amministrazione dal 2005 al 2024.</li>
+<li><b>Vent'anni di esperienza sul mondo IBM</b>, in particolare sulla gestione documentale con FileNet; ho sviluppato la partnership Gold tra IBM e Credemtel.</li>
+</ul>
+<h2>Perché PadelMetrix</h2>
+<p>Gioco a padel e, come tanti, mi sono trovato a scegliere una racchetta tra centinaia di modelli e recensioni che si contraddicono. Ho applicato al padel quello che faccio nel lavoro: raccogliere i dati, citare le fonti e confrontarli in modo ordinato. PadelMetrix è nato così, come progetto personale e indipendente. Il metodo è spiegato nella pagina <a href="{P("chi-siamo")}">Chi siamo e metodo</a>.</p>
+<h2>I siti che ho costruito</h2>
+<ul>
+<li><b>PadelMetrix</b>: database indipendente di racchette da padel con schede tecniche, confronti e guide, in italiano, inglese, spagnolo e francese.</li>
+<li><b>{nrg}</b>: confronti sull'energia per la casa, dal fotovoltaico alle pompe di calore alle centrali elettriche portatili.</li>
+</ul>
+<p>Li ho costruiti con l'aiuto dell'intelligenza artificiale: un'esperienza che mi ha fatto crescere su AI, SEO e contenuti per il web.</p>
+<h2>Contatti</h2>
+<p>Per scrivermi: {MAIL}. Tutti i modi per contattare PadelMetrix sono nella pagina <a href="{P("contatti")}">Contatti</a>.</p>
+</div>""", f"""{cr}
+<div class="intro"><img src="/img/luca-bicchieri.webp" alt="Luca Bicchieri" width="160" height="160" style="width:160px;height:160px;border-radius:50%;object-fit:cover;float:right;margin:0 0 16px 20px"><h1>Luca Bicchieri</h1>
+<p><b>I'm the author of PadelMetrix. I have worked in business software for twenty years, especially with IBM technologies, and in my spare time I play padel and build websites that bring order to data.</b>{li}</p></div>
+<div class="prose">
+<h2>My background</h2>
+<ul>
+<li><b>Head of Large Corporate Sales and Hyper Automation Business Leader at Credemtel</b> (Credem Group): I work with large clients on process automation and artificial intelligence projects.</li>
+<li><b>Business Automation Team Leader at Credemtel</b>, leading a team of 15 people before my current role.</li>
+<li><b>Founder of Blue Eye Solutions</b>, where I sat on the board from 2005 to 2024.</li>
+<li><b>Twenty years of experience with IBM</b>, especially FileNet document management; I developed the IBM Gold partnership for Credemtel.</li>
+</ul>
+<h2>Why PadelMetrix</h2>
+<p>I play padel and, like many players, I found myself choosing a racket among hundreds of models and reviews that contradict each other. I applied to padel what I do at work: collect the data, cite the sources and compare them in an orderly way. That is how PadelMetrix started, as a personal, independent project. The method is explained on the <a href="{P("chi-siamo")}">About and method</a> page.</p>
+<h2>Sites I have built</h2>
+<ul>
+<li><b>PadelMetrix</b>: an independent padel racket database with specs, comparisons and guides in Italian, English, Spanish and French.</li>
+<li><b>{nrg}</b>: home energy comparisons, from solar panels to heat pumps and portable power stations.</li>
+</ul>
+<p>I built them with the help of artificial intelligence, an experience that has taught me a lot about AI, SEO and web content.</p>
+<h2>Contact</h2>
+<p>To write to me: {MAIL}. All the ways to reach PadelMetrix are on the <a href="{P("contatti")}">Contact</a> page.</p>
+</div>""", f"""{cr}
+<div class="intro"><img src="/img/luca-bicchieri.webp" alt="Luca Bicchieri" width="160" height="160" style="width:160px;height:160px;border-radius:50%;object-fit:cover;float:right;margin:0 0 16px 20px"><h1>Luca Bicchieri</h1>
+<p><b>Soy el autor de PadelMetrix. Llevo veinte años trabajando en software para empresas, sobre todo con tecnologías IBM, y en mi tiempo libre juego al pádel y creo webs que ponen orden en los datos.</b>{li}</p></div>
+<div class="prose">
+<h2>Mi trayectoria</h2>
+<ul>
+<li><b>Responsable comercial de Large Corporate y Business Leader de Hyper Automation en Credemtel</b> (Grupo Credem): trabajo con grandes clientes en proyectos de automatización de procesos e inteligencia artificial.</li>
+<li><b>Team Leader de Business Automation en Credemtel</b>, al frente de un equipo de 15 personas antes de mi puesto actual.</li>
+<li><b>Fundador de Blue Eye Solutions</b>, donde formé parte del consejo de administración de 2005 a 2024.</li>
+<li><b>Veinte años de experiencia en el mundo IBM</b>, sobre todo en gestión documental con FileNet; desarrollé la partnership Gold entre IBM y Credemtel.</li>
+</ul>
+<h2>Por qué PadelMetrix</h2>
+<p>Juego al pádel y, como muchos, me encontré eligiendo una pala entre cientos de modelos y reseñas que se contradicen. Apliqué al pádel lo que hago en el trabajo: reunir los datos, citar las fuentes y compararlos con orden. Así nació PadelMetrix, como proyecto personal e independiente. El método se explica en la página <a href="{P("chi-siamo")}">Quiénes somos y método</a>.</p>
+<h2>Las webs que he creado</h2>
+<ul>
+<li><b>PadelMetrix</b>: base de datos independiente de palas de pádel con fichas, comparativas y guías en italiano, inglés, español y francés.</li>
+<li><b>{nrg}</b>: comparativas de energía para el hogar, de la fotovoltaica a las bombas de calor y las estaciones de energía portátiles.</li>
+</ul>
+<p>Las he creado con la ayuda de la inteligencia artificial, una experiencia que me ha hecho crecer en IA, SEO y contenidos web.</p>
+<h2>Contacto</h2>
+<p>Para escribirme: {MAIL}. Todas las formas de contactar con PadelMetrix están en la página <a href="{P("contatti")}">Contacto</a>.</p>
+</div>""", f"""{cr}
+<div class="intro"><img src="/img/luca-bicchieri.webp" alt="Luca Bicchieri" width="160" height="160" style="width:160px;height:160px;border-radius:50%;object-fit:cover;float:right;margin:0 0 16px 20px"><h1>Luca Bicchieri</h1>
+<p><b>Je suis l'auteur de PadelMetrix. Je travaille depuis vingt ans dans le logiciel pour les entreprises, surtout avec les technologies IBM, et pendant mon temps libre je joue au padel et je crée des sites qui mettent de l'ordre dans les données.</b>{li}</p></div>
+<div class="prose">
+<h2>Mon parcours</h2>
+<ul>
+<li><b>Responsable commercial Large Corporate et Business Leader Hyper Automation chez Credemtel</b> (groupe Credem) : j'accompagne les grands comptes dans des projets d'automatisation des processus et d'intelligence artificielle.</li>
+<li><b>Team Leader Business Automation chez Credemtel</b>, à la tête d'une équipe de 15 personnes avant mon poste actuel.</li>
+<li><b>Fondateur de Blue Eye Solutions</b>, où j'ai siégé au conseil d'administration de 2005 à 2024.</li>
+<li><b>Vingt ans d'expérience dans l'univers IBM</b>, en particulier la gestion documentaire avec FileNet ; j'ai développé le partenariat Gold entre IBM et Credemtel.</li>
+</ul>
+<h2>Pourquoi PadelMetrix</h2>
+<p>Je joue au padel et, comme beaucoup, je me suis retrouvé à choisir une raquette parmi des centaines de modèles et d'avis contradictoires. J'ai appliqué au padel ce que je fais au travail : rassembler les données, citer les sources et les comparer avec méthode. C'est ainsi qu'est né PadelMetrix, un projet personnel et indépendant. La méthode est expliquée sur la page <a href="{P("chi-siamo")}">À propos et méthode</a>.</p>
+<h2>Les sites que j'ai créés</h2>
+<ul>
+<li><b>PadelMetrix</b> : base de données indépendante de raquettes de padel avec fiches, comparatifs et guides en italien, anglais, espagnol et français.</li>
+<li><b>{nrg}</b> : comparatifs sur l'énergie pour la maison, du photovoltaïque aux pompes à chaleur et aux stations électriques portables.</li>
+</ul>
+<p>Je les ai créés avec l'aide de l'intelligence artificielle, une expérience qui m'a beaucoup appris sur l'IA, le SEO et les contenus web.</p>
+<h2>Contact</h2>
+<p>Pour m'écrire : {MAIL}. Tous les moyens de contacter PadelMetrix sont sur la page <a href="{P("contatti")}">Contact</a>.</p>
+</div>""")
+    persona = {"@context": "https://schema.org", "@type": "ProfilePage", "url": S.SITO + P("autore"),
+               "mainEntity": {**S.autore(), "image": S.SITO + "/img/luca-bicchieri.jpg", "jobTitle": L("Responsabile commerciale Large Corporate", "Head of Large Corporate Sales", "Responsable comercial Large Corporate", "Responsable commercial Large Corporate"),
+                              "worksFor": {"@type": "Organization", "name": "Credemtel"}, "knowsAbout": ["IBM FileNet", "Hyper Automation", "Padel"],
+                              "sameAs": ([S.LINKEDIN_LUCA] if S.LINKEDIN_LUCA else []) + ["https://nrgrank.com/"]}}
+    path, alt = P("autore"), ALT("autore")
+    S.scrivi(path, pagina(L("Luca Bicchieri, autore di PadelMetrix | PadelMetrix", "Luca Bicchieri, author of PadelMetrix | PadelMetrix", "Luca Bicchieri, autor de PadelMetrix | PadelMetrix", "Luca Bicchieri, auteur de PadelMetrix | PadelMetrix"),
+                          L("Chi è Luca Bicchieri, autore di PadelMetrix: vent'anni nel software per le aziende e nel mondo IBM, il lavoro in Credemtel e i siti che ha costruito, PadelMetrix e NRGRank.",
+                            "Who Luca Bicchieri, author of PadelMetrix, is: twenty years in business software and IBM, his work at Credemtel and the sites he has built, PadelMetrix and NRGRank.",
+                            "Quién es Luca Bicchieri, autor de PadelMetrix: veinte años en software para empresas y en el mundo IBM, su trabajo en Credemtel y las webs que ha creado, PadelMetrix y NRGRank.",
+                            "Qui est Luca Bicchieri, auteur de PadelMetrix : vingt ans dans le logiciel d'entreprise et l'univers IBM, son travail chez Credemtel et les sites qu'il a créés, PadelMetrix et NRGRank."),
+                          path, corpo, ld=[ld, persona], alt=alt), alt)
+
+
 def main():
     for l in LINGUE:
         set_lang(l)
         privacy()
         cookie()
         contatti()
+        autore_pagina()
     set_lang("it")
     (ROOT / "scripts" / "pagine_legale.json").write_text(json.dumps(S.PAGINE, indent=0), encoding="utf-8")
     print(len(S.PAGINE), "pagine legali generate")

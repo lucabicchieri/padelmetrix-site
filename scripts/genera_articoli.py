@@ -106,7 +106,7 @@ def scrivi_articolo(slug, title, desc, h1, crumb, corpo_html, items=None, ld_ext
     lista = (f'<section class="block"><h2>{L("Le racchette citate", "Rackets mentioned", "Las palas citadas", "Raquettes citées")} ({len(items)})</h2>{griglia(ordina(items))}</section>'
              if items else "")
     corpo = f'''{cr}
-<div class="intro"><div class="eyebrow">{L("Articolo", "Article", "Artículo", "Article")}</div><h1>{e(h1)}</h1><p class="note">{L("Pubblicato il ", "Published on ", "Publicado el ", "Publié le ")}{S.data_txt(DATE_ART.get(slug, OGGI_ISO))} · {L("a cura di", "by", "por", "par")} <a href="{P("chi-siamo")}">Luca Bicchieri, PadelMetrix</a></p></div>
+<div class="intro"><div class="eyebrow">{L("Articolo", "Article", "Artículo", "Article")}</div><h1>{e(h1)}</h1><p class="note">{L("Pubblicato il ", "Published on ", "Publicado el ", "Publié le ")}{S.data_txt(DATE_ART.get(slug, OGGI_ISO))} · {L("a cura di", "by", "por", "par")} <a href="{P("autore")}">Luca Bicchieri, PadelMetrix</a></p></div>
 <div class="prose">{corpo_html}<p class="note" style="margin:28px 0 56px">{L("Ti è stato utile? Seguici per i prossimi confronti:", "Found this useful? Follow us for the next comparisons:", "¿Te ha sido útil? Síguenos para las próximas comparativas:", "Cet article vous a été utile ? Suivez-nous pour les prochains comparatifs :")} {S.social_links()}</p></div>
 {leggi_anche(slug)}
 {lista}'''
