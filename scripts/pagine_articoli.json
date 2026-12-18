@@ -1,5 +1,14 @@
 [
 {
+"path": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
+"alt": {
+"it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
+"en": "/en/articles/which-head-padel-racket-families-explained/",
+"es": "/es/articulos/que-pala-head-elegir-familias/",
+"fr": "/fr/articles/quelle-raquette-head-choisir-familles/"
+}
+},
+{
 "path": "/it/articoli/skull-padel-fascino-racchette-teschio/",
 "alt": {
 "it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
@@ -519,6 +528,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/which-head-padel-racket-families-explained/",
+"alt": {
+"it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
+"en": "/en/articles/which-head-padel-racket-families-explained/",
+"es": "/es/articulos/que-pala-head-elegir-familias/",
+"fr": "/fr/articles/quelle-raquette-head-choisir-familles/"
 }
 },
 {
@@ -1044,6 +1062,15 @@
 }
 },
 {
+"path": "/es/articulos/que-pala-head-elegir-familias/",
+"alt": {
+"it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
+"en": "/en/articles/which-head-padel-racket-families-explained/",
+"es": "/es/articulos/que-pala-head-elegir-familias/",
+"fr": "/fr/articles/quelle-raquette-head-choisir-familles/"
+}
+},
+{
 "path": "/es/articulos/skull-padel-encanto-palas-calavera/",
 "alt": {
 "it": "/it/articoli/skull-padel-fascino-racchette-teschio/",
@@ -1563,6 +1590,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/quelle-raquette-head-choisir-familles/",
+"alt": {
+"it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
+"en": "/en/articles/which-head-padel-racket-families-explained/",
+"es": "/es/articulos/que-pala-head-elegir-familias/",
+"fr": "/fr/articles/quelle-raquette-head-choisir-familles/"
 }
 },
 {

@@ -1,5 +1,29 @@
 [
  {
+  "slug": "quale-head-scegliere-famiglie-racchette",
+  "cat": "guide",
+  "data": "2026-12-18",
+  "racchette": [],
+  "titolo": {
+   "it": "Quale HEAD scegliere: Coello, Extreme, Speed, Radical e Gravity spiegate",
+   "en": "Which HEAD padel racket? Coello, Extreme, Speed, Radical and Gravity explained",
+   "es": "Qué pala HEAD elegir: Coello, Extreme, Speed, Radical y Gravity explicadas",
+   "fr": "Quelle raquette HEAD choisir : Coello, Extreme, Speed, Radical et Gravity expliquées"
+  },
+  "desc": {
+   "it": "Le 5 famiglie HEAD spiegate e quale scegliere in base al livello.",
+   "en": "The 5 HEAD families explained and which to choose for your level.",
+   "es": "Las 5 familias HEAD explicadas y cuál elegir según tu nivel.",
+   "fr": "Les 5 familles HEAD expliquées et laquelle choisir selon votre niveau."
+  },
+  "url": {
+   "it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
+   "en": "/en/articles/which-head-padel-racket-families-explained/",
+   "es": "/es/articulos/que-pala-head-elegir-familias/",
+   "fr": "/fr/articles/quelle-raquette-head-choisir-familles/"
+  }
+ },
+ {
   "slug": "skull-padel-fascino-racchette-teschio",
   "cat": "guide",
   "data": "2026-12-14",
