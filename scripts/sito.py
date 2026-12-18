@@ -719,7 +719,7 @@ def ordina(items):
 
 
 # Profilo LinkedIn di Luca: lasciare "" finché non è confermato l'indirizzo esatto
-LINKEDIN_LUCA = ""
+LINKEDIN_LUCA = "https://www.linkedin.com/in/luca-bicchieri/"
 
 
 def autore():
