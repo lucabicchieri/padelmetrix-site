@@ -31,6 +31,7 @@ I dati grezzi di 251 racchette sono in `scripts/dati_lotto/*.py` (con le fonti d
     python3 scripts/genera_legale.py     # privacy e cookie
     python3 scripts/genera_pickleball.py # sezione Pickleball (dati in scripts/dati_pickleball.py)
     python3 scripts/genera_selettore.py  # test "Trova la tua racchetta in 2 minuti"
+    python3 scripts/genera_premier.py   # sezione Premier Padel (calendario + articoli sui tornei)
     python3 scripts/genera_home.py
     python3 scripts/genera_sitemap.py
 
@@ -61,3 +62,9 @@ che va lanciato per ultimo).
 
 `python3 scripts/punteggio.py fit` ricalibra il modello (serve numpy) dopo aver aggiunto nuovi test esterni;
 i testi di analisi delle schede sono in `scripts/analisi.py`, la pagina del metodo in `genera_geo.py`.
+
+## Premier Padel (dicembre 2026)
+
+Voce di menu "Premier Padel" (`/it/premier-padel/`, uguale nelle quattro lingue). Dati in `scripts/genera_premier.py`:
+`TORNEI_2026` (finali con fonti), `GIOCATORI` (racchetta 2026 di ogni finalista, slug del catalogo) e `CAL_2027`
+(date note della prossima stagione con stato confermato / non ufficiale). Gli articoli sui tornei stanno dentro la sezione.
