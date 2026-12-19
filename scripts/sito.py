@@ -129,6 +129,7 @@ SEZ = {
     "pickleball": ("pickleball", "pickleball", "pickleball", "pickleball"),
     "selettore": ("trova-la-tua-racchetta", "racket-finder", "encuentra-tu-pala", "trouve-ta-raquette"),
     "articoli": ("articoli", "articles", "articulos", "articles"),
+    "premier": ("premier-padel", "premier-padel", "premier-padel", "premier-padel"),
     "offerte": ("offerte", "deals", "ofertas", "offres"),
     "blackfriday": ("black-friday-racchette-padel", "black-friday-padel-rackets", "black-friday-palas-padel", "black-friday-raquettes-padel"),
     "privacy": ("privacy", "privacy", "privacidad", "confidentialite"),
@@ -516,6 +517,7 @@ def nav():
             ("confronta", L("Confronta", "Compare", "Comparar", "Comparer"), P("confronta")),
             ("guide", L("Guide", "Guides", "Guías", "Guides"), P("guide")),
             ("articoli", L("Articoli", "Articles", "Artículos", "Articles"), P("articoli")),
+            ("premier", "Premier Padel", P("premier")),
             ("offerte", L("Offerte", "Deals", "Ofertas", "Offres"), P("offerte"))]
 
 
