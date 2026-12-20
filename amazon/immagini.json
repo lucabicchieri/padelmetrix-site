@@ -1,5 +1,5 @@
 {
- "aggiornato": "2026-12-19T19:50Z",
+ "aggiornato": "2026-12-20T00:57Z",
  "prodotti": {
   "B0GGTGYQK4": {
    "img": "https://m.media-amazon.com/images/I/41KUCucBGfL._SL500_.jpg",
@@ -418,8 +418,8 @@
    "h": 500,
    "titolo": "Babolat Counter Vertuo 2.6 - Racchetta da paddle Senior",
    "scheda": "babolat-counter-vertuo-2-6-2026",
-   "prezzo": "132,90 €",
-   "euro": 132.9
+   "prezzo": "123,90 €",
+   "euro": 123.9
   },
   "B0GD3DPFPZ": {
    "img": "https://m.media-amazon.com/images/I/41C-5f4QbOL._SL500_.jpg",
@@ -638,8 +638,8 @@
    "h": 500,
    "titolo": "Bullpadel Racchetta Da Padel Hack 05 Cmf 27 One Size",
    "scheda": "bullpadel-hack-05-comfort-2027",
-   "prezzo": "206,70 €",
-   "euro": 206.7,
+   "prezzo": "208,82 €",
+   "euro": 208.82,
    "sconto": 13,
    "prima": "238,90 €",
    "tipo_prima": "WAS_PRICE"
@@ -650,8 +650,8 @@
    "h": 500,
    "titolo": "Bullpadel Racchetta Da Padel Hack 05 Hybrid 27 One Size",
    "scheda": "bullpadel-hack-05-hybrid-2027",
-   "prezzo": "281,45 €",
-   "euro": 281.45
+   "prezzo": "281,46 €",
+   "euro": 281.46
   },
   "B0DJR4Q1N1": {
    "img": "https://m.media-amazon.com/images/I/41cD0fLmgUL._SL500_.jpg",
@@ -879,8 +879,8 @@
    "h": 500,
    "titolo": "Drop Shot Axion Attack 1.0 2025",
    "scheda": "drop-shot-axion-attack-1-0-2025",
-   "prezzo": "141,85 €",
-   "euro": 141.85
+   "prezzo": "141,95 €",
+   "euro": 141.95
   },
   "B0GQ79BQT3": {
    "img": "https://m.media-amazon.com/images/I/31BsLJXUsfL._SL500_.jpg",
@@ -904,8 +904,8 @@
    "h": 500,
    "titolo": "Racchetta Drop Shot Axion Control 1.0 2025",
    "scheda": "drop-shot-axion-control-1-0-2025",
-   "prezzo": "112,47 €",
-   "euro": 112.47
+   "prezzo": "100,00 €",
+   "euro": 100.0
   },
   "B0F6SZNW7R": {
    "img": "https://m.media-amazon.com/images/I/41eDapOchhL._SL500_.jpg",
@@ -949,8 +949,8 @@
    "h": 500,
    "titolo": "Drop Shot Cyber Attack 2026",
    "scheda": "drop-shot-cyber-attack-2026",
-   "prezzo": "168,90 €",
-   "euro": 168.9
+   "prezzo": "139,90 €",
+   "euro": 139.9
   },
   "B0F6SZNSVP": {
    "img": "https://m.media-amazon.com/images/I/41Vx6FBFkdL._SL500_.jpg",
@@ -1048,8 +1048,8 @@
    "h": 500,
    "titolo": "Enebe Space 2.0 Padel Racket One Size",
    "scheda": "enebe-space-2-0-2026",
-   "prezzo": "123,35 €",
-   "euro": 123.35
+   "prezzo": "120,90 €",
+   "euro": 120.9
   },
   "B0GJQ9M2VJ": {
    "img": "https://m.media-amazon.com/images/I/31vH8nz8jQL._SL500_.jpg",
@@ -1272,8 +1272,8 @@
    "h": 500,
    "titolo": "HEAD Racchetta da paddle Speed Team 2027",
    "scheda": "head-speed-team-2027",
-   "prezzo": "151,93 €",
-   "euro": 151.93
+   "prezzo": "144,57 €",
+   "euro": 144.57
   },
   "B0HQNWHVKQ": {
    "img": "https://m.media-amazon.com/images/I/31lChw1PPbL._SL500_.jpg",
@@ -1465,8 +1465,8 @@
    "h": 500,
    "titolo": "Nox Racchetta Da Padel Pro Cup Hard By Agustin Tapia One Size",
    "scheda": "nox-pro-cup-hard-2027",
-   "prezzo": "166,28 €",
-   "euro": 166.28
+   "prezzo": "169,35 €",
+   "euro": 169.35
   },
   "B0HHJZDX5N": {
    "img": "https://m.media-amazon.com/images/I/41nzBvPn8LL._SL500_.jpg",
@@ -1506,8 +1506,8 @@
    "h": 500,
    "titolo": "NOX X-Auro 2026 - Racchetta da paddle",
    "scheda": "nox-x-auro-2026",
-   "prezzo": "93,30 €",
-   "euro": 93.3
+   "prezzo": "90,00 €",
+   "euro": 90.0
   },
   "B0FX4NNFRG": {
    "img": "https://m.media-amazon.com/images/I/41Xfi7QrUUL._SL500_.jpg",
@@ -1694,8 +1694,11 @@
    "h": 500,
    "titolo": "Siux Diablo Pro Royal Blue 2026 | A forma di goccia | 24K Carbonio | Bilanciato | Tutt'attorno | Avanzato",
    "scheda": "siux-diablo-pro-2026",
-   "prezzo": "169,40 €",
-   "euro": 169.4
+   "prezzo": "159,90 €",
+   "euro": 159.9,
+   "sconto": 6,
+   "prima": "169,50 €",
+   "tipo_prima": "WAS_PRICE"
   },
   "B0HPKPX9ZJ": {
    "img": "https://m.media-amazon.com/images/I/41w0lBpDHBL._SL500_.jpg",
@@ -1949,8 +1952,8 @@
    "h": 500,
    "titolo": "Pala StarVie Polaris 2026",
    "scheda": "starvie-polaris-2026",
-   "prezzo": "91,35 €",
-   "euro": 91.35
+   "prezzo": "84,90 €",
+   "euro": 84.9
   },
   "B0FVCFLT58": {
    "img": "https://m.media-amazon.com/images/I/41vSgnIowHL._SL500_.jpg",
@@ -1958,8 +1961,8 @@
    "h": 500,
    "titolo": "Racchetta StarVie Raptor+ 2026",
    "scheda": "starvie-raptor-2026",
-   "prezzo": "161,90 €",
-   "euro": 161.9
+   "prezzo": "149,90 €",
+   "euro": 149.9
   },
   "B0HJHH74HJ": {
    "img": "https://m.media-amazon.com/images/I/41FAXOXlLuL._SL500_.jpg",
@@ -2196,8 +2199,8 @@
    "h": 500,
    "titolo": "Wilson Optix V2 Power Racchetta da Padel, Unisex, Blu | In fibra di vetro con nucleo in schiuma morbida, racchetta da padel rotonda per principianti ad alta tolleranza",
    "scheda": "wilson-optix-v2-power-2026",
-   "prezzo": "101,72 €",
-   "euro": 101.72
+   "prezzo": "102,49 €",
+   "euro": 102.49
   },
   "B0GS35JCRW": {
    "img": "https://m.media-amazon.com/images/I/31zeJXGGYDL._SL500_.jpg",
@@ -2334,8 +2337,8 @@
    "h": 500,
    "titolo": "HEAD Radical PRO15 2026 pagaia per pickleball",
    "scheda": "pickleball/head-radical-pro15-2026",
-   "prezzo": "179,01 €",
-   "euro": 179.01
+   "prezzo": "178,99 €",
+   "euro": 178.99
   },
   "B0GJ789HN8": {
    "img": "https://m.media-amazon.com/images/I/41Y2O-UK4-L._SL500_.jpg",
@@ -2359,8 +2362,8 @@
    "h": 500,
    "titolo": "HEAD Pale unisex per adulti Radical Elite 2024 Pickleball Paddle, arancione, taglia unica",
    "scheda": "pickleball/head-radical-elite-2024",
-   "prezzo": "63,03 €",
-   "euro": 63.03
+   "prezzo": "62,88 €",
+   "euro": 62.88
   },
   "B0BSS87MK3": {
    "img": "https://m.media-amazon.com/images/I/41x2rH7ViwL._SL500_.jpg",
@@ -2431,8 +2434,8 @@
    "h": 500,
    "titolo": "Selkirk Sport SLK Geo Pickleball Paddles | Fibra di carbonio | Widebody | Una racchetta da pickleball perdonante con un enorme punto dolce, costruita per il controllo di tutti i campi. Quadrante in",
    "scheda": "pickleball/slk-geo-widebody",
-   "prezzo": "126,29 €",
-   "euro": 126.29
+   "prezzo": "126,99 €",
+   "euro": 126.99
   },
   "B0786KK4TG": {
    "img": "https://m.media-amazon.com/images/I/31LLgMIgAtL._SL500_.jpg",
@@ -2522,8 +2525,8 @@
    "h": 500,
    "titolo": "Bullpadel Fip Next Af42000000 Set Di 3 Palline Af42000000",
    "scheda": "regali",
-   "prezzo": "12,68 €",
-   "euro": 12.68
+   "prezzo": "11,36 €",
+   "euro": 11.36
   },
   "B0DJT5NTPW": {
    "img": "https://m.media-amazon.com/images/I/41OIshZIv9L._SL500_.jpg",
@@ -2609,9 +2612,9 @@
    "h": 500,
    "titolo": "Puma Cat Wristband Polsino, Unisex – Adulto, Black-White, UA",
    "scheda": "regali",
-   "prezzo": "9,00 €",
-   "euro": 9.0,
-   "sconto": 35,
+   "prezzo": "12,46 €",
+   "euro": 12.46,
+   "sconto": 11,
    "prima": "13,95 €",
    "tipo_prima": "LIST_PRICE"
   },
