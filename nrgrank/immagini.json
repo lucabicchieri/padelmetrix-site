@@ -1,14 +1,12 @@
 {
- "aggiornato": "2026-12-20T20:45Z",
+ "aggiornato": "2026-12-21T13:33Z",
  "prodotti": {
   "ecoflow-delta-3-plus": {
    "asin": "B0DFPW2Y2C",
    "img": "https://m.media-amazon.com/images/I/31mG6LFj3WL._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio",
-   "prezzo": "749,00 €",
-   "euro": 749.0
+   "titolo": "EcoFlow Centrale elettrica portatile DELTA 3 Plus, 1024Wh batteria LFP | ricarica completa in 56 min, uscita fino a 1800W, per backup domestico, interruzioni di corrente e campeggio"
   },
   "ecoflow-delta-3-max": {
    "asin": "B0FXDR9YC1",
@@ -25,8 +23,8 @@
    "w": 500,
    "h": 500,
    "titolo": "BLUETTI Elite 100 V2 Centrale Elettrica Portatile, LFP Batteria da 1024Wh | 2 Uscite CA 1800W (3600W Picco), 35% Più Piccolo, Alimentazione per campeggio, Interruzioni, Backup UPS",
-   "prezzo": "499,00 €",
-   "euro": 499.0
+   "prezzo": "699,00 €",
+   "euro": 699.0
   },
   "bluetti-elite-200-v2": {
    "asin": "B0DRFZ8C31",
@@ -34,8 +32,8 @@
    "w": 500,
    "h": 411,
    "titolo": "BLUETTI Elite 200 V2 Centrale Elettrica Portatile con Batteria LFP | Batteria LFP da 2073,6Wh, 2 Uscite AC 2600W (3900W Power Lifting), Durata 17 Anni, ideale per Campeggio, Off-grid, Emergenza",
-   "prezzo": "999,00 €",
-   "euro": 999.0
+   "prezzo": "1.299,00 €",
+   "euro": 1299.0
   },
   "jackery-explorer-1000-plus": {
    "asin": "B0C27SX47T",
@@ -51,9 +49,7 @@
    "img": "https://m.media-amazon.com/images/I/41r7WZizTYL._SL500_.jpg",
    "w": 500,
    "h": 500,
-   "titolo": "Anker SOLIX C1000 Gen 2 Stazione di Energia Portatile, Generatore Solare da 2000 W (Picco di 3000 W),Ricarica Completa in 49 Minuti, Batteria LiFePO4 da 1024 Wh per Backup Domestico",
-   "prezzo": "649,99 €",
-   "euro": 649.99
+   "titolo": "Anker SOLIX C1000 Gen 2 Stazione di Energia Portatile, Generatore Solare da 2000 W (Picco di 3000 W),Ricarica Completa in 49 Minuti, Batteria LiFePO4 da 1024 Wh per Backup Domestico"
   },
   "anker-solix-c2000-gen-2": {
    "asin": "B0GXFYM98G",
@@ -70,8 +66,8 @@
    "w": 500,
    "h": 500,
    "titolo": "DJI Power 1000 V2 power station portatile, batteria LFP da 1024 Wh | Dimensioni compatte, uscita stabile da 2600 W, generatore elettrico per casa, campeggio, camper, off-grid",
-   "prezzo": "549,00 €",
-   "euro": 549.0
+   "prezzo": "649,00 €",
+   "euro": 649.0
   },
   "dji-power-1000-mini": {
    "asin": "B0GJC2M84T",
@@ -79,8 +75,8 @@
    "w": 500,
    "h": 500,
    "titolo": "DJI Power 1000 Mini power station portatile, batteria LFP 1008 Wh | Dimensioni compatte, potenza max di 1000 W, ricarica da 0% a 80% in 58 minuti, caricatore per auto integrato e MPPT",
-   "prezzo": "479,00 €",
-   "euro": 479.0
+   "prezzo": "579,00 €",
+   "euro": 579.0
   },
   "dji-power-2000": {
    "asin": "B0F2T77FCV",
