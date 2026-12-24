@@ -694,5 +694,17 @@
    "Jugador saltando para golpear la bola en una pista de pádel cubierta",
    "Joueur qui saute pour frapper la balle sur un terrain de padel couvert"
   ]
+ },
+ "padel-crea-dipendenza-emdr-cosa-ce-di-vero": {
+  "src": "img/articoli/padel-dipendenza.webp",
+  "autore": "Unsplash",
+  "fonte": "Unsplash",
+  "url": "https://unsplash.com",
+  "alt": [
+   "Due amici si salutano battendo le racchette su un campo da padel",
+   "Two friends tapping rackets on a padel court",
+   "Dos amigos chocan las palas en una pista de pádel",
+   "Deux amis se saluent en tapant leurs raquettes sur un terrain de padel"
+  ]
  }
 }
