@@ -1,5 +1,14 @@
 [
 {
+"path": "/it/articoli/padel-crea-dipendenza-emdr-cosa-ce-di-vero/",
+"alt": {
+"it": "/it/articoli/padel-crea-dipendenza-emdr-cosa-ce-di-vero/",
+"en": "/en/articles/is-padel-addictive-emdr-what-is-true/",
+"es": "/es/articulos/el-padel-crea-adiccion-emdr-que-hay-de-verdad/",
+"fr": "/fr/articles/le-padel-rend-il-accro-emdr-ce-qui-est-vrai/"
+}
+},
+{
 "path": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
 "alt": {
 "it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
@@ -537,6 +546,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/en/articles/is-padel-addictive-emdr-what-is-true/",
+"alt": {
+"it": "/it/articoli/padel-crea-dipendenza-emdr-cosa-ce-di-vero/",
+"en": "/en/articles/is-padel-addictive-emdr-what-is-true/",
+"es": "/es/articulos/el-padel-crea-adiccion-emdr-que-hay-de-verdad/",
+"fr": "/fr/articles/le-padel-rend-il-accro-emdr-ce-qui-est-vrai/"
 }
 },
 {
@@ -1080,6 +1098,15 @@
 }
 },
 {
+"path": "/es/articulos/el-padel-crea-adiccion-emdr-que-hay-de-verdad/",
+"alt": {
+"it": "/it/articoli/padel-crea-dipendenza-emdr-cosa-ce-di-vero/",
+"en": "/en/articles/is-padel-addictive-emdr-what-is-true/",
+"es": "/es/articulos/el-padel-crea-adiccion-emdr-que-hay-de-verdad/",
+"fr": "/fr/articles/le-padel-rend-il-accro-emdr-ce-qui-est-vrai/"
+}
+},
+{
 "path": "/es/articulos/que-pala-head-elegir-familias/",
 "alt": {
 "it": "/it/articoli/quale-head-scegliere-famiglie-racchette/",
@@ -1617,6 +1644,15 @@
 "en": "/en/articles/",
 "es": "/es/articulos/",
 "fr": "/fr/articles/"
+}
+},
+{
+"path": "/fr/articles/le-padel-rend-il-accro-emdr-ce-qui-est-vrai/",
+"alt": {
+"it": "/it/articoli/padel-crea-dipendenza-emdr-cosa-ce-di-vero/",
+"en": "/en/articles/is-padel-addictive-emdr-what-is-true/",
+"es": "/es/articulos/el-padel-crea-adiccion-emdr-que-hay-de-verdad/",
+"fr": "/fr/articles/le-padel-rend-il-accro-emdr-ce-qui-est-vrai/"
 }
 },
 {
