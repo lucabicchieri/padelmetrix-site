@@ -363,15 +363,19 @@ def in_breve(d, n):
 # Descrizioni Google scritte a mano per le schede con molte impressioni e pochi clic
 META_SU_MISURA = {
     "adidas-metalbone-2027": {
-        "it": "Adidas Metalbone 2027 di Ale Galán, uscita il 1° dicembre 2026 a 390 €: confronto con la 2026, peso, bilanciamento e dove comprarla.",
-        "en": "Adidas Metalbone 2027 by Ale Galán, released on 1 December 2026 at €390: comparison with the 2026, weight, balance and where to buy it.",
+        "it": "Adidas Metalbone 2027 di Ale Galán da 304,85 € (listino 390 €): punteggio, pro e contro, confronto con la 2026 e la Red e dove comprarla.",
+        "en": "Adidas Metalbone 2027 by Ale Galán from €304.85 (list price €390): score, pros and cons, comparison with the 2026 and the Red, and where to buy it.",
+        "es": "Adidas Metalbone 2027 de Ale Galán desde 304,85 € (PVP 390 €): puntuación, pros y contras, comparativa con la 2026 y la Red y dónde comprarla.",
+        "fr": "Adidas Metalbone 2027 d'Ale Galán dès 304,85 € (prix public 390 €) : note, points forts et faibles, comparatif avec la 2026 et la Red, où l'acheter.",
     },
 }
 # Title scritti a mano (max ~65 caratteri prima di " | PadelMetrix")
 TITOLO_SU_MISURA = {
     "adidas-metalbone-2027": {
-        "it": "Adidas Metalbone 2027: 390 €, uscita e confronto con la 2026",
-        "en": "Adidas Metalbone 2027: €390, release date and 2026 comparison",
+        "it": "Metalbone 2027: recensione, prezzo migliore e confronto con la Red",
+        "en": "Metalbone 2027: review, best price and comparison with the Red",
+        "es": "Metalbone 2027: análisis, mejor precio y comparativa con la Red",
+        "fr": "Metalbone 2027 : test, meilleur prix et comparatif avec la Red",
     },
 }
 # Note in testa alla scheda, scritte a mano (4 lingue)
