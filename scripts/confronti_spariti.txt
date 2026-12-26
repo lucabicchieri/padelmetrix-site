@@ -1,0 +1,25 @@
+# Confronti pubblicati in passato e poi tolti (doppioni Nox 2027 e varianti Siux uniti, coppie non più generate).
+# Usati da genera_schede.redirect_modelli per i 301 nel worker: un indirizzo tolto dal sito va aggiunto qui, mai lasciato in 404.
+adidas-metalbone-superlight-2026-vs-bullpadel-hack-junior-2026
+adidas-metalbone-zz-team-2026-vs-babolat-technical-origin-plus-2027
+nox-at10-genius-attack-12k-alum-xtrem-2026-vs-nox-at10-genius-attack-12k-alum-xtrem-2027
+nox-at10-genius-attack-18k-alum-2025-vs-nox-at10-genius-attack-18k-alum-2027
+nox-at10-genius-attack-18k-alum-2026-vs-nox-at10-genius-attack-18k-alum-2027
+nox-at10-luxury-genius-12k-alum-xtrem-2026-vs-nox-at10-luxury-genius-12k-alum-xtrem-2027
+nox-at10-luxury-genius-18k-alum-2026-vs-nox-at10-luxury-genius-18k-alum-2027
+nox-at10-pro-cup-comfort-2025-vs-nox-at10-pro-cup-soft-2027
+nox-at10-pro-cup-hard-2025-vs-nox-at10-pro-cup-hard-2027
+nox-at10-pro-cup-hard-2026-vs-nox-at10-pro-cup-hard-2027
+nox-at10-pro-cup-soft-2026-vs-nox-at10-pro-cup-soft-2027
+nox-equation-hard-2027-vs-nox-equation-soft-2027
+nox-future-control-12k-alum-2025-vs-nox-ml10-ventus-control-3k-2027
+nox-ml10-ventus-control-3k-2026-vs-nox-ml10-ventus-control-3k-2027
+nox-vk10-ventus-control-12k-2026-vs-nox-vk10-ventus-control-12k-2027
+siux-diablo-pro-4-2025-vs-siux-diablo-pro-night-2026
+siux-diablo-pro-4-2025-vs-siux-diablo-pro-royal-2026
+siux-diablo-pro-4-2025-vs-siux-electra-pro-fire-2026
+siux-diablo-pro-4-2025-vs-siux-electra-pro-shadow-2026
+siux-diablo-pro-4-2025-vs-siux-pegasus-pro-lava-2026
+siux-diablo-pro-4-2025-vs-siux-pegasus-pro-storm-2026
+siux-fenix-pro-5-2025-vs-siux-fenix-pro-glow-2026
+siux-trilogy-5-pro-2025-vs-siux-trilogy-pro-ash-2026
