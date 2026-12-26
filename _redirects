@@ -1,6 +1,4 @@
-# Vecchi indirizzi delle schede
-/racchette/*  /it/racchette/:splat  301
-# Redirect manuali (accodati da genera_home.py). Cloudflare ne accetta circa 100: tenere solo schede e pagine importanti, niente confronti
+# Redirect manuali (accodati da genera_home.py). Massimo 2.000 righe, senza asterischi; i confronti tolti vanno in confronti_spariti.txt
 # Report in numeri spostato da guide a report
 /it/guide/racchette-padel-2026-2027-in-numeri/  /it/report/racchette-padel-2026-2027-in-numeri/  301
 /en/guides/padel-rackets-2026-2027-in-numbers/  /en/report/padel-rackets-2026-2027-in-numbers/  301
@@ -109,3 +107,5 @@
 /en/rackets/adidas-drive-blue-2026/  /en/rackets/adidas-drive-black-2026/  301
 /es/palas/adidas-drive-blue-2026/  /es/palas/adidas-drive-black-2026/  301
 /fr/raquettes/adidas-drive-blue-2026/  /fr/raquettes/adidas-drive-black-2026/  301
+# Vecchi indirizzi delle schede
+/racchette/*  /it/racchette/:splat  301
