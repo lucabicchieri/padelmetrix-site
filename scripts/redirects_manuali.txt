@@ -98,3 +98,12 @@
 /fr/comparer/joma-slam-pro-iconic-2026-vs-joma-slam-pro-iconic-2027/  /fr/raquettes/joma-slam-pro-iconic-2026/  301
 /fr/raquettes/joma-tournament-pro-iconic-2027/  /fr/raquettes/joma-tournament-pro-iconic-2026/  301
 /fr/comparer/joma-tournament-pro-iconic-2026-vs-joma-tournament-pro-iconic-2027/  /fr/raquettes/joma-tournament-pro-iconic-2026/  301
+# Stessa racchetta in un altro colore: una sola scheda (26 dicembre 2026)
+/it/racchette/adidas-match-black-lime-2026/  /it/racchette/adidas-match-black-2026/  301
+/en/rackets/adidas-match-black-lime-2026/  /en/rackets/adidas-match-black-2026/  301
+/es/palas/adidas-match-black-lime-2026/  /es/palas/adidas-match-black-2026/  301
+/fr/raquettes/adidas-match-black-lime-2026/  /fr/raquettes/adidas-match-black-2026/  301
+/it/racchette/adidas-drive-blue-2026/  /it/racchette/adidas-drive-black-2026/  301
+/en/rackets/adidas-drive-blue-2026/  /en/rackets/adidas-drive-black-2026/  301
+/es/palas/adidas-drive-blue-2026/  /es/palas/adidas-drive-black-2026/  301
+/fr/raquettes/adidas-drive-blue-2026/  /fr/raquettes/adidas-drive-black-2026/  301

@@ -1035,15 +1035,6 @@
 }
 },
 {
-"path": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"alt": {
-"it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"en": "/en/compare/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"es": "/es/comparar/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"fr": "/fr/comparer/adidas-drive-black-2026-vs-adidas-drive-blue-2026/"
-}
-},
-{
 "path": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
 "alt": {
 "it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
@@ -1068,15 +1059,6 @@
 "en": "/en/compare/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "es": "/es/comparar/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "fr": "/fr/comparer/adidas-match-3-4-2027-vs-head-vibe-2026/"
-}
-},
-{
-"path": "/it/confronta/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"alt": {
-"it": "/it/confronta/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"en": "/en/compare/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"es": "/es/comparar/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"fr": "/fr/comparer/adidas-match-black-2026-vs-adidas-match-black-lime-2026/"
 }
 },
 {
@@ -6885,15 +6867,6 @@
 }
 },
 {
-"path": "/en/compare/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"alt": {
-"it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"en": "/en/compare/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"es": "/es/comparar/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"fr": "/fr/comparer/adidas-drive-black-2026-vs-adidas-drive-blue-2026/"
-}
-},
-{
 "path": "/en/compare/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
 "alt": {
 "it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
@@ -6918,15 +6891,6 @@
 "en": "/en/compare/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "es": "/es/comparar/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "fr": "/fr/comparer/adidas-match-3-4-2027-vs-head-vibe-2026/"
-}
-},
-{
-"path": "/en/compare/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"alt": {
-"it": "/it/confronta/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"en": "/en/compare/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"es": "/es/comparar/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"fr": "/fr/comparer/adidas-match-black-2026-vs-adidas-match-black-lime-2026/"
 }
 },
 {
@@ -12735,15 +12699,6 @@
 }
 },
 {
-"path": "/es/comparar/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"alt": {
-"it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"en": "/en/compare/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"es": "/es/comparar/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"fr": "/fr/comparer/adidas-drive-black-2026-vs-adidas-drive-blue-2026/"
-}
-},
-{
 "path": "/es/comparar/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
 "alt": {
 "it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
@@ -12768,15 +12723,6 @@
 "en": "/en/compare/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "es": "/es/comparar/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "fr": "/fr/comparer/adidas-match-3-4-2027-vs-head-vibe-2026/"
-}
-},
-{
-"path": "/es/comparar/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"alt": {
-"it": "/it/confronta/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"en": "/en/compare/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"es": "/es/comparar/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"fr": "/fr/comparer/adidas-match-black-2026-vs-adidas-match-black-lime-2026/"
 }
 },
 {
@@ -18585,15 +18531,6 @@
 }
 },
 {
-"path": "/fr/comparer/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"alt": {
-"it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"en": "/en/compare/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"es": "/es/comparar/adidas-drive-black-2026-vs-adidas-drive-blue-2026/",
-"fr": "/fr/comparer/adidas-drive-black-2026-vs-adidas-drive-blue-2026/"
-}
-},
-{
 "path": "/fr/comparer/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
 "alt": {
 "it": "/it/confronta/adidas-drive-black-2026-vs-adidas-drive-light-2026/",
@@ -18618,15 +18555,6 @@
 "en": "/en/compare/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "es": "/es/comparar/adidas-match-3-4-2027-vs-head-vibe-2026/",
 "fr": "/fr/comparer/adidas-match-3-4-2027-vs-head-vibe-2026/"
-}
-},
-{
-"path": "/fr/comparer/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"alt": {
-"it": "/it/confronta/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"en": "/en/compare/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"es": "/es/comparar/adidas-match-black-2026-vs-adidas-match-black-lime-2026/",
-"fr": "/fr/comparer/adidas-match-black-2026-vs-adidas-match-black-lime-2026/"
 }
 },
 {
