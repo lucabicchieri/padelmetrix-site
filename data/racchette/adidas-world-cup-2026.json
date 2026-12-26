@@ -17,8 +17,7 @@
   "prezzo_listino_data": "2026-10-19",
   "simili": [
     "adidas-drive-light-2026",
-    "adidas-drive-black-2026",
-    "adidas-drive-blue-2026"
+    "adidas-drive-black-2026"
   ],
   "fonti_dati": [
     "https://www.tenniswarehouse-europe.com/adidas_USA_World_Cup_2026__Padel_Racket/descpageRC-APRUSAWC26-EN.html"
@@ -143,12 +142,6 @@
         "url": "/racchette/adidas-drive-black-2026/",
         "sopra": "Adidas · 2026",
         "nome": "Drive Black 2026",
-        "testo": "Differenze: tatto medio-morbido, linea Drive. Listino 80 €."
-      },
-      {
-        "url": "/racchette/adidas-drive-blue-2026/",
-        "sopra": "Adidas · 2026",
-        "nome": "Drive Blue 2026",
         "testo": "Differenze: tatto medio-morbido, linea Drive. Listino 80 €."
       }
     ],

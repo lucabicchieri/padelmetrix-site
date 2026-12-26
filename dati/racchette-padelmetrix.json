@@ -2904,26 +2904,6 @@
    "fonti": "https://padelzoom.es/adidas-drive-black-2026/"
   },
   {
-   "slug": "adidas-drive-blue-2026",
-   "marca": "Adidas",
-   "modello": "Drive Blue",
-   "anno": 2026,
-   "giocatore": "",
-   "categoria": "adulto",
-   "forma": "rotonda",
-   "peso": "360–375 g",
-   "bilanciamento": "",
-   "nucleo": "EVA Soft Performance",
-   "superficie": "Fibra di vetro",
-   "telaio": "Fibra di vetro",
-   "tatto": "medio-morbido",
-   "livello": "principiante",
-   "stile": "controllo",
-   "prezzo_listino_eur": 80,
-   "url": "https://www.padelmetrix.com/it/racchette/adidas-drive-blue-2026/",
-   "fonti": "https://padelzoom.es/adidas-drive-blue-2026/"
-  },
-  {
    "slug": "adidas-drive-light-2026",
    "marca": "Adidas",
    "modello": "Drive Light",
@@ -2962,26 +2942,6 @@
    "prezzo_listino_eur": 75,
    "url": "https://www.padelmetrix.com/it/racchette/adidas-match-black-2026/",
    "fonti": "https://padelzoom.es/adidas-match-black-2026/"
-  },
-  {
-   "slug": "adidas-match-black-lime-2026",
-   "marca": "Adidas",
-   "modello": "Match Black Lime",
-   "anno": 2026,
-   "giocatore": "",
-   "categoria": "adulto",
-   "forma": "diamante",
-   "peso": "360–375 g",
-   "bilanciamento": "",
-   "nucleo": "EVA Soft Performance",
-   "superficie": "Fibra di vetro",
-   "telaio": "Fibra di vetro",
-   "tatto": "medio-morbido",
-   "livello": "principiante",
-   "stile": "offensivo",
-   "prezzo_listino_eur": 75,
-   "url": "https://www.padelmetrix.com/it/racchette/adidas-match-black-lime-2026/",
-   "fonti": "https://padelzoom.es/adidas-match-black-lime-2026/"
   },
   {
    "slug": "adidas-match-light-2026",

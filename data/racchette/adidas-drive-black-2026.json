@@ -16,7 +16,6 @@
   "prezzo_listino_eur": 80,
   "prezzo_listino_data": "2026-10-19",
   "simili": [
-    "adidas-drive-blue-2026",
     "adidas-drive-light-2026",
     "adidas-world-cup-2026"
   ],
@@ -64,8 +63,8 @@
     ],
     "nota_prezzi": "Prezzo di listino rilevato il 19 ottobre 2026. Presso i rivenditori si trova già da circa 67,95 €.",
     "confronta": {
-      "url": "/confronta/?r=adidas-drive-black-2026,adidas-drive-blue-2026",
-      "testo": "Confronta con la Drive Blue"
+      "url": "/confronta/?r=adidas-drive-black-2026,adidas-drive-light-2026",
+      "testo": "Confronta con la Drive Light"
     },
     "specifiche": [
       [
@@ -141,12 +140,6 @@
       }
     ],
     "simili": [
-      {
-        "url": "/racchette/adidas-drive-blue-2026/",
-        "sopra": "Adidas · 2026",
-        "nome": "Drive Blue 2026",
-        "testo": "Stessa racchetta, cambia solo il colore."
-      },
       {
         "url": "/racchette/adidas-drive-light-2026/",
         "sopra": "Adidas · 2026",

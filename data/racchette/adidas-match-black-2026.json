@@ -16,7 +16,6 @@
   "prezzo_listino_eur": 75,
   "prezzo_listino_data": "2026-10-19",
   "simili": [
-    "adidas-match-black-lime-2026",
     "adidas-match-light-2026",
     "adidas-drive-light-2026"
   ],
@@ -63,8 +62,8 @@
     ],
     "nota_prezzi": "Prezzo di listino rilevato il 19 ottobre 2026. Presso i rivenditori si trova già da circa 63,95 €.",
     "confronta": {
-      "url": "/confronta/?r=adidas-match-black-2026,adidas-match-black-lime-2026",
-      "testo": "Confronta con la Match Black Lime"
+      "url": "/confronta/?r=adidas-match-black-2026,adidas-match-light-2026",
+      "testo": "Confronta con la Match Light"
     },
     "specifiche": [
       [
@@ -140,12 +139,6 @@
       }
     ],
     "simili": [
-      {
-        "url": "/racchette/adidas-match-black-lime-2026/",
-        "sopra": "Adidas · 2026",
-        "nome": "Match Black Lime 2026",
-        "testo": "Stessa racchetta, cambia solo il colore."
-      },
       {
         "url": "/racchette/adidas-match-light-2026/",
         "sopra": "Adidas · 2026",
