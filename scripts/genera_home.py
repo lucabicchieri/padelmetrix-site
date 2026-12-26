@@ -558,7 +558,8 @@ def main():
     (ROOT / "index.html").write_text(ROOT_INDEX.replace("__LD__", json.dumps(ld, ensure_ascii=False)), encoding="utf-8")
     manuali = ROOT / "scripts" / "redirects_manuali.txt"
     extra = manuali.read_text(encoding="utf-8") if manuali.exists() else ""
-    (ROOT / "_redirects").write_text(REDIRECTS.rstrip("\n") + "\n" + extra, encoding="utf-8")
+    # la regola con * va per ultima: dopo un * Cloudflare accetta solo 100 regole (prima 2.000) e il rilascio fallisce
+    (ROOT / "_redirects").write_text(extra.rstrip("\n") + "\n" + REDIRECTS.rstrip("\n") + "\n", encoding="utf-8")
     print("ok / e _redirects")
 
 
