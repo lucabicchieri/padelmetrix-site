@@ -12,6 +12,21 @@ SITO = "https://www.padelmetrix.com"
 OGGI = "2026-10-24"
 
 
+def data_pagina(path):
+    """Data dell'ultimo aggiornamento scritta nella pagina stessa (dateModified o data della guida), "" se non c'è."""
+    import re
+    from genera_sezioni import GUIDA_DATA
+    import sito
+    for s, iso in GUIDA_DATA.items():
+        if path in sito.ALT("guide", s).values():
+            return iso
+    if path in sito.ALT("guide").values():
+        return max(GUIDA_DATA.values())
+    f = ROOT / path.strip("/") / "index.html"
+    m = re.findall(r'"dateModified": ?"(\d{4}-\d\d-\d\d)', f.read_text(encoding="utf-8")) if f.exists() else []
+    return max(m, default="")
+
+
 def main():
     import sito
     print(sito.riscrivi_tutto(), "pagine con link portati sulla pagina unica del modello")
@@ -33,7 +48,7 @@ def main():
         if not indice.indicizzabile(p, v.get("alt")):
             continue
         slug = p.strip("/").split("/")[-1]
-        mod = agg.get(slug, OGGI)
+        mod = max(agg.get(slug, OGGI), data_pagina(p))
         alt = "".join(f'<xhtml:link rel="alternate" hreflang="{l}" href="{SITO}{u}"/>' for l, u in v.get("alt", {}).items())
         if v.get("alt"):
             xd = "/" if p in ("/it/", "/en/", "/es/", "/fr/") else v["alt"].get("en", p)

@@ -5823,6 +5823,15 @@
 }
 },
 {
+"path": "/it/guide/racchette-padel-giocatore-sinistra/",
+"alt": {
+"it": "/it/guide/racchette-padel-giocatore-sinistra/",
+"en": "/en/guides/padel-rackets-left-side-players/",
+"es": "/es/guias/palas-padel-jugador-reves/",
+"fr": "/fr/guides/raquettes-padel-joueur-gauche/"
+}
+},
+{
 "path": "/it/guide/racchette-giocatori-professionisti/",
 "alt": {
 "it": "/it/guide/racchette-giocatori-professionisti/",
@@ -11670,6 +11679,15 @@
 "en": "/en/guides/power-padel-rackets/",
 "es": "/es/guias/palas-padel-potencia/",
 "fr": "/fr/guides/raquettes-padel-puissance/"
+}
+},
+{
+"path": "/en/guides/padel-rackets-left-side-players/",
+"alt": {
+"it": "/it/guide/racchette-padel-giocatore-sinistra/",
+"en": "/en/guides/padel-rackets-left-side-players/",
+"es": "/es/guias/palas-padel-jugador-reves/",
+"fr": "/fr/guides/raquettes-padel-joueur-gauche/"
 }
 },
 {
@@ -17523,6 +17541,15 @@
 }
 },
 {
+"path": "/es/guias/palas-padel-jugador-reves/",
+"alt": {
+"it": "/it/guide/racchette-padel-giocatore-sinistra/",
+"en": "/en/guides/padel-rackets-left-side-players/",
+"es": "/es/guias/palas-padel-jugador-reves/",
+"fr": "/fr/guides/raquettes-padel-joueur-gauche/"
+}
+},
+{
 "path": "/es/guias/palas-jugadores-profesionales/",
 "alt": {
 "it": "/it/guide/racchette-giocatori-professionisti/",
@@ -23370,6 +23397,15 @@
 "en": "/en/guides/power-padel-rackets/",
 "es": "/es/guias/palas-padel-potencia/",
 "fr": "/fr/guides/raquettes-padel-puissance/"
+}
+},
+{
+"path": "/fr/guides/raquettes-padel-joueur-gauche/",
+"alt": {
+"it": "/it/guide/racchette-padel-giocatore-sinistra/",
+"en": "/en/guides/padel-rackets-left-side-players/",
+"es": "/es/guias/palas-padel-jugador-reves/",
+"fr": "/fr/guides/raquettes-padel-joueur-gauche/"
 }
 },
 {

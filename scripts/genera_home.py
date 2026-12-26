@@ -288,6 +288,7 @@ def guide_box():
     voci = [(g("racchetta-padel-principianti"), L("Principianti", "Beginners", "Principiantes", "Débutants"), L("la prima racchetta", "your first racket", "la primera pala", "votre première raquette")),
             (g("racchetta-padel-epicondilite"), L("Gomito", "Tennis elbow", "Codo", "Tennis elbow"), L("racchette confortevoli", "comfortable rackets", "palas cómodas", "raquettes confortables")),
             (g("forme-racchetta-padel"), L("Forme", "Shapes", "Formas", "Formes"), L("rotonda, goccia o diamante", "round, teardrop or diamond", "redonda, lágrima o diamante", "ronde, goutte d'eau ou diamant")),
+            (g("racchette-padel-giocatore-sinistra"), L("A sinistra", "Left side", "De revés", "À gauche"), L("potenza e controllo", "power and control", "potencia y control", "puissance et contrôle")),
             (P("bambini"), L("Bambini", "Kids", "Niños", "Enfants"), L("misure per età", "sizes by age", "medidas por edad", "tailles selon l'âge")),
             (g("racchette-padel-economiche"), L("Economiche", "Cheap", "Baratas", "Pas chères"), L("fino a 130 €", "up to €130", "hasta 130 €", "jusqu'à 130 €")),
             (P("confronta"), L("Confronti", "Comparisons", "Comparativas", "Comparaisons"), L("modello contro modello", "model versus model", "modelo contra modelo", "modèle contre modèle")),

@@ -351,7 +351,8 @@ sel.forEach(function(x){x.addEventListener('change',run);});run();})();
 
 # ---------------------------------------------------------------- Guide
 
-GUIDA_DATA = {"racchetta-padel-principianti": "2026-12-07", "racchette-padel-donna": "2026-12-07"}
+GUIDA_DATA = {"racchetta-padel-principianti": "2026-12-07", "racchette-padel-donna": "2026-12-07",
+              "racchette-padel-giocatore-sinistra": "2026-12-26"}
 
 
 def guida(slug, title, desc, h1, crumb, intro_html, corpo_html, items, on="guide", ld_extra=()):
@@ -680,10 +681,23 @@ def guide(db):
               L(f"{h1}: caratteristiche, a chi sono adatte e tutti i modelli 2026 e 2027 nel database PadelMetrix.", f"{h1}: features, who they suit and all the 2026 and 2027 models in the PadelMetrix database.",
                 f"{h1}: características, para quién son y todos los modelos 2026 y 2027 de la base de datos PadelMetrix.", f"{h1} : caractéristiques, à qui elles conviennent et tous les modèles 2026 et 2027 de la base PadelMetrix."),
               h1, h1, f"<p>{txt}</p>",
-              L(f'<p>Non sai quale stile fa per te? Leggi la guida alle <a href="{pg("forme-racchetta-padel")}">forme delle racchette</a>.</p>',
-                f'<p>Not sure which style suits you? Read the guide to <a href="{pg("forme-racchetta-padel")}">racket shapes</a>.</p>',
-                f'<p>¿No sabes qué estilo es para ti? Lee la guía de las <a href="{pg("forme-racchetta-padel")}">formas de las palas</a>.</p>', f'<p>Vous ne savez pas quel style vous convient ? Lisez le guide des <a href="{pg("forme-racchetta-padel")}">formes de raquette</a>.</p>'), items)
+              L(f'<p>Non sai quale stile fa per te? Leggi la guida alle <a href="{pg("forme-racchetta-padel")}">forme delle racchette</a>. Giochi a sinistra? Ecco le <a href="{pg("racchette-padel-giocatore-sinistra")}">racchette per il giocatore di sinistra</a>.</p>',
+                f'<p>Not sure which style suits you? Read the guide to <a href="{pg("forme-racchetta-padel")}">racket shapes</a>. Do you play on the left? See the <a href="{pg("racchette-padel-giocatore-sinistra")}">rackets for left-side players</a>.</p>',
+                f'<p>¿No sabes qué estilo es para ti? Lee la guía de las <a href="{pg("forme-racchetta-padel")}">formas de las palas</a>. ¿Juegas de revés? Mira las <a href="{pg("racchette-padel-giocatore-sinistra")}">palas para jugadores de revés</a>.</p>', f'<p>Vous ne savez pas quel style vous convient ? Lisez le guide des <a href="{pg("forme-racchetta-padel")}">formes de raquette</a>. Vous jouez à gauche ? Voici les <a href="{pg("racchette-padel-giocatore-sinistra")}">raquettes pour joueurs de gauche</a>.</p>'), items)
         G.append((slug, h1, len(items)))
+
+    # giocatore di sinistra (tabelle calcolate dal database: scripts/guida_lato.py)
+    import guida_lato as GL
+    gr = GL.gruppi(db)
+    qa = GL.domande()
+    guida(GL.SLUG, L("Racchette padel giocatore di sinistra: le migliori 2026-2027 | PadelMetrix", "Best padel rackets for left-side players 2026-2027 | PadelMetrix",
+                     "Mejores palas de pádel para jugador de revés 2026-2027 | PadelMetrix", "Raquettes padel joueur de gauche : le top 2026-2027 | PadelMetrix"),
+          L("Quale racchetta da padel scegliere se giochi a sinistra: modelli 2026 e 2027 con potenza e controllo, divisi per livello, con voti e metodo spiegato.",
+            "Which padel racket to choose if you play on the left side: 2026 and 2027 models with power and control, by level, with scores and a clear method.",
+            "Qué pala de pádel elegir si juegas de revés: modelos 2026 y 2027 con potencia y control, por nivel, con notas y método explicado.",
+            "Quelle raquette de padel choisir si vous jouez à gauche : modèles 2026 et 2027 puissants et précis, par niveau, avec notes et méthode expliquée."),
+          GL.titolo(), GL.breve(), GL.intro(), CSS_GUIDA + GL.corpo(*gr) + faq_html(qa), [], ld_extra=[faq_ld(qa)])
+    G.append((GL.SLUG, GL.titolo(), sum(len(x) for x in gr)))
 
     # giocatori
     gioc = {}
@@ -717,10 +731,11 @@ def guide(db):
 
 GUIDA_ILL = {"racchetta-padel-principianti": "principianti", "racchetta-padel-epicondilite": "epicondilite", "forme-racchetta-padel": "forme",
              "racchette-padel-donna": "donna", "racchette-padel-economiche": "economiche", "racchette-padel-controllo": "controllo",
-             "racchette-padel-potenza": "potenza", "racchette-giocatori-professionisti": "pro"}
+             "racchette-padel-potenza": "potenza", "racchette-padel-giocatore-sinistra": "potenza", "racchette-giocatori-professionisti": "pro"}
 
 
 def guide_hub(G):
+    import guida_lato as GL
     import illustrazioni as IL
     arts = {a["slug"]: a for a in json.loads((ROOT / "data" / "articoli.json").read_text(encoding="utf-8"))}
     lg = S.lang()
@@ -735,6 +750,7 @@ def guide_hub(G):
          "racchette-padel-economiche": ("budget", L("Le migliori racchette sotto i 100 € e sotto i 150 €.", "The best rackets under €100 and under €150.", "Las mejores palas por debajo de 100 € y de 150 €.", "Les meilleures raquettes à moins de 100 € et de 150 €.")),
          "racchette-padel-controllo": ("stile", L("Per chi costruisce il punto: forme rotonde e punto dolce centrale.", "For players who build the point: round shapes and a central sweet spot.", "Para quien construye el punto: formas redondas y punto dulce central.", "Pour ceux qui construisent le point : formes rondes et sweet spot central.")),
          "racchette-padel-potenza": ("stile", L("Diamante e bilanciamento alto per chi chiude con lo smash.", "Diamond shape and high balance for players who finish with the smash.", "Diamante y balance alto para quien cierra con el remate.", "Forme diamant et équilibre haut pour ceux qui finissent au smash.")),
+         "racchette-padel-giocatore-sinistra": ("chi", GL.descrizione_hub()),
          "racchette-giocatori-professionisti": ("stile", L("Con che racchetta giocano Tapia, Coello, Galán e gli altri.", "Which racket Tapia, Coello, Galán and the others play with.", "Con qué pala juegan Tapia, Coello, Galán y los demás.", "Avec quelle raquette jouent Tapia, Coello, Galán et les autres."))}
     n_r = L("racchette", "rackets", "palas", "raquettes")
     voci = []
