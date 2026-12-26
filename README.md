@@ -58,6 +58,9 @@ confronti anno su anno rispondono con un 301 tramite `worker.js`, che legge `dat
 (generato da `genera_schede.py`). I link interni vengono riscritti da `sito.riscrivi_link` (anche in `genera_sitemap.py`,
 che va lanciato per ultimo).
 
+I confronti tolti dal sito vanno elencati in `scripts/confronti_spariti.txt`: `genera_schede.py` li manda in 301 al confronto
+con i nomi nuovi o alla scheda più recente (stessa mappa del worker), così non restano 404 in Search Console.
+
 ## Punteggio PadelMetrix
 
 `python3 scripts/punteggio.py fit` ricalibra il modello (serve numpy) dopo aver aggiunto nuovi test esterni;

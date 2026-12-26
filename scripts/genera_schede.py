@@ -631,6 +631,39 @@ def render(d, n, db, pair_set):
     return pagina(f"{title} | PadelMetrix", meta, path, corpo, on="racchette", ld=ld, alt=alt, og=f"/og/r/{slug}.jpg")
 
 
+def rinominate():
+    """{slug vecchio: slug nuovo} delle schede unite o rinominate, letto da redirects_manuali.txt."""
+    out = {}
+    for r in (ROOT / "scripts" / "redirects_manuali.txt").read_text(encoding="utf-8").splitlines():
+        a = r.split()
+        if len(a) == 3 and a[0].startswith("/it/racchette/") and a[1].startswith("/it/racchette/"):
+            out[a[0].split("/")[3]] = a[1].split("/")[3]
+    return out
+
+
+def redirect_storici(red):
+    """301 per i vecchi confronti spariti e per le schede rinominate, senza passaggi intermedi.
+    Destinazione: lo stesso confronto con i nomi nuovi se esiste, altrimenti la scheda della racchetta più recente."""
+    from sito import confronto_slug
+    ren = rinominate()
+    attuale = lambda s: S.canonico(ren.get(s, s))
+    for vecchio in ren:
+        for l in LINGUE:
+            red.setdefault(P("racchette", vecchio, l), P("racchette", attuale(vecchio), l))
+    for r in (ROOT / "scripts" / "confronti_spariti.txt").read_text(encoding="utf-8").splitlines():
+        if not r or r.startswith("#"):
+            continue
+        a, b = (attuale(x) for x in r.split("-vs-"))
+        for l in LINGUE:
+            p = P("confronta", r, l)
+            if (ROOT / p.strip("/") / "index.html").exists():
+                continue
+            nuovo = P("confronta", confronto_slug(a, b), l)
+            if a == b or not (ROOT / nuovo.strip("/") / "index.html").exists():
+                nuovo = P("racchette", max(a, b, key=lambda s: s.rsplit("-", 1)[-1]), l)
+            red.setdefault(p, nuovo)
+
+
 def redirect_modelli(db):
     """301 dagli anni precedenti (e dai vecchi confronti anno su anno) alla pagina unica del modello; cancella le vecchie pagine."""
     import shutil
@@ -648,6 +681,7 @@ def redirect_modelli(db):
         cart = ROOT / vecchio.strip("/")
         if cart.is_dir() and (cart / "index.html").exists():
             shutil.rmtree(cart)
+    redirect_storici(red)
     (ROOT / "data" / "redirect_modelli.json").write_text(json.dumps(red, ensure_ascii=False, indent=0, sort_keys=True), encoding="utf-8")
     print(len(red), "redirect verso la pagina unica del modello")
 

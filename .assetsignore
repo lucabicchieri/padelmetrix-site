@@ -1,10 +1,10 @@
 .git
 .github
-social
+/social
 worker.js
 wrangler.jsonc
 node_modules
 # script, dati sorgente e documentazione interna: non vanno pubblicati sul sito
-scripts
-data
+/scripts
+/data
 README.md
